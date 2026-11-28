@@ -82549,5 +82549,45 @@
         "資料中心"
       ]
     }
+  },
+  {
+    "event_id": "evt-4e3be509fc4e3ad150aa",
+    "article": {
+      "title": "FCC approves 1M SpaceX data centers in space. Astronomers are dismayed",
+      "url": "https://news.ycombinator.com/item?id=50677340",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T13:21:21+00:00",
+      "short_snippet": "Article URL: https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/ Comments URL: https://news.ycombinator.com/item?id=50677340 Points: 8 # Comments: 5",
+      "tags": [
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bdbaea902fa39f9e5ac5",
+    "article": {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://news.ycombinator.com/item?id=50676752",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T11:57:04+00:00",
+      "short_snippet": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 42 # Comments: 18",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9cf0200f167216a42399",
+    "article": {
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://news.ycombinator.com/item?id=50675831",
+      "source": "Hacker News",
+      "published_at": "2026-11-28T08:37:09+00:00",
+      "short_snippet": "Hi HN! I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.) Running so many different accounts meant that I couldn't use claude.ai artifacts anymore, because the browser has to be signed in to the same account in order to access them. It's a pain to keep signing in an",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
