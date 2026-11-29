@@ -82922,5 +82922,114 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-f42dc42f561c9e202ca9",
+    "article": {
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "published_at": "2026-11-29T17:17:00+00:00",
+      "short_snippet": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand Theft Auto VI. There […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dadb49eb66d4333de0c2",
+    "article": {
+      "title": "How GoPro built a better action camera at the exact right time",
+      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
+      "source": "The Verge",
+      "published_at": "2026-11-29T17:14:57+00:00",
+      "short_snippet": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0f10becfd28291063950",
+    "article": {
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-11-29T16:30:00+00:00",
+      "short_snippet": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest price to date. You can read more of my thoughts here, but […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6b950b6de4f63ad4a76b",
+    "article": {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://news.ycombinator.com/item?id=50691466",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T19:54:02+00:00",
+      "short_snippet": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 43 # Comments: 25",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f4919c5d4a78c1e383ff",
+    "article": {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://news.ycombinator.com/item?id=50690625",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T18:28:11+00:00",
+      "short_snippet": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 66 # Comments: 7",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4b5dd6ebfebba7a134fc",
+    "article": {
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "url": "https://news.ycombinator.com/item?id=50689389",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T16:24:27+00:00",
+      "short_snippet": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 205 # Comments: 52",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4184affdf40c7dccbd48",
+    "article": {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://news.ycombinator.com/item?id=50686688",
+      "source": "Hacker News",
+      "published_at": "2026-11-29T10:46:31+00:00",
+      "short_snippet": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 530 # Comments: 270",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-37820755eb268b645801",
+    "article": {
+      "title": "Google 攜手聯發科推進新 TPU 客製化 HBM5 基礎晶片，韓國憂心主導權弱化",
+      "url": "https://technews.tw/2026/11/28/google-partners-with-mediatek-to-advance-new-tpu-custom-hbm5-base-die/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-11-28T08:00:29+00:00",
+      "short_snippet": "市場消息指出，Google 正推動為次世代人工智慧（AI）加速器張量處理器（TPU）開發客製化高頻寬記憶體（H […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "Big Tech"
+      ]
+    }
   }
 ]
