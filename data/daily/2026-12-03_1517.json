@@ -1,0 +1,2257 @@
+{
+  "version": 2,
+  "collected_at": "2026-12-03T09:00:14.119160+00:00",
+  "scheduled_slot_id": "daily-2026-12-03-1517",
+  "report_file": "reports/daily/2026-12-03_1517_editor.md",
+  "articles": [
+    {
+      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "source": "官方：Google",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "short_snippet": "Google is investing $17 billion in a new Georgia data center campus. See how this project creates thousands of jobs and funds local energy programs.",
+      "tags": [
+        "資料中心",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "6 tips to stay safe online and spot modern advertising scams",
+      "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+      "source": "官方：Google",
+      "published_at": "2026-12-02T16:00:00+00:00",
+      "short_snippet": "A smartphone screen displaying a Google setup page titled \"Add a selfie for sign-in\" with an illustration of recording a face video.",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "4 new updates in the Android 17 December release",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+      "source": "官方：Google",
+      "published_at": "2026-12-01T19:00:00+00:00",
+      "short_snippet": "Promo image for Android 17 featuring a young man holding a green Motorola phone, with an on-screen graphic showcasing new \"Neutral,\" \"Soft,\" \"Bright,\" and \"Bold\" color theme options.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "December Android Drop: Share moments with tap to share, video maker, and more",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "source": "官方：Google",
+      "published_at": "2026-12-01T19:00:00+00:00",
+      "short_snippet": "Animated video showcasing 3 new Android features and showing demos of how they work. The new features are tap to share with Quick Share, Google Photos video maker, and 3D emoji.",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Create polished videos out of your everyday clips in Google Photos.",
+      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+      "source": "官方：Google",
+      "published_at": "2026-12-01T19:00:00+00:00",
+      "short_snippet": "Turn everyday clips into polished highlight reels with the Google Photos video maker. Use smart beat-matching and curated templates. Create your video.",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "4 artists debut works from our first Dataland residency",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "source": "官方：Google",
+      "published_at": "2026-12-01T17:00:00+00:00",
+      "short_snippet": "Four-panel studio portrait grid of Dataland AI Artist Residency artists Maya Man, Penny Slinger, Lucia Rebolino, and Jess Starns in their studios.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-02T21:58:18+00:00",
+      "short_snippet": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-02T01:19:00+00:00",
+      "short_snippet": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T23:13:57+00:00",
+      "short_snippet": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T22:23:50+00:00",
+      "short_snippet": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T22:12:59+00:00",
+      "short_snippet": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T18:00:22+00:00",
+      "short_snippet": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:52+00:00",
+      "short_snippet": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:47+00:00",
+      "short_snippet": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:31+00:00",
+      "short_snippet": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:26+00:00",
+      "short_snippet": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:08+00:00",
+      "short_snippet": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:05+00:00",
+      "short_snippet": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:04+00:00",
+      "short_snippet": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "short_snippet": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "source": "官方：NVIDIA",
+      "published_at": "2026-12-01T10:00:02+00:00",
+      "short_snippet": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "source": "The Verge",
+      "published_at": "2026-12-03T02:27:25+00:00",
+      "short_snippet": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang's relationship with a customer whose executive was reportedly […]",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    },
+    {
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "source": "The Verge",
+      "published_at": "2026-12-02T23:04:30+00:00",
+      "short_snippet": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run into other potential problems with the […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Google Meet’s new ‘Capturing’ badge shows a call is being recorded",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "source": "The Verge",
+      "published_at": "2026-12-02T22:02:39+00:00",
+      "short_snippet": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corner of the […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge",
+      "published_at": "2026-12-02T19:01:43+00:00",
+      "short_snippet": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-02T18:52:33+00:00",
+      "short_snippet": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "source": "The Verge",
+      "published_at": "2026-12-02T18:23:07+00:00",
+      "short_snippet": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
+      "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T08:35:00+00:00",
+      "short_snippet": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 2028), while high-performance 2nm products for AI chips have been pushed to fiscal year 2028 or later, Nikkei reported.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Marvell pivots scale-up strategy to Ethernet, sidelining UALink",
+      "url": "https://www.digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T08:30:00+00:00",
+      "short_snippet": "During its earnings call for the third quarter of fiscal 2027, which covered the period through late October, Marvell Technology declared that \"there is no longer a market for dedicated UALink switches.\"",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Ayar Labs, MediaTek tape out multiple optical engines on TSMC's COUPE platform",
+      "url": "https://www.digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T08:25:00+00:00",
+      "short_snippet": "Ayar Labs and MediaTek have taped out multiple optical engines developed on Taiwan Semiconductor Manufacturing Co.'s (TSMC) COUPE platform, a key step toward sampling their first chips to customers for evaluation. The lineup spans several generations of the Optical Compute Interconnect Multi-Source Agreement (OCI-MSA) specification and includes a single-wavelength 200 Gbps version, giving custom A",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Gas turbine delays boost SOFC advantage toward GW-scale deployment",
+      "url": "https://www.digitimes.com/news/a20261203PD223/data-center-component-fuel-capacity-infrastructure.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T08:20:00+00:00",
+      "short_snippet": "On-site power generation has become a key infrastructure component for AI data centers, helping operators avoid grid-connection bottlenecks and accelerate construction. With gas turbines in short supply globally and lead times extending for years, fast-to-deploy solid oxide fuel cells (SOFCs) are emerging as a more advantageous alternative. Elon Musk's SpaceX plans to build a supercomputing facili",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Jio and Accenture form US$480 million venture to sell Reliance-tested AI to US and European firms",
+      "url": "https://www.digitimes.com/news/a20261203VL202/reliance-meta-telecom-ceo-google.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T08:05:00+00:00",
+      "short_snippet": "Jio Platforms is moving to sell AI tools it builds inside Reliance's businesses to companies in the US and Europe. Its new venture with Accenture plans to develop \"autonomous\" operations products for Reliance group companies first, then adapt them for other customers.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Samsung's NAND monetization outpaces YMTC by 1.4x as high-end SSDs widen revenue gap",
+      "url": "https://www.digitimes.com/news/a20261203PD235/revenue-ymtc-samsung-nand-high-end.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:55:00+00:00",
+      "short_snippet": "A clear divergence between shipment volume and revenue performance has emerged in the global NAND flash market. In the third quarter of 2026, Yangtze Memory Technologies Corp. (YMTC) ranked third worldwide in shipment share but placed only fifth in revenue share, while Samsung Electronics held the top spot on both metrics.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Meta reportedly eyes TPU lease worth billions of dollars from Crux AI",
+      "url": "https://www.digitimes.com/news/a20261203PD226/meta-google-tpu-capacity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:54:46+00:00",
+      "short_snippet": "Meta is reportedly negotiating a chip lease with AI infrastructure provider Crux AI in a deal that could be worth tens of billions of dollars. Meta and Google Cloud are also close to finalizing another major computing-capacity partnership.",
+      "tags": [
+        "AI",
+        "半導體",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Commerce Secretary Lutnick to face Congress over Nvidia chip export controls",
+      "url": "https://www.digitimes.com/news/a20261203PD227/nvidia-donald-trump-bloomberg.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:52:15+00:00",
+      "short_snippet": "The Senate Banking Committee said December 2 that Commerce Secretary Howard Lutnick will face senators in a closed-door questioning session on December 17 over Nvidia-related issues, with a transcript to be provided. Lutnick said he had nothing to hide.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Tech Forum 2027: FOPLP to remain undersupplied in 2030 as TGV becomes key to scaling AI chips",
+      "url": "https://www.digitimes.com/news/a20261202PD213/foplp-tgv-chips-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:50:29+00:00",
+      "short_snippet": "As AI chip sizes continue to grow, fan-out panel-level packaging (FOPLP), which uses square panels instead of round wafers, has become a key focus of competition across the industry. Jason Yang, a senior analyst at DIGITIMES , said global FOPLP capacity is expected to reach the equivalent of about 190,000 12-inch wafers per month by 2030, but supply will still fall short of demand.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Nvidia server buyers reportedly face eight-week-plus delays as shipments halt for compliance rechecks",
+      "url": "https://www.digitimes.com/news/a20261203VL222/nvidia-jensen-huang-shipments-chips-nikkei.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:49:11+00:00",
+      "short_snippet": "As lawmakers question Jensen Huang over his ties to a suspected Chinese intelligence asset and the Commerce Department tightens rules on where advanced chips may go, Nvidia has told its server partners to stop shipping and re-vet orders, a halt that is draining cash from a supply chain already stretched by the AI buildout, according to Nikkei Asia .",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "監管"
+      ]
+    },
+    {
+      "title": "Sandisk sees data centers taking 60% of NAND market",
+      "url": "https://www.digitimes.com/news/a20261203VL214/nand-market-nand-flash-demand-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:41:13+00:00",
+      "short_snippet": "Data centers could account for 60% of the global NAND flash market within one to two years, up from about half today, as demand for AI inference grows and cloud providers commit to multiyear supply agreements, Sandisk said.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Tesla reportedly scraps AI4.5 vehicle chip, leaving gap in self-driving hardware roadmap",
+      "url": "https://www.digitimes.com/news/a20261203VL223/tesla-hardware-vehicle-chips-switch.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:31:53+00:00",
+      "short_snippet": "Tesla has scrapped AI4.5, its planned next chip for full self-driving, after memory bandwidth problems surfaced during development, The Information reported, citing two people familiar with the matter. The decision leaves Tesla without a clear next step for upgrading vehicle computers and means it must keep producing its current AI4 hardware while it works on an alternative.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "SK Group names 112 new executives as SK Hynix sets up US teams for Big Tech customers",
+      "url": "https://www.digitimes.com/news/a20261203VL226/sk-group-sk-hynix-2027-semiconductors-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:20:01+00:00",
+      "short_snippet": "On December 3, SK Group named 112 new executives for 2027, up from 85 a year earlier, and reorganized its affiliates around semiconductors, AI infrastructure, and energy solutions. At the center of the overhaul, memory maker SK Hynix will create dedicated teams in the US for each of its major global Big Tech customers, according to ZDNet Korea and ChosunBiz .",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Nvidia CEO vows to investigate Megaspeed diversion questions in Senate testimony",
+      "url": "https://www.digitimes.com/news/a20261203VL221/nvidia-ceo-chips-jensen-huang-technology.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T07:06:31+00:00",
+      "short_snippet": "Nvidia CEO Jensen Huang has moved from a flat denial to a pledge to investigate whether chips sold to Singapore-based Megaspeed ended up in China, and has told the Senate that no company can stop chip smuggling on its own. In written testimony to the US Senate Banking Committee, dated December 3, 2026, and released ahead of a public hearing that day, Huang said he had seen \"recent media reports ra",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "OpenAI reverses course, keeps GPT-6 models on SpaceX's Grok Build",
+      "url": "https://www.digitimes.com/news/a20261203PD230/openai-spacex-elon-musk.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T06:50:32+00:00",
+      "short_snippet": "OpenAI has reached a new agreement with Elon Musk's SpaceX, reversing its decision to cut off model access to the programming tool formerly known as Cursor, now called Grok Build. The company will continue supplying its models to the platform and expand access to its Astra model for more developers and enterprises.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "China's chip tool boom hits a component wall",
+      "url": "https://www.digitimes.com/news/a20261203VL213/component-equipment-amec-capacity-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T06:36:56+00:00",
+      "short_snippet": "China's chip equipment makers have more orders than they can ship. The constraint is not export controls on finished tools but cheap components they still largely import: mass flow controllers (MFCs), piezoelectric ceramics, specialty steel, sensors, and capacitors.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Intel says server CPU demand will outstrip supply in 2027",
+      "url": "https://www.digitimes.com/news/a20261203VL220/intel-cpu-2027-demand-capacity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T05:57:15+00:00",
+      "short_snippet": "Intel expects to fall short of server CPU demand in 2027 despite plans to more than double production capacity for its Granite Rapids processors, as limited wafer capacity and substrate supplies constrain output.",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Apple plans OLED iPad Air expansion for 2027, but demand outlook is more cautious",
+      "url": "https://www.digitimes.com/news/a20261203PD219/apple-tablet-ipad-air-ipad-pro-expansion-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T05:56:48+00:00",
+      "short_snippet": "Apple is reportedly preparing 11-inch and 13-inch iPad Air models with OLED displays for the first half of 2027, according to South Korean media reports. Samsung Display is expected to supply the panels, with mass production scheduled to begin early that year. The planned expansion would expand Apple's OLED iPad lineup to five models, although weaker-than-expected iPad Pro sales have tempered dema",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Analysis: How Washington's chip crackdown is fueling the Chinese semiconductor ecosystem it seeks to contain",
+      "url": "https://www.digitimes.com/news/a20261203VL210/nvidia-technology.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T05:31:43+00:00",
+      "short_snippet": "Since Nvidia's controversial executive shake-up unfolded, the repercussions have spilled well beyond the company itself, intensifying Washington's push for increasingly stringent export controls extending beyond physical chip supplies.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Marvell lifts guidance again on robust AI demand; forecasts now hinge on capacity allocation",
+      "url": "https://www.digitimes.com/news/a20261203PD222/marvell-market-demand-capacity-guidance.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T05:30:00+00:00",
+      "short_snippet": "Despite growing market anxiety over the sustainability of AI capital expenditure (CapEx), Marvell Technology's earnings call for the third quarter of fiscal 2027, which ended in late October, demonstrated that AI demand remains exceptionally strong.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Chinese AI firms reportedly turn to clustered Nvidia workstation chips as rack project pauses",
+      "url": "https://www.digitimes.com/news/a20261203VL207/nvidia-rtx-chips-china-ai-server.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:36:52+00:00",
+      "short_snippet": "Chinese AI companies, including ByteDance, have found they can train AI models by connecting large numbers of Nvidia RTX Pro chips made for desktop computers, The Information reported, citing three people with direct knowledge of the matter.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "OpenAI reportedly discusses putting 300MW of Jalapeño chips in SoftBank's SB Energy data center",
+      "url": "https://www.digitimes.com/news/a20261203VL216/openai-chips-softbank-data-center.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:28:43+00:00",
+      "short_snippet": "OpenAI is reportedly in discussions to place 300MW of its self-designed Jalapeño chips into a Texas data center leased from SoftBank-backed SB Energy for its own compute needs. The AI startup is pushing to scale use of its in-house chip in an effort to diversify computing power sources.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Hanwha Systems wins South Korea defense AI program for next-generation command systems",
+      "url": "https://www.digitimes.com/news/a20261203PD220/hanwha-military-development-data-cloud.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:16:32+00:00",
+      "short_snippet": "Hanwha Systems secured South Korea's ultra-large defense artificial intelligence program to develop core technologies for the next-generation Korea Command and Control System (KCCS), with completion targeted for May 2030. The program is intended to help military commanders make faster, more accurate battlefield decisions, recommend operational responses under established command procedures, and st",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Doosan eyes chip packaging materials as AI demand surges",
+      "url": "https://www.digitimes.com/news/a20261203VL217/doosan-materials-packaging-demand-ccl.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:11:37+00:00",
+      "short_snippet": "South Korea's Doosan is developing semiconductor packaging materials as it expands its copper-clad laminate (CCL) business to meet growing demand from AI infrastructure customers. The company expects its electronics division's production capacity to reach 2.7 times its September 2026 level by 2029.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints",
+      "url": "https://www.digitimes.com/news/a20261203VL212/apple-iphone-duo-retail-display-iphone.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:10:07+00:00",
+      "short_snippet": "Apple retail stores are facing shortages of replacement screens and other repair parts for the iPhone Duo, complicating the rollout of the company's first foldable iPhone as customers continue to report cracked displays and other hardware problems. Apple told retail employees in an internal memo this week that the constraints would be resolved \"soon,\" according to people familiar with the matter.",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Applied Materials sees panel-level packaging driving 2027 growth",
+      "url": "https://www.digitimes.com/news/a20261203VL215/applied-materials-panel-packaging-business-growth-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:06:07+00:00",
+      "short_snippet": "Applied Materials expects panel-level packaging (PLP) to become a major growth driver for its advanced packaging business in 2027 as AI chipmakers seek to build larger packages and connect more chips at higher interconnect densities.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Commentary: Buffett's wins and misses in tech hold a lesson for the AI age",
+      "url": "https://www.digitimes.com/news/a20261203PD214/technology-apple-ibm-market-byd.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T04:03:17+00:00",
+      "short_snippet": "Throughout his life, Warren Buffett maintained a delicate distance from the technology industry.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Intel's EMIB pioneer, YMTC chair to jointly headline HK packaging conference",
+      "url": "https://www.digitimes.com/news/a20261203PD212/2026-jcet-chairman-ymtc-intel.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T03:45:00+00:00",
+      "short_snippet": "The 2026 Advanced Packaging Developer Conference (APDC) opened in Hong Kong on December 3. Co-hosted by JCET, China's leading OSAT company, and Hong Kong Science Park, the event carries the theme of advanced packaging linking chips to every application. The conference brings together developers from industry, academia and research institutions in China and overseas to discuss next-generation advan",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "SK Siltron secures polysilicon supply in US$609 million deal",
+      "url": "https://www.digitimes.com/news/a20261203VL208/sk-siltron-polysilicon-silicon-wafer-shipments-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T03:45:00+00:00",
+      "short_snippet": "South Korean silicon wafer maker SK Siltron has secured semiconductor-grade polysilicon supplies from OCI through 2034 under a US$609 million contract, extending a supply relationship dating back to 2012.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Taiwan machinery industry taps AI boom",
+      "url": "https://www.digitimes.com/news/a20261203PD203/taiwan-equipment-itri-performance-adoption.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-03T03:33:39+00:00",
+      "short_snippet": "Taiwan's machinery industry has benefited from the AI boom in recent years, posting strong export performance. The Taiwan Association of Machinery Industry (TAMI), which established an AI promotion committee earlier in 2026 to help companies adopt AI application modules, joined the Industrial Technology Research Institute (ITRI) on December 2 to showcase results across seven fields.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://news.ycombinator.com/item?id=50740554",
+      "source": "Hacker News",
+      "published_at": "2026-12-03T03:58:00+00:00",
+      "short_snippet": "Article URL: https://openai.com/index/joint-statement-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=50740554 Points: 296 # Comments: 225 https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://news.ycombinator.com/item?id=50740535",
+      "source": "Hacker News",
+      "published_at": "2026-12-03T03:55:54+00:00",
+      "short_snippet": "Article URL: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ Comments URL: https://news.ycombinator.com/item?id=50740535 Points: 127 # Comments: 29",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://news.ycombinator.com/item?id=50736464",
+      "source": "Hacker News",
+      "published_at": "2026-12-02T21:26:00+00:00",
+      "short_snippet": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 745 # Comments: 160",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://news.ycombinator.com/item?id=50735572",
+      "source": "Hacker News",
+      "published_at": "2026-12-02T20:28:54+00:00",
+      "short_snippet": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 707 # Comments: 460",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "url": "https://news.ycombinator.com/item?id=50733215",
+      "source": "Hacker News",
+      "published_at": "2026-12-02T18:22:32+00:00",
+      "short_snippet": "Article URL: https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem Comments URL: https://news.ycombinator.com/item?id=50733215 Points: 155 # Comments: 134",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Meta Announces IRL App",
+      "url": "https://news.ycombinator.com/item?id=50732953",
+      "source": "Hacker News",
+      "published_at": "2026-12-02T18:07:08+00:00",
+      "short_snippet": "Article URL: https://irl.meta.com/ Comments URL: https://news.ycombinator.com/item?id=50732953 Points: 151 # Comments: 175",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Post-Training NVIDIA Nemotron to Increase Accuracy in Your Scientific Domain",
+      "url": "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "short_snippet": "Agentic AI is reshaping scientific research and innovation. Researchers communicate complex scientific hypotheses in natural language and let autonomous agents...",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-02T15:10:00+00:00",
+      "short_snippet": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
+      "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-01T19:58:05+00:00",
+      "short_snippet": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-01T19:40:00+00:00",
+      "short_snippet": "Full-stack platform expands AI computing capacity beyond Earth and accelerates satellite-to-insight workflows that help protect our planet. The global space...",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+      "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-01T19:00:00+00:00",
+      "short_snippet": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects. Integrated sensing...",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+      "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-01T19:00:00+00:00",
+      "short_snippet": "To do useful work, AI agents need access to company knowledge and the tools to act on it. Proprietary data distributed across enterprise applications,...",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "source": "官方：Ollama releases",
+      "published_at": "2026-12-02T03:37:31+00:00",
+      "short_snippet": "What's Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0 https://github.com/ollama/ollama/pull/19953",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "source": "官方：Hugging Face",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "short_snippet": "",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "A possible path towards intelligence",
+      "url": "https://arxiv.org/abs/2612.02533",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02533v1 Announce Type: new Abstract: How neural architecture supports simultaneously coherent computation and associations between distant concepts remains an open question. We propose that one crucial ingredient of intelligence is a critical neural network, poised at a structural phase transition between an extremely recurrent (large-world) and a completely random (small world) archite",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Language models as blind estimators of real-world health data",
+      "url": "https://arxiv.org/abs/2612.02538",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02538v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly asked for quantitative health facts, but most benchmarks test recall of published numbers. We tested whether LLMs can estimate figures that real-world health data show but no one has published, and whether they know how uncertain they are. We wrote 150 quantitative questions about NHANES 2017-March 2020, ",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only ",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Multimodal AI Detection In Two Words",
+      "url": "https://arxiv.org/abs/2612.02621",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02621v1 Announce Type: new Abstract: AI-generated text, images, audio, and video are now ubiquitous and difficult for humans to reliably identify, making automated detection a practical necessity. Existing detectors are, however, largely unimodal and their predictions are not faithfully explainable. We propose a unified method that addresses both of these issues by extending neologism l",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
+      "url": "https://arxiv.org/abs/2612.02712",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02712v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) have become the default framework for connecting perception to language, yet perception remains tied to the language model it was trained with. Most systems, from adapter-based models to natively multimodal ones, still train their encoders jointly with one specific LLM, forcing retraining whenever a new langua",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "url": "https://arxiv.org/abs/2612.02758",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02758v1 Announce Type: new Abstract: Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorl",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+      "url": "https://arxiv.org/abs/2612.02770",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02770v1 Announce Type: new Abstract: Agentic discovery systems choose experiments and revise hypotheses, making it difficult to tell whether a claim was tested on evidence that influenced its formulation. While e-processes allow sequential testing, optional stopping, replication, and online claims, their guarantees require each test and error level to be fixed before its outcome is reve",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization",
+      "url": "https://arxiv.org/abs/2612.02810",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02810v1 Announce Type: new Abstract: This work presents Track-It, an open source toolkit for building high-quality multimodal datasets for Human Activity Recognition (HAR). Unlike prior work, which mostly releases only the collected dataset or a lightweight pre-processing script, the proposed toolkit integrates, in a single pipeline, a smartphone-based data acquisition application, a se",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context",
+      "url": "https://arxiv.org/abs/2612.02844",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02844v1 Announce Type: new Abstract: LLMs are regularly evaluated on static benchmarks or within evaluation harnesses that give them agentic capabilities. However, these evaluation methodologies try to be as context agnostic as possible. Due to this, the results of those benchmarks do not necessarily transfer over to production contexts. Nuances, specific failure modes, and multilingual",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "LLM-Compiled Wiki versus RAG for Classroom Question Answering",
+      "url": "https://arxiv.org/abs/2612.02851",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02851v1 Announce Type: new Abstract: LLMs are increasingly deployed as course-specific tutors, but their usefulness depends on grounding in vetted course materials that change during the semester. Our prior work built a multimodal retrieval-augmented generation, or RAG, system for a machine learning course, DS3001 Foundations of Machine Learning, and found that retrieval improved ground",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier",
+      "url": "https://arxiv.org/abs/2612.02860",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02860v1 Announce Type: new Abstract: As scientific knowledge accumulates, each new generation may face more to learn before it can contribute. AI offers a form of external cognitive support that could change how learners acquire and use that knowledge. We propose that structured AI tutoring could shorten the time to a durable competency standard and advance research entry where access p",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
+      "url": "https://arxiv.org/abs/2612.02901",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02901v1 Announce Type: new Abstract: Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics. We study how value functions learned separately across tasks can be consolidated after training to support planning for new objectives. Building on Bellman inversion, we treat fr",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+      "url": "https://arxiv.org/abs/2612.02919",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02919v1 Announce Type: new Abstract: Trajectories collected from deployed coding agents record many actions but little of the reasoning behind them. In a dataset of 20,000 sessions and 775K assistant turns, we observe only 17.6 non-empty reasoning blocks per 100 turns, i.e., more than 82% of assistant turns carry no reasoning supervision. In this paper, we study whether the missing reas",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "CUAnything: Turning Programmatic Workflows into Computer-Use Environments",
+      "url": "https://arxiv.org/abs/2612.02927",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02927v1 Announce Type: new Abstract: Programmatic benchmarks provide executable tasks for agents that use APIs or structured tools. Evaluating screenshot-based agents on these tasks requires graphical interfaces that preserve their original success criteria. We introduce CUAnything, a pipeline that builds reusable graphical workbenches from source state and operation metadata for comput",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling",
+      "url": "https://arxiv.org/abs/2612.02965",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.02965v1 Announce Type: new Abstract: Optimisation supports decision-making across diverse domains, yet translating real-world problems into mathematical models remains expertise-intensive. Large language models (LLMs) offer opportunities to automate this process, but verifying model correctness remains challenging. Manually verifying an entire mathematical model requires significant opt",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+      "url": "https://arxiv.org/abs/2612.03028",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03028v1 Announce Type: new Abstract: Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end fram",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "LLM-Assisted Exploration of Equally Good Concept Bottleneck Models",
+      "url": "https://arxiv.org/abs/2612.03059",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03059v1 Announce Type: new Abstract: Interpretability is essential for high-stakes scenarios as it allows users to verify models' decision making process. Concept bottleneck models (CBMs) provide such interpretability by making predictions from intermediate, human-understandable concepts. Recent methods use large language models (LLMs) to automatically construct concept vocabularies and",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "url": "https://arxiv.org/abs/2612.03065",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03065v1 Announce Type: new Abstract: We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct AscendInfraBench: 24 tasks on Ascend NPUs across Pre-T",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.03069",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03069v1 Announce Type: new Abstract: Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning fram",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Scaling Past Memorization",
+      "url": "https://arxiv.org/abs/2612.03106",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03106v1 Announce Type: new Abstract: A burgeoning literature highlights that AI models exhibit look-ahead bias when evaluated on tasks involving information prior to their knowledge cutoffs. However, this literature largely examines models developed under a scaling paradigm different from that used for modern models. We explore whether this concern is still relevant under the current mo",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices",
+      "url": "https://arxiv.org/abs/2612.03130",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03130v1 Announce Type: new Abstract: Market and financial researchers, policymakers and platforms need digital twins that know each person, say how sure they are and run affordably for millions. Prompted LLM twins vary too little across people and are often poorly calibrated: on held-out purchases, a released GPT-4.1 twin reaches 85% of human retest agreement, below 86% when ignoring th",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization",
+      "url": "https://arxiv.org/abs/2612.03173",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03173v1 Announce Type: new Abstract: Physics-informed neural network (PINN) and physics-informed neural operator (PINO) surrogates have been developed for cure-cycle optimization of thick carbon-epoxy aerospace laminates, where each candidate cycle otherwise needs a finite element method (FEM) solve to check temperature and degree-of-cure limits. They are cited as up to 500 times faster",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "$\\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents",
+      "url": "https://arxiv.org/abs/2612.03181",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03181v1 Announce Type: new Abstract: As language agents become more capable, do they also become better at deciding what is worth doing? We introduce $\\rho$-bench, a benchmark of goal-directed initiative with 150 task families across three business domains. Five interaction conditions vary the available information, objective explicitness, and opportunity or permission to proceed. Acros",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Federated LLM Personalization: from Fine-Tuning to Non-Parametric Agent Adaptation",
+      "url": "https://arxiv.org/abs/2612.03187",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03187v1 Announce Type: new Abstract: Personalizing large language models (LLMs) requires adapting them to the tasks, domains, and preferences of different users and institutions. Federated learning enables collaborative adaptation without pooling local training data, but a shared solution may not meet these different requirements. This survey examines how collaborative knowledge is inco",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "On Tool Use and Selection Under Ambiguity",
+      "url": "https://arxiv.org/abs/2612.03203",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03203v1 Announce Type: new Abstract: Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit knowledge, performance lags. We hypothesize that models fully leverage the provided tool documentation, and that gaps in performance, even in difficult e",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+      "url": "https://arxiv.org/abs/2612.03206",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03206v1 Announce Type: new Abstract: The overconfidence of Large Language Model (LLM) agents poses a critical challenge to their reliable deployment for complex, high-stakes tasks. Current confidence estimation methods predominantly treat agent execution as a flat, time-ordered sequence. This oversimplification fundamentally fails to capture the complex logical dependencies, branching p",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution",
+      "url": "https://arxiv.org/abs/2612.03266",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03266v1 Announce Type: new Abstract: In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. Existing medical benchmarks short-circuit this reasoning by supplying pre-assembled complete charts---implicitly revealing which variables matter and creating the largest gap ",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions",
+      "url": "https://arxiv.org/abs/2612.03272",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03272v1 Announce Type: new Abstract: In reinforcement learning for language agents, the current rollout group can provide too few comparable actions for informative step-level credit assignment. Past rollouts offer additional references, but their outcomes must be interpreted in relation to the current decision context and action. We introduce CRISP, which turns past action--outcome rel",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.03298",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03298v1 Announce Type: new Abstract: Automated multi-agent system (MAS) design is bottlenecked by search-time cost. Existing workflow-search methods repeatedly execute fully specified candidate workflows on validation queries, so \\emph{executor}-token consumption dominates the optimization budget. We introduce \\textbf{ReMAS}, which restricts the first-stage search to a compact, configur",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents",
+      "url": "https://arxiv.org/abs/2612.03330",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.03330v1 Announce Type: new Abstract: Personal healthcare agents aim to support the same individual across repeated interactions, making the ability to analyze longitudinal health records central to reliable assistance. Although agent harnesses have improved how models use external information and tools in multiple settings, longitudinal healthcare still lacks a dedicated harness for org",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space",
+      "url": "https://www.servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-03T03:23:14+00:00",
+      "short_snippet": "This week, NVIDIA showed its purpose-built Vera Rubin NVL72 for space applications, the in what it calls the NVIDIA Kyber Galaxy The post NVIDIA Kyber Galaxy is bringing Vera Rubin NVL72 to Space appeared first on ServeTheHome .",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Cerebras and NVIDIA Collaborate on Disaggregated Inference Systems for Low-Latency AI",
+      "url": "https://www.servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-01T10:15:05+00:00",
+      "short_snippet": "Cerebras and NVIDIA have announced today that the two companies are collaborating on disaggregated inference systems for low-latency AI. The Cerebras-led effort will see NVL72 racks deployed alongside multiple generations of Cerebras CS systems The post Cerebras and NVIDIA Collaborate on Disaggregated Inference Systems for Low-Latency AI appeared first on ServeTheHome .",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "後量子加密成關鍵 美促 AI、晶片商升級 SEALSQ 飆",
+      "url": "https://infosecu.technews.tw/2026/12/03/trump-plans-to-accelerate-pqc-sending-sealsq-shares-surging/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T08:40:28+00:00",
+      "short_snippet": "隨著超級智慧（Super Intelligence，SI）技術快速發展，現有密碼系統面臨潛在安全風險，美國川普 […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "AI 次世代基因定序解密上百癌症基因！柏瑞醫癌症精準檢測落地三總、高醫",
+      "url": "https://technews.tw/2026/12/03/ai-ngs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T08:32:57+00:00",
+      "short_snippet": "柏瑞醫今日在「2026 台灣醫療科技展」宣布旗下結合 AI 與次世代基因定序（NGS）的核心精準醫療解決方案， […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "AI 機器人進醫院最大瓶頸竟是電梯？AI 創新獎三強揭智慧醫療落地難題",
+      "url": "https://technews.tw/2026/12/03/innozone/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T08:09:43+00:00",
+      "short_snippet": "國科會今日在 2026 年台灣醫療科技展「InnoZone 創新技術展區」頒發 AI 創新獎，並舉辦「AI 驅 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "LinkedIn 四成貼文由 AI 生成，平台打擊 AI 垃圾內容成效有限",
+      "url": "https://technews.tw/2026/12/03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:50:15+00:00",
+      "short_snippet": "一項最新分析顯示，LinkedIn 上的 AI 生成內容仍然相當普遍，即使平台近來加強打擊所謂的低品質「AI […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "矽谷人型機器人峰會，美國製造崛起、中企受衝擊浮現",
+      "url": "https://technews.tw/2026/12/03/silicon-valley-humanoid-robot-summit-us-manufacturing-rise-chinese-companies-impact/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:40:02+00:00",
+      "short_snippet": "矽谷人型機器人峰會今年擴大舉行；儘管近期 AI 發展面臨各種挑戰，現場不見任何機器人產業降溫跡象，特斯拉還展示 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 資安公司最新模型作弊率評比：OpenAI 最低，Gemini 3.8 Flash 高達六成多",
+      "url": "https://infosecu.technews.tw/2026/12/03/some-ai-models-lie-to-achieve-higher-scores-here-are-the-most-honest-ones/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:30:01+00:00",
+      "short_snippet": "美國 AI 安全新創 Gray Swan 1 日推出公開資料庫「前線風險追蹤器」（Frontier Hazar […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "以色列「箭式 4 型」攔截彈首飛成功，加快量產準備",
+      "url": "https://technews.tw/2026/12/03/israels-new-arrow-4-successfully-test-fired/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:28:05+00:00",
+      "short_snippet": "以色列國防部與以色列航太工業（IAI）近日在特拉維夫的國防科技週（DefenseTech Week）宣布，新一 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "華碩智慧醫療聚焦實體 AI、代理式 AI，從臨床延伸至基層醫療",
+      "url": "https://technews.tw/2026/12/03/asus-ai-healthcare/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:20:31+00:00",
+      "short_snippet": "隨著 AI 應用逐漸深入醫療場域，華碩今日於醫療科技展爭展示多項智慧醫療解決方案，今年聚焦實體 AI（Phys […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "AI 資金押注少數贏家，ChipAgents：實體 AI 引爆 ASIC 熱潮",
+      "url": "https://finance.technews.tw/2026/12/03/chipagents-physical-ai-fuels-asic-boom/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:10:48+00:00",
+      "short_snippet": "人工智慧（AI）投資市場掀起洗牌，AI 晶片設計新創公司 ChipAgents 創辦人暨執行長王威廉今天表示， […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "28GHz 頻段有移頻必要？井琪：5G 與衛星通訊可和諧共用",
+      "url": "https://finance.technews.tw/2026/12/03/fetnet-28-ghz-leo-satellite/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T07:10:41+00:00",
+      "short_snippet": "隨著亞馬遜旗下低軌衛星服務 Amazon Leo 加速部署，台灣既有 28 GHz 頻段如何兼顧 5G 行動通 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "美國對中出口管制擴大，輝達 AI 供應鏈現階段出貨全面踩煞車",
+      "url": "https://technews.tw/2026/12/03/nvidia-ai-supply-chain-shipments-hit-the-brakes-across-the-board/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:50:44+00:00",
+      "short_snippet": "美國於 11 月 17 日宣布新出口管制，限制中國取得先進晶片與高效能伺服器，衝擊程度超出市場預期，導致輝達（ […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "韓國 12/15 推免費公共 AI 服務，國際評測卻打臉「九成效能」說法",
+      "url": "https://technews.tw/2026/12/03/south-korea-ai-evaluation-lags/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:20:17+00:00",
+      "short_snippet": "韓國政府預計於 12 月 15 日推出免費公共 AI 服務「AI for Everyone」，由 SK 電訊、 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "產發署首度揮軍醫療科技展！智合醫、睿傳數據端出黑科技把醫院搬回家",
+      "url": "https://technews.tw/2026/12/03/double-sieve/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:16:13+00:00",
+      "short_snippet": "經濟部產業發展署今年首度參與「2026 台灣醫療科技展」，集結鴻海、佳世達等 29 家大廠，包括鴻海旗下「智合 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "蘋果、OpenAI 等八大科技巨頭罕見聯手，力挺美政府加速推動後量子密碼標準",
+      "url": "https://infosecu.technews.tw/2026/12/03/us-post-quantum-cryptography/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:10:30+00:00",
+      "short_snippet": "蘋果、亞馬遜、Anthropic、Cloudflare、Google、微軟、OpenAI 與甲骨文（Oracl […]",
+      "tags": [
+        "AI",
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "防堵晶片換標籤走私漏洞，專家：台廠應導入機器視覺辨識機制",
+      "url": "https://technews.tw/2026/12/03/taiwanese-manufacturers-urged-to-adopt-machine-vision-to-prevent-chip-origin-fraud/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:00:33+00:00",
+      "short_snippet": "晶片遭替換標籤走私已成國際貿易漏洞，美國光學人工智慧公司 Alitheon 執行長甘薩斯基（Roei Ganz […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "晶翔機電 AgileMaster 被列入 NVIDIA Isaac Capture 的可支援裝置",
+      "url": "https://technews.tw/2026/12/03/agilemaster-chingshang-electrical-mechanical-supported-device-nvidia-isaac-capture/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:00:22+00:00",
+      "short_snippet": "晶翔機電股份有限公司宣布，其全身動作捕捉與機器人遙控作業解決方案 AgileMaster，現已被列入NVIDI […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "AI 代理加速資安攻防，駭客鎖定漏洞最快僅 87 秒",
+      "url": "https://infosecu.technews.tw/2026/12/03/ai-agents-accelerate-cybersecurity-hackers-target-vulnerabilities-87-seconds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T06:00:10+00:00",
+      "short_snippet": "雲端供應商亞馬遜網路服務（AWS）主管今天在一場座談中表示，隨著人工智慧（AI）技術普及，駭客發動攻擊的速度正 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "電網還沒到位？AI 資料中心走向先發電、後併網",
+      "url": "https://technews.tw/2026/12/03/ai-data-centers-generate-own-power-grid-not-ready/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T05:31:46+00:00",
+      "short_snippet": "美國電力公司 Vistra、油氣開發商 Diamondback Energy 及資料中心基礎設施開發商 Hel […]",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "議員爆輝達併邁倫科技與中共祕密協議，承諾不將關鍵技術移美",
+      "url": "https://finance.technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-03T05:30:37+00:00",
+      "short_snippet": "輝達（Nvidia）對中業務再掀國安爭議。美國眾議院議員指控，輝達收購邁倫科技（Mellanox）時，曾與中共 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  ],
+  "evidence": {
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-e97a78d5cce1946162fa"
+    },
+    "https://blog.google/products/ads-commerce/how-to-spot-scam-ads": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d20088f2053ef74b38b3"
+    },
+    "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-52bae99b017f46c009b3"
+    },
+    "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-00f63b9c2bdfa8d187c3"
+    },
+    "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-f9a093ae7177f47cdda9"
+    },
+    "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-ed4b49109d16c92fc6d8"
+    },
+    "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-ccff98609472e203e704"
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-c0c7287ee59eac7c7b5b"
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-3fae9eb3c3040db1784d"
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-7486f92aee53bd2c1baf"
+    },
+    "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-7bbbb31517cedfc78a02"
+    },
+    "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-ebd0cfe65adb5a4c4138"
+    },
+    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-8a7311d1a47a0b3c333d"
+    },
+    "https://blogs.nvidia.com/blog/geonemo-open-toolkit": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-8edc021ed3b536e56696"
+    },
+    "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-868629a362e99bcff147"
+    },
+    "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c7ef57665e5e9d64429f"
+    },
+    "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-149ffec52895f1ca9ef0"
+    },
+    "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-151a0506ebc8a5b91c88"
+    },
+    "https://blogs.nvidia.com/blog/open-model-risk-management-framework": {
+      "level": "A",
+      "label": "Confirmed",
+      "reason": "官方公開摘要有主體、動作與事件細節；只確認來源主張，不表示獨立實測",
+      "quality_hint": "public summary",
+      "event_id": "evt-a659648f06ee7134f955"
+    },
+    "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-bbca157462792c029129"
+    },
+    "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d626a3e2ee5d3dea4730"
+    },
+    "https://theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-bbcb3819112982775589"
+    },
+    "https://theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-596eebb614eac21e5ebd"
+    },
+    "https://theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-911d0d7a5f8e5bf7c43e"
+    },
+    "https://theverge.com/tech/1048977/google-gemini-4-live-launch": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-193a1d20cd8131ff707b"
+    },
+    "https://theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-791501241d0990229678"
+    },
+    "https://theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-3e6f310c344830abc1d3"
+    },
+    "https://digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d65e0e885af53805ef7f"
+    },
+    "https://digitimes.com/news/a20261203PD232/ethernet-marvell-2027-earnings-broadcom.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-8cc3cfd7e3e393b25712"
+    },
+    "https://digitimes.com/news/a20261203PD216/mediatek-tsmc-design-optics-taiwan.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-4fa9e233f308cee8a518"
+    },
+    "https://digitimes.com/news/a20261203PD223/data-center-component-fuel-capacity-infrastructure.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-761f0403c847c724fe0d"
+    },
+    "https://digitimes.com/news/a20261203VL202/reliance-meta-telecom-ceo-google.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-b4f4dd077b8cc822fb2f"
+    },
+    "https://digitimes.com/news/a20261203PD235/revenue-ymtc-samsung-nand-high-end.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2bbb52866a1f9f7b55a6"
+    },
+    "https://digitimes.com/news/a20261203PD226/meta-google-tpu-capacity.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-a89353a12208b1b16015"
+    },
+    "https://digitimes.com/news/a20261203PD227/nvidia-donald-trump-bloomberg.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-b3ac2c4a7b6fb8184e96"
+    },
+    "https://digitimes.com/news/a20261202PD213/foplp-tgv-chips-2027.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2475f0c7ed446536f11e"
+    },
+    "https://digitimes.com/news/a20261203VL222/nvidia-jensen-huang-shipments-chips-nikkei.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-663de6e4cc162ee50388"
+    },
+    "https://digitimes.com/news/a20261203VL214/nand-market-nand-flash-demand-2027.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-bff6e4f106f58ab98c5a"
+    },
+    "https://digitimes.com/news/a20261203VL223/tesla-hardware-vehicle-chips-switch.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-58c2accc944732ca825b"
+    },
+    "https://digitimes.com/news/a20261203VL226/sk-group-sk-hynix-2027-semiconductors-development.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-e0b0ba7ed12f6fee779f"
+    },
+    "https://digitimes.com/news/a20261203VL221/nvidia-ceo-chips-jensen-huang-technology.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-85f4638bd48672673567"
+    },
+    "https://digitimes.com/news/a20261203PD230/openai-spacex-elon-musk.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-af630b1d5c5482092bfa"
+    },
+    "https://digitimes.com/news/a20261203VL213/component-equipment-amec-capacity-revenue.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-cc04afd46521b05c732c"
+    },
+    "https://digitimes.com/news/a20261203VL220/intel-cpu-2027-demand-capacity.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-32df6d6b5cfda46e0404"
+    },
+    "https://digitimes.com/news/a20261203PD219/apple-tablet-ipad-air-ipad-pro-expansion-2027.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-7e90d81e2cab828d28e1"
+    },
+    "https://digitimes.com/news/a20261203VL210/nvidia-technology.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-0f4e1d08e93492f624bc"
+    },
+    "https://digitimes.com/news/a20261203PD222/marvell-market-demand-capacity-guidance.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d50331f06405faeddfad"
+    },
+    "https://digitimes.com/news/a20261203VL207/nvidia-rtx-chips-china-ai-server.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-103ab0da007b421d9f89"
+    },
+    "https://digitimes.com/news/a20261203VL216/openai-chips-softbank-data-center.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-a5a3d720aed9faee6bd7"
+    },
+    "https://digitimes.com/news/a20261203PD220/hanwha-military-development-data-cloud.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-6b94c12065c43d403061"
+    },
+    "https://digitimes.com/news/a20261203VL217/doosan-materials-packaging-demand-ccl.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-7f0483c48b182b1a6f50"
+    },
+    "https://digitimes.com/news/a20261203VL212/apple-iphone-duo-retail-display-iphone.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-257a48d85c7ca6c08338"
+    },
+    "https://digitimes.com/news/a20261203VL215/applied-materials-panel-packaging-business-growth-2027.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-e0e4009e44d0eeb96025"
+    },
+    "https://digitimes.com/news/a20261203PD214/technology-apple-ibm-market-byd.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d6b5e7f0e26fd881b06b"
+    },
+    "https://digitimes.com/news/a20261203PD212/2026-jcet-chairman-ymtc-intel.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d560e66d74f15b32fcf1"
+    },
+    "https://digitimes.com/news/a20261203VL208/sk-siltron-polysilicon-silicon-wafer-shipments-2027.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-385a5d26d1dca1620937"
+    },
+    "https://digitimes.com/news/a20261203PD203/taiwan-equipment-itri-performance-adoption.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2591d53db11b5e337182"
+    },
+    "https://news.ycombinator.com/item?id=50740554": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-8eac90ed07d9190a9942"
+    },
+    "https://news.ycombinator.com/item?id=50740535": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-ee45c08435be4daf352e"
+    },
+    "https://news.ycombinator.com/item?id=50736464": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-f6a8264a19c07ad46342"
+    },
+    "https://news.ycombinator.com/item?id=50735572": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-81c8e757e7f458b5ba24"
+    },
+    "https://news.ycombinator.com/item?id=50733215": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-5f5af9faf46bb72e8508"
+    },
+    "https://news.ycombinator.com/item?id=50732953": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-1fff27f53123a4c1c95a"
+    },
+    "https://developer.nvidia.com/blog/post-training-nvidia-nemotron-to-increase-accuracy-in-your-scientific-domain": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-e5e272e7744c80be5ffb"
+    },
+    "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c304407594bd76da7368"
+    },
+    "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-068f78636796e5b6ebeb"
+    },
+    "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d6f9aa998252f104c03f"
+    },
+    "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-4d3e067e5b7054c50c15"
+    },
+    "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-49f1c76ba4385c2802b6"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-1516c44e0e85458b7154"
+    },
+    "https://huggingface.co/blog/allenai/molmoweb2": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-b63be8ae138dbd99f726"
+    },
+    "https://arxiv.org/abs/2612.02533": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-2ae32666a24a964bcaae"
+    },
+    "https://arxiv.org/abs/2612.02538": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-ad1d68cc6de66734daa2"
+    },
+    "https://arxiv.org/abs/2612.02543": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-61c712001709de06f98e"
+    },
+    "https://arxiv.org/abs/2612.02621": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-f2bd9a461633128b9879"
+    },
+    "https://arxiv.org/abs/2612.02712": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-1b7b17ee6bceae4689ba"
+    },
+    "https://arxiv.org/abs/2612.02758": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-5902bf3dffcf436acbc9"
+    },
+    "https://arxiv.org/abs/2612.02770": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-d42449c44674523fe31f"
+    },
+    "https://arxiv.org/abs/2612.02810": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-4594e421eeb15d91b15f"
+    },
+    "https://arxiv.org/abs/2612.02844": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-07a782914e1302922214"
+    },
+    "https://arxiv.org/abs/2612.02851": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-a24128e1226a9dd78756"
+    },
+    "https://arxiv.org/abs/2612.02860": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-7fba38dbd9924a14735b"
+    },
+    "https://arxiv.org/abs/2612.02901": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-5e0f5880a638029eadf2"
+    },
+    "https://arxiv.org/abs/2612.02919": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-56c93557d6e9104050a1"
+    },
+    "https://arxiv.org/abs/2612.02927": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-a96ed7457207bf58517f"
+    },
+    "https://arxiv.org/abs/2612.02965": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-89e7c09927881807a545"
+    },
+    "https://arxiv.org/abs/2612.03028": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-aafba18a84821a0f8386"
+    },
+    "https://arxiv.org/abs/2612.03059": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-1a9662ea613cdbdcb21c"
+    },
+    "https://arxiv.org/abs/2612.03065": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-824e1b5e5a02268622fb"
+    },
+    "https://arxiv.org/abs/2612.03069": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-91917ab3b3696b36b537"
+    },
+    "https://arxiv.org/abs/2612.03106": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-08e8e9abcc2d426962b0"
+    },
+    "https://arxiv.org/abs/2612.03130": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-69b756cf90a3ed186dbb"
+    },
+    "https://arxiv.org/abs/2612.03173": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-54c57840d8084c2b889c"
+    },
+    "https://arxiv.org/abs/2612.03181": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-54f326e4bf884956371a"
+    },
+    "https://arxiv.org/abs/2612.03187": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-97470e819ba9078aeda3"
+    },
+    "https://arxiv.org/abs/2612.03203": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-5ceea009048e23f7f27c"
+    },
+    "https://arxiv.org/abs/2612.03206": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-d55918efc1104c26b6f8"
+    },
+    "https://arxiv.org/abs/2612.03266": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-24c1cf81431caa8e488e"
+    },
+    "https://arxiv.org/abs/2612.03272": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-6954d630baa9f4106ec1"
+    },
+    "https://arxiv.org/abs/2612.03298": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-65dae8648013c7343e8c"
+    },
+    "https://arxiv.org/abs/2612.03330": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "只有標題／metadata；未取得足以支持事件解說的公開摘要",
+      "quality_hint": "",
+      "event_id": "evt-1598f22550dd4396bff0"
+    },
+    "https://servethehome.com/nvidia-kyber-galaxy-is-bringing-vera-rubin-nvl72-to-space": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-13e8cca0a2453111f9d2"
+    },
+    "https://servethehome.com/cerebras-and-nvidia-collaborate-on-disaggregated-inference-systems-for-low-latency-ai": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-02c8d496d41587825b04"
+    },
+    "https://infosecu.technews.tw/2026/12/03/trump-plans-to-accelerate-pqc-sending-sealsq-shares-surging": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-acd7bde5a90e40255c5c"
+    },
+    "https://technews.tw/2026/12/03/ai-ngs": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5137b8f1e076f8c91f1f"
+    },
+    "https://technews.tw/2026/12/03/innozone": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-a90786d101241640a330"
+    },
+    "https://technews.tw/2026/12/03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-aaa7a28894882736a09a"
+    },
+    "https://technews.tw/2026/12/03/silicon-valley-humanoid-robot-summit-us-manufacturing-rise-chinese-companies-impact": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-92f6d96b231a80b460cb"
+    },
+    "https://infosecu.technews.tw/2026/12/03/some-ai-models-lie-to-achieve-higher-scores-here-are-the-most-honest-ones": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-60f79b1bd1aaad7c9338"
+    },
+    "https://technews.tw/2026/12/03/israels-new-arrow-4-successfully-test-fired": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-3b825be61c82b04525cb"
+    },
+    "https://technews.tw/2026/12/03/asus-ai-healthcare": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-063cd4938ade3d971d40"
+    },
+    "https://finance.technews.tw/2026/12/03/chipagents-physical-ai-fuels-asic-boom": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-311a14a2df129f8f7ab7"
+    },
+    "https://finance.technews.tw/2026/12/03/fetnet-28-ghz-leo-satellite": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-cb376c2e705238b0ad22"
+    },
+    "https://technews.tw/2026/12/03/nvidia-ai-supply-chain-shipments-hit-the-brakes-across-the-board": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2588a97b897f13ec7bb4"
+    },
+    "https://technews.tw/2026/12/03/south-korea-ai-evaluation-lags": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-3b18e212a255eb570f45"
+    },
+    "https://technews.tw/2026/12/03/double-sieve": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-58e6f8a30fe7bcac9817"
+    },
+    "https://infosecu.technews.tw/2026/12/03/us-post-quantum-cryptography": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-eb2c9d33570d38a175da"
+    },
+    "https://technews.tw/2026/12/03/taiwanese-manufacturers-urged-to-adopt-machine-vision-to-prevent-chip-origin-fraud": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-6262a73ad1960b43fb81"
+    },
+    "https://technews.tw/2026/12/03/agilemaster-chingshang-electrical-mechanical-supported-device-nvidia-isaac-capture": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5f0ffda7ca2088e53929"
+    },
+    "https://infosecu.technews.tw/2026/12/03/ai-agents-accelerate-cybersecurity-hackers-target-vulnerabilities-87-seconds": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-b5142910f147a71d026c"
+    },
+    "https://technews.tw/2026/12/03/ai-data-centers-generate-own-power-grid-not-ready": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-aab9cb604a43e4aa57ee"
+    },
+    "https://finance.technews.tw/2026/12/03/councilor-nvidia-secret-agreement-ccp-mellanox-no-tech-transfer-us": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-68900616fb55883413b9"
+    }
+  },
+  "source_diagnostics": [
+    {
+      "source": "Reuters",
+      "status": "目前無法取得（HTTP 401；不繞過存取限制）",
+      "count": 0
+    },
+    {
+      "source": "官方：Google",
+      "status": "已取得 6 則近 48 小時科技項目",
+      "count": 6
+    },
+    {
+      "source": "官方：Microsoft",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA",
+      "status": "已取得 15 則近 48 小時科技項目",
+      "count": 15
+    },
+    {
+      "source": "官方：Apple Newsroom",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：FTC",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "The Verge",
+      "status": "已取得 6 則近 48 小時科技項目",
+      "count": 6
+    },
+    {
+      "source": "DIGITIMES",
+      "status": "已取得 30 則近 48 小時科技項目",
+      "count": 30
+    },
+    {
+      "source": "Hacker News",
+      "status": "已取得 6 則近 48 小時科技項目",
+      "count": 6
+    },
+    {
+      "source": "Reddit",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA Developer",
+      "status": "已取得 6 則近 48 小時科技項目",
+      "count": 6
+    },
+    {
+      "source": "官方：Ollama releases",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "官方：ROCm releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：OpenBMC releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Hugging Face",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "研究：arXiv AI",
+      "status": "已取得 30 則近 48 小時科技項目",
+      "count": 30
+    },
+    {
+      "source": "ServeTheHome",
+      "status": "已取得 2 則近 48 小時科技項目",
+      "count": 2
+    },
+    {
+      "source": "TechNews 台灣",
+      "status": "已取得 19 則近 48 小時科技項目",
+      "count": 19
+    },
+    {
+      "source": "X",
+      "status": "目前無法取得（介面保留，尚未接入 API）",
+      "count": 0
+    }
+  ]
+}
