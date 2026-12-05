@@ -92021,5 +92021,163 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-dbb74fb94e2ed7c96116",
+    "article": {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "source": "The Verge",
+      "published_at": "2026-12-04T23:32:35+00:00",
+      "short_snippet": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aecd6558f38475d62402",
+    "article": {
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "source": "The Verge",
+      "published_at": "2026-12-04T22:57:28+00:00",
+      "short_snippet": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+      "tags": [
+        "半導體",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b523504a25c14017702e",
+    "article": {
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "source": "The Verge",
+      "published_at": "2026-12-04T21:42:36+00:00",
+      "short_snippet": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and […]",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a912b542f132b0072ee7",
+    "article": {
+      "title": "Trump, tech giants turn out for TSMC's Arizona expansion",
+      "url": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-04T23:23:31+00:00",
+      "short_snippet": "America's biggest chip designers showed up in force Friday (Dec. 4) as TSMC kicked off the next phase of its Arizona expansion. President Donald Trump was there too, giving the ceremony a clear message: leading-edge chips are going to be made on U.S. soil.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7f44d3fbd89cc6c7e1dc",
+    "article": {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://news.ycombinator.com/item?id=50769342",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:56:13+00:00",
+      "short_snippet": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 31 # Comments: 2",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e09311aee6195f7173f6",
+    "article": {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://news.ycombinator.com/item?id=50769076",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T01:08:51+00:00",
+      "short_snippet": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 29 # Comments: 4",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-45625c36ef7a7e74625c",
+    "article": {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://news.ycombinator.com/item?id=50768834",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T00:32:42+00:00",
+      "short_snippet": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 164 # Comments: 61",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e988b2c7250ec1ef6c6b",
+    "article": {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://news.ycombinator.com/item?id=50767641",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:12:40+00:00",
+      "short_snippet": "Article URL: https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 Comments URL: https://news.ycombinator.com/item?id=50767641 Points: 114 # Comments: 58",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f3eeed8e41c3fe7685c1",
+    "article": {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://news.ycombinator.com/item?id=50767519",
+      "source": "Hacker News",
+      "published_at": "2026-12-04T22:01:24+00:00",
+      "short_snippet": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 72 # Comments: 12",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-148608fc62947801c54f",
+    "article": {
+      "title": "它讓台積電找上昔日對手代工，半導體新熱點矽中介層誰受惠？",
+      "url": "https://finance.technews.tw/2026/12/05/tsmc-former-rival-foundry-silicon-interposer-benefits/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T02:00:56+00:00",
+      "short_snippet": "矽中介層，近期重新成為半導體產業最熱門的名詞之一。 10月底，輝達揭露比共同封裝光學（CPO）更下一個世代的「 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-06ec0f73726d38a23c1b",
+    "article": {
+      "title": "從「底片霸主」變身台積電關鍵盟友！富士軟片砸 50 億重押台灣，劍指全球半導體材料龍頭",
+      "url": "https://technews.tw/2026/12/05/fujifilm-aims-to-become-a-global-leader-in-cmp-slurries/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T01:00:30+00:00",
+      "short_snippet": "一家日本半導體材料大廠的新廠竣工典禮，吸引副總統蕭美琴、台積電先進設備暨模組發展副總經理章勳明、聯電資深副總經 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e340bf52c02b217943a3",
+    "article": {
+      "title": "台積電亞利桑那州新廠動土，川普對魏哲家稱讚指全球權力與資源重返美國",
+      "url": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-04T23:10:57+00:00",
+      "short_snippet": "美國總統川普與台積電董事長暨執行長魏哲家，於2026年12月4日共同出席台積電亞利桑那州鳳凰城北區第五座晶圓廠 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
   }
 ]
