@@ -92179,5 +92179,189 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-f66245e4a21dce687be8",
+    "article": {
+      "title": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7",
+      "url": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T04:36:50+00:00",
+      "short_snippet": "Advanced crystal materials, including quantum materials, single-crystal synthesis, epitaxial growth and advanced device fabrication, are among Taiwan's basic science fields that have received relatively limited government funding but delivered substantial benefits in publications, talent development and industrial applications. The National Science and Technology Council (NSTC) has recently called",
+      "tags": [
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b438b50347df37cdc2d6",
+    "article": {
+      "title": "TSMC's Arizona release keeps Jensen Huang close, even as he stays away",
+      "url": "https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T04:33:24+00:00",
+      "short_snippet": "TSMC's press release for its fifth Arizona fab groundbreaking named a who's who of the chip supply chain, and it made room for Nvidia's Jensen Huang. He was quoted alongside TSMC's other major customers, though he did not attend the December 4 ceremony in Phoenix.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-924cb892b1fa7e447e4f",
+    "article": {
+      "title": "Nvidia says past control assessments can't be relied on, reviews 'controlled products in Taiwan'",
+      "url": "https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T03:46:37+00:00",
+      "short_snippet": "Nvidia has delayed its quarterly report after identifying material weaknesses in its internal controls linked to an ongoing board investigation of CEO Jensen Huang. The company also said it is re-evaluating certain shipments of controlled products in Taiwan for compliance with US rules.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a8d4d93e000a893ee164",
+    "article": {
+      "title": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
+      "url": "https://www.digitimes.com/news/a20261205VL201.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T03:04:07+00:00",
+      "short_snippet": "US President Donald Trump used TSMC's Arizona groundbreaking on December 4 to praise chairman C.C. Wei and call the project the largest industrial investment in US history. Notably, he did not repeat his past accusation that Taiwan stole the US chip industry.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f857b82471e94f303d53",
+    "article": {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://news.ycombinator.com/item?id=50770970",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T06:44:19+00:00",
+      "short_snippet": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 48 # Comments: 8",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e874f907565da63dfc6a",
+    "article": {
+      "title": "FreeHand",
+      "url": "https://news.ycombinator.com/item?id=50770612",
+      "source": "Hacker News",
+      "published_at": "2026-12-05T05:29:40+00:00",
+      "short_snippet": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 18 # Comments: 6",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8ea3c512a360d4e7d081",
+    "article": {
+      "title": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "官方：Ollama releases",
+      "published_at": "2026-12-04T23:15:13+00:00",
+      "short_snippet": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 … https://github.com/ollama/ollama/pull/20",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-59068402a09c62fc1650",
+    "article": {
+      "title": "免扎針也能測血糖，科學家研發「智慧牙線棒」每天剔牙就能搞定居家健檢",
+      "url": "https://technews.tw/2026/12/05/smart-dental-floss-pick-cleans-teeth-monitors-blood-sugar-levels/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T08:30:39+00:00",
+      "short_snippet": "每天例行的潔牙習慣，未來可能成為無痛的居家健檢。由香港科技大學（HKUST）生物技術學家 Hnin Yin Y […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-437fe05e90a9dd418ef3",
+    "article": {
+      "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+      "url": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T08:00:09+00:00",
+      "short_snippet": "AI 應用建構工具正在改寫企業軟體的誕生方式，也迫使資安團隊重新思考防護模型。外媒最新報導指出，外界過去多半聚 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fd5efc0d6726b712b571",
+    "article": {
+      "title": "一邊華府拷問黃仁勳、一邊川普挺台積電！鳳凰城 2,650 億美元擴建大典登場，五大看點一次掌握",
+      "url": "https://technews.tw/2026/12/05/tsmc-expansion-ceremony-phoenix-highlights-chip-landscape/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T07:30:38+00:00",
+      "short_snippet": "美東時間 12 月 3 日，輝達執行長黃仁勳首度坐上美國聯邦參議院銀行委員會公開聽證會席位，歷經11天去職風波 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e40ce738d48885ed0dd4",
+    "article": {
+      "title": "新店垃圾焚化廠導入 MaiDAS 系統，靠 AI 自動控制燃燒、穩定蒸汽量",
+      "url": "https://technews.tw/2026/12/05/mhiec-taiwan-maidas/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T04:04:44+00:00",
+      "short_snippet": "三菱重工業株式會社（下稱 MHI）旗下之三菱重工環境化學工程株式會社（下稱 MHIEC） ，已與台灣達和環保簽 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-461c33a14de5f9e70050",
+    "article": {
+      "title": "台積電在美投資累計 2,650 億美元！魏哲家幽默回：每見一次面，就得追加 1,000 億美元",
+      "url": "https://technews.tw/2026/12/05/tsmc-arizona-fab-21-p5/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T03:48:35+00:00",
+      "short_snippet": "台積電於美國時間 4 日舉行亞利桑那州第五座晶圓廠（Fab 21 P5）動土典禮，並首度公開南方擴建廠區。台積 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-23efeba24386913c2602",
+    "article": {
+      "title": "「沒多餘晶圓了！」魏哲家幽默點名三大設備商：先找他們要設備",
+      "url": "https://technews.tw/2026/12/05/tsmc-cc-wei-talk-about-the-supply-chain-shortage/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T03:08:59+00:00",
+      "short_snippet": "台積電美國時間 4 日於亞利桑那州舉行象徵性動土典禮，宣布啟動興建第五座先進半導體製造晶圓廠與南方擴建廠區。台 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-01a6aa898ba67588d4a1",
+    "article": {
+      "title": "Lawsnote 二審逆轉全部無罪！法院認定法規沿革不具創作性，一審 1 億元賠償一併駁回",
+      "url": "https://technews.tw/2026/12/05/lawsnote-found-not-guilty-on-all-charges-in-appeal-trial/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-05T03:00:41+00:00",
+      "short_snippet": "法律科技新創 Lawsnote（七法股份有限公司）遭法源資訊控告侵害著作權及無故取得電磁紀錄一案，智慧財產及商 […]",
+      "tags": [
+        "監管",
+        "產品與平台"
+      ]
+    }
   }
 ]
