@@ -92653,5 +92653,272 @@
         "資料中心"
       ]
     }
+  },
+  {
+    "event_id": "evt-01a3a9cc1b56e18ab94d",
+    "article": {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published_at": "2026-12-05T19:49:32+00:00",
+      "short_snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-32ad753f1860cc3edfae",
+    "article": {
+      "title": "South Korea's record chip exports mask growing risks in China",
+      "url": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T22:53:12+00:00",
+      "short_snippet": "South Korea's semiconductor exports and shipments to China both hit record highs in November, but growing competition from Chinese memory chipmakers and signs of weakening commodity memory prices could slow growth at Samsung Electronics and SK Hynix in 2027.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1bf02935deb8dc257ca2",
+    "article": {
+      "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
+      "url": "https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T22:53:00+00:00",
+      "short_snippet": "China's AI labs have shown that Huawei's Ascend chips can run frontier models in production. What they have not settled is whether the domestic supply chain can build enough of them and make money doing it.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-79049ab6502f4beecaab",
+    "article": {
+      "title": "Quantum computers could break RSA by 2035; the bigger threat is a \"trust apocalypse\"",
+      "url": "https://www.digitimes.com/news/a20261204PD218/quantum-data-manufacturing-materials-finance.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-05T22:52:42+00:00",
+      "short_snippet": "Quantum computing will drive constructive innovation in four areas: manufacturing, materials, quantum finance, and big data. It will also bring disruptive innovation, and the hardest hit will be digital financial encryption, according to Ching-ray Chang, director of the Quantum Information Center, Chung Yuan Christian University. He expects quantum computing combined with AI to threaten RSA, today",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-02043767cce7e0f6829a",
+    "article": {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://news.ycombinator.com/item?id=50780836",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T04:03:56+00:00",
+      "short_snippet": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 189 # Comments: 51",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0118cdf90d0f21f3e552",
+    "article": {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://news.ycombinator.com/item?id=50780294",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T02:30:00+00:00",
+      "short_snippet": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 62 # Comments: 7",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9cef888d608ddd98e1d9",
+    "article": {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://news.ycombinator.com/item?id=50779419",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T00:06:28+00:00",
+      "short_snippet": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 296 # Comments: 99",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4cc1891743dd491d8764",
+    "article": {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://news.ycombinator.com/item?id=50779417",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T00:06:27+00:00",
+      "short_snippet": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 66 # Comments: 38",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dd6ea3cef30eb806500c",
+    "article": {
+      "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
+      "url": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T08:00:35+00:00",
+      "short_snippet": "比利時研究團隊利用人工智慧（AI）解析酒精帶來的厚實口感、香氣與溫熱感，找出能讓無酒精飲料喝起來更像真酒的成分 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b3cc7a5ecd2b287b5ccc",
+    "article": {
+      "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
+      "url": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T07:00:33+00:00",
+      "short_snippet": "墨爾本大學團隊發表生成式 AI 框架 DiffX-P3，結合邊坡破壞物理、歷史山崩經驗與機率預測，只用早期地表 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-88a80fd99773faaa2cbf",
+    "article": {
+      "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
+      "url": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T06:00:25+00:00",
+      "short_snippet": "人工智慧（AI）正快速改變旅館、會展與觀光產業。Market.us 估計，全球旅宿與觀光 AI 市場 2024 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-80f4d3493e44dafd98dc",
+    "article": {
+      "title": "Supermicro 的 DCBBS 架構結合 AI 驅動的軟體及服務，統一管理資料中心基礎設施及日常營運",
+      "url": "https://technews.tw/2026/12/06/supermicro-%e7%9a%84-dcbbs-%e6%9e%b6%e6%a7%8b%e7%b5%90%e5%90%88-ai-%e9%a9%85%e5%8b%95%e7%9a%84%e8%bb%9f%e9%ab%94%e5%8f%8a%e6%9c%8d%e5%8b%99%ef%bc%8c%e7%b5%b1%e4%b8%80%e7%ae%a1%e7%90%86%e8%b3%87/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T06:00:24+00:00",
+      "short_snippet": "Super Micro Computer 12 月 2 日宣布，已開始大批量生產及交付擴充後的資料中心模組化解 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8b084b9edb928893220c",
+    "article": {
+      "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
+      "url": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T05:30:07+00:00",
+      "short_snippet": "麻省理工學院（MIT）教授雪利·特克爾（Sherry Turkle）日前在 MIT 一場 AI 玩具講座上表示 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d82886a9e3a36fb3b996",
+    "article": {
+      "title": "Nvidia 收緊 AI 伺服器出口審查，傳仁寶、華碩部分出貨喊停",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T04:38:40+00:00",
+      "short_snippet": "美國持續收緊先進 AI 晶片出口管制，台灣 AI 伺服器供應鏈也受到波及。Nvidia 日前向美國證券交易委員 […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aab7740459b1055347bc",
+    "article": {
+      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
+      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T03:34:41+00:00",
+      "short_snippet": "亞馬遜旗下低軌衛星服務 Amazon Leo 布局台灣市場，也讓國內 5G 毫米波與低軌衛星的頻譜配置成為電信 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f3590505ed9fdad0e06f",
+    "article": {
+      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
+      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T02:43:56+00:00",
+      "short_snippet": "蘋果預計於 2027 年春季推出標準版 iPhone 18，不過近期頻傳量產時程延後。據微博爆料人士「定焦數碼 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d3c9195fbd78f9f02250",
+    "article": {
+      "title": "庫克現身台積電美國廠動土典禮，重申台積電合作布局",
+      "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T02:33:09+00:00",
+      "short_snippet": "台積電美國亞利桑那州晶片製造園區第五期工程正式動土，蘋果執行董事長庫克（Tim Cook）也親自出席典禮。庫克 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-760d3ee3faf267adffdb",
+    "article": {
+      "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
+      "url": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T02:30:15+00:00",
+      "short_snippet": "三名曾參與馬斯克（Elon Musk）旗下人工智慧公司 xAI 創立的成員，11 月 24 日宣布成立新創公司 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a072ec94f1722180a089",
+    "article": {
+      "title": "有 AI 就不用再死記了？劍橋學者堅持要學生「背書」的理由是這個",
+      "url": "https://technews.tw/2026/12/06/cambridge-professor-explains-why-students-need-facts-in-the-ai-era/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T02:00:31+00:00",
+      "short_snippet": "「我們不用再背東西了吧？反正都 Google 得到」，2016 年，謝夫林（Henry Shevlin）在紐約 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-89a3018d25f202557c82",
+    "article": {
+      "title": "美國封鎖境外算力！AI 新雲風暴來襲，台廠供應鏈如何接招？",
+      "url": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T01:00:06+00:00",
+      "short_snippet": "美國川普政府祭出新政，對高階晶片流向中國再拉高層級，金融市場也因美中晶片大戰升級再引發一波震盪。由於此次美國出 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
   }
 ]
