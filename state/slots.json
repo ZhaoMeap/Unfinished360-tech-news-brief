@@ -15456,6 +15456,30 @@
           "status": "目前無法取得（介面保留，尚未接入 API）"
         }
       ]
+    },
+    "daily-2026-12-06-0917": {
+      "scheduled_slot_id": "daily-2026-12-06-0917",
+      "scheduled_at_utc": "2026-12-06T01:17:00+00:00",
+      "actual_started_at_utc": "2026-12-06T08:51:05.106824+00:00",
+      "completed_at_utc": null,
+      "status": "running",
+      "catch_up": true,
+      "run_id": "47629979761",
+      "output_file": null,
+      "attempts": 1,
+      "previous_attempts": []
+    },
+    "daily-2026-12-06-1517": {
+      "scheduled_slot_id": "daily-2026-12-06-1517",
+      "scheduled_at_utc": "2026-12-06T07:17:00+00:00",
+      "actual_started_at_utc": "2026-12-06T08:51:05.106824+00:00",
+      "completed_at_utc": null,
+      "status": "running",
+      "catch_up": true,
+      "run_id": "47629979761",
+      "output_file": null,
+      "attempts": 1,
+      "previous_attempts": []
     }
   }
 }
