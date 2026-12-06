@@ -15640,6 +15640,18 @@
           "status": "目前無法取得（介面保留，尚未接入 API）"
         }
       ]
+    },
+    "daily-2026-12-06-2117": {
+      "scheduled_slot_id": "daily-2026-12-06-2117",
+      "scheduled_at_utc": "2026-12-06T13:17:00+00:00",
+      "actual_started_at_utc": "2026-12-06T18:13:21.858234+00:00",
+      "completed_at_utc": null,
+      "status": "running",
+      "catch_up": true,
+      "run_id": "47683871625",
+      "output_file": null,
+      "attempts": 1,
+      "previous_attempts": []
     }
   }
 }
