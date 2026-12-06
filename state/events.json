@@ -92920,5 +92920,170 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-c99098d106cb0b0ca28a",
+    "article": {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "published_at": "2026-12-06T16:21:15+00:00",
+      "short_snippet": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-20cb8c9f49f6782f5722",
+    "article": {
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "source": "The Verge",
+      "published_at": "2026-12-06T14:00:00+00:00",
+      "short_snippet": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]",
+      "tags": [
+        "Big Tech",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-63e1f17eb02fd676dbc2",
+    "article": {
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "source": "The Verge",
+      "published_at": "2026-12-06T13:00:00+00:00",
+      "short_snippet": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-acadd84f53bd199b6369",
+    "article": {
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "url": "https://news.ycombinator.com/item?id=50785564",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T17:20:26+00:00",
+      "short_snippet": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 3 # Comments: 0",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aece1c953c9cecbaebcd",
+    "article": {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://news.ycombinator.com/item?id=50785466",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T17:08:35+00:00",
+      "short_snippet": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 12 # Comments: 0 https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1533ec88e1b6d476bf46",
+    "article": {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://news.ycombinator.com/item?id=50785014",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T16:20:37+00:00",
+      "short_snippet": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 128 # Comments: 12",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-53f76c8fba98ca14d380",
+    "article": {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://news.ycombinator.com/item?id=50784182",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T14:46:23+00:00",
+      "short_snippet": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 190 # Comments: 90",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a06f9b752837afba5bb3",
+    "article": {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://news.ycombinator.com/item?id=50783703",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T13:36:11+00:00",
+      "short_snippet": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 327 # Comments: 156 https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1d6feacd4f584b4a1e4a",
+    "article": {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://news.ycombinator.com/item?id=50781892",
+      "source": "Hacker News",
+      "published_at": "2026-12-06T07:53:47+00:00",
+      "short_snippet": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 240 # Comments: 118",
+      "tags": [
+        "半導體",
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b1fbb6e25e36b7839b52",
+    "article": {
+      "title": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+      "url": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T16:00:00+00:00",
+      "short_snippet": "隨著人工智慧（AI）大幅提升小型團隊產出程式碼的速度，紐約金融科技新創 Bayesline 正將「快速決策」與 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e5abd219b1087a1c905c",
+    "article": {
+      "title": "傳遭 Nvidia 要求暫停 AI 伺服器出貨，仁寶、華碩發重訊澄清",
+      "url": "https://finance.technews.tw/2026/12/06/nvidia-ai-server-compal-asus-2/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T10:53:58+00:00",
+      "short_snippet": "針對外媒報導 Nvidia 因應美國出口管制措施，要求部分台灣 AI 伺服器合作夥伴暫停出貨，並點名仁寶、華碩 […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cc7c205022d383520931",
+    "article": {
+      "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
+      "url": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-06T09:00:16+00:00",
+      "short_snippet": "普林斯頓大學（Princeton University）研究團隊發表一項結合活體腦細胞與微電子的新型三維計算裝 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
