@@ -97789,5 +97789,363 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-ab54aee8fed58cfbedbc",
+    "article": {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "官方：Google",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "short_snippet": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-12209bdd0e40eb459a22",
+    "article": {
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+      "source": "官方：Google",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "short_snippet": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-87e8f12e84d87c2facf7",
+    "article": {
+      "title": "Discover 2026’s top movies and shows on Google TV",
+      "url": "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/",
+      "source": "官方：Google",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "short_snippet": "Illustration of the “Best of 2026” logo in Google colors surrounded by the different category icons.",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-84ad7c5fd317348f41f4",
+    "article": {
+      "title": "Bringing the Gemini agent to businesses everywhere",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "官方：Google",
+      "published_at": "2026-12-09T14:30:00+00:00",
+      "short_snippet": "Video advertising the Gemini agent for businesses",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-247bd2a8b955afd710cc",
+    "article": {
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "source": "The Verge",
+      "published_at": "2026-12-09T21:00:00+00:00",
+      "short_snippet": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into bringing Huang back, the move fit a […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d03bdab1a23b42dfad6a",
+    "article": {
+      "title": "YouTube now shows different thumbnails to different people",
+      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "source": "The Verge",
+      "published_at": "2026-12-09T19:47:51+00:00",
+      "short_snippet": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with different audiences,\" according to YouTube CEO Neal Mohan. \"Someone […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-31c1fdc4ae63f613d1b8",
+    "article": {
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-09T19:30:00+00:00",
+      "short_snippet": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (with code WS24GCIUE2) in one of two colors for $59.99 ($30 off) , which matches […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-89a981abf63b1ed87dfa",
+    "article": {
+      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge",
+      "published_at": "2026-12-09T18:20:18+00:00",
+      "short_snippet": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-83afee87d7dd8f1af62d",
+    "article": {
+      "title": "Kodak brings back microfilm as a backup against digital data loss",
+      "url": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+      "source": "The Verge",
+      "published_at": "2026-12-09T18:19:40+00:00",
+      "short_snippet": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms used to secure data in the wake of quantum computing and AI advancements. It said in a press release […]",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f6d84d852e3143af2fe5",
+    "article": {
+      "title": "Polymarket says gambling on anything is a First Amendment right",
+      "url": "https://www.theverge.com/policy/1053032/polymarket-utah-ban-first-amendment-lawsuit",
+      "source": "The Verge",
+      "published_at": "2026-12-09T18:17:38+00:00",
+      "short_snippet": "Polymarket is suing Utah over its attempt to ban prediction markets, arguing that it violates the right to free speech. In a lawsuit filed on Tuesday, Polymarket calls itself a \"publisher,\" claiming the \"speech\" it generates is protected by the First Amendment - and so are the trades directly tied to it, as reported earlier […]",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b529b5676cc8961ef22c",
+    "article": {
+      "title": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+      "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "source": "The Verge",
+      "published_at": "2026-12-09T18:15:00+00:00",
+      "short_snippet": "As automakers rush to add AI features to their vehicles, Rivian is bringing in some of the industry's biggest names: OpenAI and Anthropic. The company announced today that it is integrating both AI labs' models - OpenAI's GPT-Live voice model and Anthropic's Claude - into its Rivian Intelligence software platform. Drivers will be able to […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8661f6259708fc492e44",
+    "article": {
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://news.ycombinator.com/item?id=50828924",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T21:12:15+00:00",
+      "short_snippet": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 7 # Comments: 0",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9cdd247691a902a8819d",
+    "article": {
+      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds",
+      "url": "https://news.ycombinator.com/item?id=50828826",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T21:04:49+00:00",
+      "short_snippet": "Article URL: https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds Comments URL: https://news.ycombinator.com/item?id=50828826 Points: 23 # Comments: 9",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4ca74bfe4ef48a14615e",
+    "article": {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://news.ycombinator.com/item?id=50828791",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T21:02:22+00:00",
+      "short_snippet": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 9 # Comments: 4 https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ce5cc26d3452bf018c58",
+    "article": {
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://news.ycombinator.com/item?id=50828710",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T20:56:23+00:00",
+      "short_snippet": "Article URL: https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l Comments URL: https://news.ycombinator.com/item?id=50828710 Points: 20 # Comments: 3",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ea1080ebd889b7b5f068",
+    "article": {
+      "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+      "url": "https://news.ycombinator.com/item?id=50828392",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T20:34:25+00:00",
+      "short_snippet": "Article URL: https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/ Comments URL: https://news.ycombinator.com/item?id=50828392 Points: 18 # Comments: 7",
+      "tags": [
+        "Big Tech",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d61a8f0456e0b6bba9b9",
+    "article": {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://news.ycombinator.com/item?id=50827884",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T19:55:07+00:00",
+      "short_snippet": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 157 # Comments: 34",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c54a04231759c38423d2",
+    "article": {
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://news.ycombinator.com/item?id=50827147",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T19:05:35+00:00",
+      "short_snippet": "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 54 # Comments: 12",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6d89a6adc3e31b5fd1f1",
+    "article": {
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://news.ycombinator.com/item?id=50826766",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T18:43:50+00:00",
+      "short_snippet": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 180 # Comments: 76",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d53e28631258fecf1644",
+    "article": {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://news.ycombinator.com/item?id=50825328",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T17:06:21+00:00",
+      "short_snippet": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 183 # Comments: 167",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-701bdf7c6b417ef488f1",
+    "article": {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://news.ycombinator.com/item?id=50823377",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T14:59:58+00:00",
+      "short_snippet": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 411 # Comments: 148",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2f04620ff5e13fe501c4",
+    "article": {
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://news.ycombinator.com/item?id=50822260",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T13:21:22+00:00",
+      "short_snippet": "Hi HN, My name is John, and I made a new geometry kernel specifically for architectural designers. I built it on my own over the last year, with a lot of help from coding agents. It is 100% TypeScript and runs fully in the browser (or Node). No native code, no wasm. I'm releasing it open source under Apache 2.0. There is a base kernel, an interoperability add-on for STEP import and export, and an ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7ef6d4e6a23f3948f63d",
+    "article": {
+      "title": "Solve NCCL Communication Issues Faster with Runtime Diagnostics",
+      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-09T18:09:51+00:00",
+      "short_snippet": "The NVIDIA Collective Communication Library (NCCL) implements multi-GPU and multi-node communication primitives optimized for NVIDIA GPUs and networking. When...",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-28093f77227eb7cb7696",
+    "article": {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "官方：Hugging Face",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "short_snippet": "",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-43db9794c5546acd7bc5",
+    "article": {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "source": "官方：Hugging Face",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "short_snippet": "",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-39b148bd8d8c41677030",
+    "article": {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "source": "官方：Hugging Face",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "short_snippet": "",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9a8da32be6e11a410dc4",
+    "article": {
+      "title": "Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop",
+      "url": "https://www.servethehome.com/dell-xps-16-creator-edition-laptop-review/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-09T18:10:42+00:00",
+      "short_snippet": "Today we are looking at the NVIDIA RTX Spark version of Dell's flagship prosumer laptop, the XPS 16 Creator Edition. With NVIDIA's new silicon at its heart, the Creator Edition is positioned as Dell's most powerful and most premium XPS laptop The post Dell XPS 16 Creator Edition Review: NVIDIA Adds a Spark to Dell’s Prosumer Laptop appeared first on ServeTheHome .",
+      "tags": [
+        "半導體"
+      ]
+    }
   }
 ]
