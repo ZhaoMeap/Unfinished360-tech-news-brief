@@ -96561,5 +96561,855 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-8481e608cd3fc86bdb2e",
+    "article": {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "published_at": "2026-12-08T21:31:00+00:00",
+      "short_snippet": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7ccba5402bbbdc955271",
+    "article": {
+      "title": "Apple’s robot HomeView may launch next year",
+      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+      "source": "The Verge",
+      "published_at": "2026-12-08T21:25:51+00:00",
+      "short_snippet": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2e83a0f67c6f3ee9c6e7",
+    "article": {
+      "title": "With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case",
+      "url": "https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case",
+      "source": "The Verge",
+      "published_at": "2026-12-08T20:31:25+00:00",
+      "short_snippet": "When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a version with a built-in kickstand, better lens protection, an even larger battery, and a magnetic ring […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-228855923fcc2f459659",
+    "article": {
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "published_at": "2026-12-08T19:40:46+00:00",
+      "short_snippet": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5653d303420e2218aeb6",
+    "article": {
+      "title": "Booming demand, geopolitical chokepoints: How the global AI server supply chain is reshaping Asia",
+      "url": "https://www.digitimes.com/news/a20261209VL212/asia-supply-chain-demand-manufacturing-pcb.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T05:58:13+00:00",
+      "short_snippet": "Soaring capital expenditure from the world's largest cloud service providers (CSPs) is triggering a wave of factory investments across Asia. Even as suppliers pour billions into new manufacturing hubs, escalating US-China tech restrictions and shifting trade policies are forcing the AI server supply chain to constantly reroute and adapt.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a913b587af25d113dbf0",
+    "article": {
+      "title": "Japan widens overseas tech-transfer reporting rule to battery and chip-tool know-how",
+      "url": "https://www.digitimes.com/news/a20261209VL217/production-technology-materials-government-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T05:50:00+00:00",
+      "short_snippet": "Japanese manufacturers that shift production of battery materials, chipmaking-equipment components or precision machine-tool parts to countries outside a group of 27 exempted nations will have to notify the government before signing contracts, starting January 30, 2027. The change widens a technology-leakage prevention regime Tokyo launched two years ago; Kyodo News linked the move to China's tigh",
+      "tags": [
+        "半導體",
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7acc691209271af5dd06",
+    "article": {
+      "title": "SEMI raises 2028 chip equipment sales forecast to US$279 billion",
+      "url": "https://www.digitimes.com/news/a20261209VL226/equipment-forecast-sales-semi-2028.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T05:35:00+00:00",
+      "short_snippet": "SEMI has raised its forecast for global chipmaking equipment sales in 2028 to US$279 billion, up 21.6% from its July estimate of US$229.5 billion. DRAM equipment accounts for about 44% of the upward revision, as memory makers expand production of high-bandwidth memory (HBM) for artificial intelligence (AI) systems and upgrade their manufacturing processes.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-634f2bb386859fda0648",
+    "article": {
+      "title": "Counterpoint Research: memory crunch reshapes 3Q26 smartphone and chipset markets",
+      "url": "https://www.digitimes.com/news/a20261209VL224/2026-dram-chipset-nand-shipments.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T04:57:42+00:00",
+      "short_snippet": "An acute global shortage of DRAM and NAND memory sent component costs surging in the third quarter of 2026, pushing global smartphone shipments down roughly 20% year-on-year to their lowest third-quarter level since 2012, according to Counterpoint Research.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aeb9718f7dd5f80da938",
+    "article": {
+      "title": "DeepSeek reportedly takes small stake in months-old robotics startup, widening its embodied AI bets",
+      "url": "https://www.digitimes.com/news/a20261209VL219/deepseek-startup-shanghai-robot.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T04:45:00+00:00",
+      "short_snippet": "DeepSeek has reportedly taken a stake in a Shanghai robotics startup registered only in August, its latest move in a string of embodied AI deals since the summer. The new stake is small, but STAR Market Daily said the deals mean DeepSeek has now backed both robot hardware and robot \"brain\" model teams within three months.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-23b4ea3fe6197fa48fde",
+    "article": {
+      "title": "Japan's 20GW-plus AI data center push by fiscal 2035 hinges on power",
+      "url": "https://www.digitimes.com/news/a20261209VL221/data-center-capacity-2035-government-investment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T04:30:00+00:00",
+      "short_snippet": "Japan aims to add more than 20GW of AI-driven data center capacity by fiscal 2035 under its new growth strategy, and says it will need about 30GW of power infrastructure to support it. Analysts say securing enough electricity is the key issue for the sector.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ef840c88d1cf38d77bb3",
+    "article": {
+      "title": "US charges Chinese businessman in alleged Megaspeed scheme to divert Nvidia servers to China",
+      "url": "https://www.digitimes.com/news/a20261209VL228/nvidia-chips-supermicro-2025.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T04:10:39+00:00",
+      "short_snippet": "US prosecutors have charged a Chinese businessman with conspiring to divert servers containing Nvidia chips to China on behalf of Singapore-based cloud firm Megaspeed. The charges mark the most direct link yet between the company at the center of the Nvidia scandal and alleged export violations.",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dcc14a0509f7a0598fef",
+    "article": {
+      "title": "China weighs NAND tech export curbs that could hit Samsung, SK Hynix",
+      "url": "https://www.digitimes.com/news/a20261209VL220/samsung-technology-nand-sk-hynix-design.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T03:55:00+00:00",
+      "short_snippet": "China is weighing export restrictions on NAND flash design technology that could affect Samsung Electronics and SK Hynix, both of which have reportedly licensed patents from Chinese rival Yangtze Memory Technologies (YMTC). The proposal covers wafer bonding, a technique Samsung has adopted for its next-generation NAND flash memory.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a47abadd329a406da7de",
+    "article": {
+      "title": "BIS controls accelerate on-premises AI growth as Phison prepares for 2Q27 orders",
+      "url": "https://www.digitimes.com/news/a20261209PD213/phison-growth-inventory-supply-chain-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T03:20:00+00:00",
+      "short_snippet": "The US Department of Commerce's Bureau of Industry and Security (BIS) has recently launched investigations into the AI server supply chain, placing both Southeast Asia and China under tighter scrutiny and sparking concerns over NAND flash pricing.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f80296219de64aabe5aa",
+    "article": {
+      "title": "Samsung to buy data center cooling firm Modexus for US$14.5 billion",
+      "url": "https://www.digitimes.com/news/a20261209VL215/samsung-data-center-cooling-business-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T03:15:00+00:00",
+      "short_snippet": "Samsung Electronics has agreed to buy Modexus Solutions for about US$14.5 billion in cash. The deal, Samsung's largest to date, would expand its business supplying cooling equipment to North American cloud companies as they build out AI data centers.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-764a6f64ff5ee0693414",
+    "article": {
+      "title": "Supermicro says export curbs on Southeast Asia, Brazil touch only a small share of sales",
+      "url": "https://www.digitimes.com/news/a20261209VL210/supermicro-sales-business-brazil-asia.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T03:13:36+00:00",
+      "short_snippet": "Super Micro Computer is downplaying the business impact of tightened US export rules and investigations into former employees, telling investors its exposure to the newly restricted markets is low and that customer screening is built into how it sells AI servers. Speaking at the Raymond James TMT and Consumer Conference on December 7, 2026, Michael Staiger, Supermicro's senior vice president of co",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1d5c82b8404fc3bb5fe1",
+    "article": {
+      "title": "AMD's China exposure: why its 22% revenue share doesn't carry Nvidia's export risk",
+      "url": "https://www.digitimes.com/news/a20261209PD215/amd-nvidia-revenue-business-pc.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T03:00:21+00:00",
+      "short_snippet": "Congressional scrutiny of Nvidia's export-control compliance has drawn attention to AMD's large China business, but analysts say AMD's China exposure differs materially from Nvidia's. AMD says most of its China and Hong Kong revenue comes from PC, game console and CPU products that export controls do not cover.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-32ad319d314f19433c0f",
+    "article": {
+      "title": "Drone industry will trend toward modularization and vertical integration, says ITRI",
+      "url": "https://www.digitimes.com/news/a20261209PD216/itri-market-vertical-integration-forecast-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T02:55:00+00:00",
+      "short_snippet": "On December 8, the Industrial Technology Research Institute (ITRI) released its forecast for Taiwan's manufacturing sector along with observations on industry trends, including recent developments in the unmanned vehicle industry. ITRI expects the global unmanned vehicle market to reach US$47 billion by 2030, with aerial drones accounting for the largest share at US$36.07 billion, while unmanned g",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5af8e2a3bf11bfbf97c5",
+    "article": {
+      "title": "Intel says Intel 3 supply, not roadmap, will set the pace of its 2027 server growth",
+      "url": "https://www.digitimes.com/news/a20261209VL209/intel-2027-intel-3-roadmap-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T02:47:33+00:00",
+      "short_snippet": "Intel's ability to ride a fast-growing server CPU market in 2027 will depend less on its product roadmap than on how quickly it can add Intel 3 wafers and advanced packaging substrates, according to John Pitzer, Intel's corporate vice president of global treasury and investor relations. Speaking at Wells Fargo's 10th Annual TMT Summit on December 8, 2026, Pitzer said that through early 2028, \"mark",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5e26ebb480b229b26395",
+    "article": {
+      "title": "Taiwan advances radiation-resistant chips as AI computing heads into space",
+      "url": "https://www.digitimes.com/news/a20261209PD214/data-taiwan-spacex-nvidia-infrastructure.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T02:45:00+00:00",
+      "short_snippet": "AI data centers have become increasingly unwelcome in local communities due to their enormous power consumption and limited contribution to job creation. Following the US congressional elections, lawmakers could introduce legislation restricting the construction of AI data centers.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2e5b41078868664263c1",
+    "article": {
+      "title": "Synopsys tells analysts AI models need its chip design tools rather than replace them",
+      "url": "https://www.digitimes.com/news/a20261209VL208/synopsys-design-eda-earnings-ip.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T02:33:33+00:00",
+      "short_snippet": "Synopsys used its fourth-quarter earnings call on December 8 to answer a question hanging over the chip design software industry: whether large language models could make its tools redundant. Chief executive Sassine Ghazi argued the opposite. He said AI is increasing customers' use of Synopsys software, and he set out how the company plans to charge for it. That includes a royalty-based chip IP mo",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-803a553105bd4eaa6310",
+    "article": {
+      "title": "Nvidia to equip open AI-RAN research hub at Yonsei under South Korea government deal",
+      "url": "https://www.digitimes.com/news/a20261209VL205/nvidia-government-hardware-equipment-ericsson.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T02:08:13+00:00",
+      "short_snippet": "South Korea has secured in-kind hardware from Nvidia to build a shared testbed for AI-powered base stations. The deal gives smaller Korean equipment and software firms access to infrastructure they could not easily afford alone. The agreement turns the country's AI radio access network (AI-RAN) targets into physical capacity.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2322d4e8409d9c655fe2",
+    "article": {
+      "title": "Y.S. Tech makes AI computing cooling its top priority, expects revenue contribution from 2027",
+      "url": "https://www.digitimes.com/news/a20261209PD201/cooling-2027-revenue-hpc-business.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:56:25+00:00",
+      "short_snippet": "Taiwanese cooling fan maker Y.S. Tech has made AI high-performance computing (HPC) its top priority and expects the business to start contributing revenue in 2027, president Robert Liu said. The company aims for better operating results in 2027 than in 2026.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7643e0a7ae676f9df4a4",
+    "article": {
+      "title": "Taiwan prosecutors seek nine-year term for ex-Co-Tech, TUC executive in copper foil secrets case",
+      "url": "https://www.digitimes.com/news/a20261209PD203/technology-tuc-development-copper-foil-2024.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:54:28+00:00",
+      "short_snippet": "Taiwan's Yunlin District Prosecutors Office has indicted Yun-hsing Song, a former senior research and development executive at Co-Tech Development and Taiwan Union Technology (TUC), and asked the court to sentence him to nine years in prison for allegedly reproducing and leaking core trade secrets to Chinese competitor Jiujiang Defu Technology.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c255cf5dc1f04d6f409c",
+    "article": {
+      "title": "TCA chairman urges members to track end users as US steps up AI chip oversight",
+      "url": "https://www.digitimes.com/news/a20261209PD204/taiwan-tca-government-chairman-moea.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:52:39+00:00",
+      "short_snippet": "Taiwanese companies' know-your-customer (KYC) checks should cover not only their direct customers but also their customers' customers, all the way to the end user, Jason Chen, chairman of the Taipei Computer Association (TCA), said as the US steps up oversight of AI chips amid smuggling concerns involving some Taiwanese companies.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9b3bba0fbbd78463efbe",
+    "article": {
+      "title": "Anthropic bars Claude from developing new ways to break widely used encryption",
+      "url": "https://www.digitimes.com/news/a20261209VL203/anthropic-claude-security-openai.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:48:56+00:00",
+      "short_snippet": "Anthropic has banned every customer, including vetted security researchers, from using its Claude models to develop new or improved methods of breaking widely used cryptography, signaling how quickly AI's mathematical abilities have become a security concern for governments, the crypto industry, and the AI labs themselves. The move comes days after Anthropic and OpenAI disclosed that their unrelea",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-20aa0554a91a89035941",
+    "article": {
+      "title": "Nvidia quits Science Based Targets initiative after hitting 2030 goals early",
+      "url": "https://www.digitimes.com/news/a20261209VL201/nvidia-2030-electricity-bloomberg-2023.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:35:58+00:00",
+      "short_snippet": "Nvidia has left the Science Based Targets initiative (SBTi), the main external benchmark for corporate climate pledges, without yet setting new targets. Investors and environmental groups say the timing is a concern. The company's goals measured efficiency rather than total emissions, while demand for its AI chips, and the electricity needed to run them, keeps rising.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-88849cf462cebb77bee4",
+    "article": {
+      "title": "South Korea's EV market grows as imports exceed 40%, raising manufacturing concerns",
+      "url": "https://www.digitimes.com/news/a20261208PD231/market-manufacturing-production-price-competitiveness.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:30:00+00:00",
+      "short_snippet": "Chinese EV makers are expanding into overseas markets on the strength of price advantages and smart-driving technology, extending the threat to South Korea's auto industry beyond vehicle sales to its parts and battery supply chains. As electrification advances, market growth could translate into higher imports and further weaken South Korea's manufacturing base if the country cannot improve its do",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-eb26c92734fb21d35cbe",
+    "article": {
+      "title": "Adani plans INR1 trillion Telangana data center build targeting 1.5GW",
+      "url": "https://www.digitimes.com/news/a20261209VL207/adani-data-center-telangana-capacity-investment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:25:00+00:00",
+      "short_snippet": "The Adani Group plans to build about 1.5GW of data center capacity in a single Indian state over the next five years, roughly matching India's entire operational capacity today. The INR1 trillion (about US$10.8 billion) commitment for Telangana makes data centers a central plank of the conglomerate's infrastructure expansion, and the commitment led a wave of data center pledges at a state investme",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-18dd6baa64ec163d0460",
+    "article": {
+      "title": "JCET unveils five advanced packaging technology strategies for AI, HPC, HBM",
+      "url": "https://www.digitimes.com/news/a20261208PD225/packaging-jcet-hpc-demand-hbm.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:22:30+00:00",
+      "short_snippet": "As demand for AI infrastructure, high-performance computing (HPC), data centers, and high-bandwidth memory (HBM) heats up, these applications have become important growth drivers for the global semiconductor market. China's OSAT leader JCET said it is investing in five technology areas to address data centers' full supply-chain requirements for computing power, memory, interconnects, and power del",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a92362c7e913f0c3b4e1",
+    "article": {
+      "title": "Nvidia's first compliance chief will answer to a CEO under investigation",
+      "url": "https://www.digitimes.com/news/a20261208VL215/nvidia-ceo-investigation-security.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:21:17+00:00",
+      "short_snippet": "Nvidia has hired executive search firm Russell Reynolds Associates to find its first chief compliance officer. The appointment is meant to answer criticism that, as the world's most valuable chipmaker grew into a pillar of the AI economy, nobody below Jensen Huang was clearly responsible for keeping it within the rules.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e5faa9b62b84c5599663",
+    "article": {
+      "title": "LG Electronics India enters automotive electronics with telematics production from 2028",
+      "url": "https://www.digitimes.com/news/a20261209VL206/lg-electronics-telematics-production-2028-automotive.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:20:00+00:00",
+      "short_snippet": "LG Electronics India is taking its first step beyond home appliances and televisions into the vehicle cockpit, betting that locally made connected-car hardware can lift its business-to-business revenue and give its Korean parent's automotive arm a manufacturing base in one of the world's fastest-growing car markets.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-af785b826f0f8ef8dbf4",
+    "article": {
+      "title": "MiniMax says SSDs beat HBM for AI inference, at a fraction of the cost",
+      "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:11:18+00:00",
+      "short_snippet": "The Chinese model developer says moving the KV cache onto China-made NVMe drives cuts memory cost per gigabyte by 99.4% and raises throughput above an all-HBM setup.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-868b0d4abbc434aee989",
+    "article": {
+      "title": "LCY Group president to pitch Taiwan-Japan chip materials partnership at SEMICON Japan",
+      "url": "https://www.digitimes.com/news/a20261209PD206/materials-lcy-technology-taiwan-manufacturing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:10:26+00:00",
+      "short_snippet": "LCY Group President Bowei Lee will urge Japanese semiconductor materials makers to team up with Taiwan through technology cooperation, production joint ventures, and a shared global footprint, in a keynote at SEMICON Japan in Tokyo, the industry's annual trade show.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-33fdf56676d58384d8f0",
+    "article": {
+      "title": "Ability Enterprise posts 30.82% monthly revenue jump, takes stake in post-quantum security firm",
+      "url": "https://www.digitimes.com/news/a20261209PD208/ability-enterprise-revenue-2026-cybersecurity-shipments.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-09T01:06:59+00:00",
+      "short_snippet": "Taiwanese optics maker Ability Enterprise Co. said its November 2026 consolidated revenue rose 30.82% from October to NT$1.311 billion (US$39.74 million) as customer project shipments picked up, and that it has teamed up with sister company Honlynn to become the largest shareholder of cybersecurity firm Creating Cloud Technology.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5f847c32642da97f865f",
+    "article": {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://news.ycombinator.com/item?id=50818064",
+      "source": "Hacker News",
+      "published_at": "2026-12-09T03:30:24+00:00",
+      "short_snippet": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 148 # Comments: 49",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8dd823a70ffabb4bc4dc",
+    "article": {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://news.ycombinator.com/item?id=50813672",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T19:57:30+00:00",
+      "short_snippet": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 289 # Comments: 106",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f353b9e2d6e96c0a58e6",
+    "article": {
+      "title": "Copilot Fusion",
+      "url": "https://news.ycombinator.com/item?id=50811663",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T17:50:55+00:00",
+      "short_snippet": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/item?id=50811663 Points: 184 # Comments: 113 https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-59aeef2f22658bbbd98a",
+    "article": {
+      "title": "Nano Banana 3",
+      "url": "https://news.ycombinator.com/item?id=50810966",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T17:03:55+00:00",
+      "short_snippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 954 # Comments: 476 https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2db8b206207c62e3d20c",
+    "article": {
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://news.ycombinator.com/item?id=50810109",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T16:04:57+00:00",
+      "short_snippet": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments URL: https://news.ycombinator.com/item?id=50810109 Points: 141 # Comments: 114",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dd3328d3d7bf3dee1e6b",
+    "article": {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T14:25:02+00:00",
+      "short_snippet": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work o",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0922c37109337755ccea",
+    "article": {
+      "title": "Local LLM development is here?",
+      "url": "https://news.ycombinator.com/item?id=50806994",
+      "source": "Hacker News",
+      "published_at": "2026-12-08T11:43:29+00:00",
+      "short_snippet": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 314 # Comments: 309",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-515ad748ff1bd072b28f",
+    "article": {
+      "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+      "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-08T15:33:42+00:00",
+      "short_snippet": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
+      "tags": [
+        "AI",
+        "半導體",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-239422f869ea277b8946",
+    "article": {
+      "title": "從 70 億美元開發案到台式便當，直擊台積電赴美投資效應",
+      "url": "https://technews.tw/2026/12/09/tsmc-us-investment-impact-development-bento/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T06:00:57+00:00",
+      "short_snippet": "台積電赴美投資 2,650 億美元，在鳳凰城，美國開發商赴新竹科學園區取經，規劃 70 億美元科技新城；台灣供 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bc3f1d4f287b54e65e7a",
+    "article": {
+      "title": "蘋果多項服務集體「斷線」！App Store、Apple Music 疑遭波及無法正常使用",
+      "url": "https://technews.tw/2026/12/09/apple-confirms-ongoing-outage-affecting-apple-tv-apple-music-app-store/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T06:00:29+00:00",
+      "short_snippet": "蘋果系統狀態頁面證實，旗下多項服務於美國時間 8 日晚間出現異常，包括 App Store、Apple Mus […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f485c94e254d02880098",
+    "article": {
+      "title": "川普揚言對晶片課高關稅，韓國：赴美投資應由企業決定",
+      "url": "https://technews.tw/2026/12/09/south-korean-trade-minister-says-us-chip-investment-decisions-should-be-left-to-firms/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T05:50:16+00:00",
+      "short_snippet": "韓國產業通商部通商交涉本部長朴貞誠（Park Jung-sung）表示，考量半導體投資計畫所需資金規模龐大，因 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-23da35fe007a8ba15738",
+    "article": {
+      "title": "iPhone Duo 縮減產線，蘋果新產品形態再迎市場考驗",
+      "url": "https://technews.tw/2026/12/09/iphone-duo-scale-back-production-lines/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T05:47:18+00:00",
+      "short_snippet": "繼去年主打極致輕薄設計的 iPhone Air 傳出大幅減產後，蘋果今年推出的首款摺疊手機 iPhone Du […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-deada4ac0ed8a2f0d8bf",
+    "article": {
+      "title": "三星也跟進？One UI 9.5 曝光類動態島設計",
+      "url": "https://technews.tw/2026/12/09/one-ui-9-5-galaxy-phone-dynamic-island/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T05:34:33+00:00",
+      "short_snippet": "蘋果於 2022 年推出 iPhone 14 Pro 系列時，首度導入動態島設計，隨後陸續有 Android […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-95463e841299aae9bc06",
+    "article": {
+      "title": "Anthropic 收緊 Claude 使用限制，嚴禁破解加密技術",
+      "url": "https://infosecu.technews.tw/2026/12/09/anthropic-updates-claude-s-usage-policy-and-cyber-safeguards-for-cryptanalysis/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T04:54:38+00:00",
+      "short_snippet": "Anthropic 公告表示，有鑑於近期各項技術進展使 Claude 模型在密碼學中找出弱點，Anthropi […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8dc9276ea962ada668ee",
+    "article": {
+      "title": "傳蘋果目標明年底前推出機械臂版 HomeView",
+      "url": "https://technews.tw/2026/12/09/apple-robotic-arm-homeview-launch-next-year/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T04:30:10+00:00",
+      "short_snippet": "綜合中媒及港媒引述外電消息報導，蘋果（Apple）正爭取在 2027 年底前推出由人工智慧（AI）驅動的桌面機 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b65d5ea72c45b595f7ae",
+    "article": {
+      "title": "美媒：中國強調支持消費穩定房地產，但重心仍在增強科技實力",
+      "url": "https://finance.technews.tw/2026/12/09/china-backs-consumption-and-property-stability-prioritizes-tech/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T04:20:50+00:00",
+      "short_snippet": "在中央經濟工作會議召開前舉行的中共政治局會議，中國領導人再次承諾支持消費、穩定房地產行業，但分析人士認為，中國 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fe661ba53f714d0bc7db",
+    "article": {
+      "title": "AI 五小時揪出遠方天體，多倫多大學博士生靠 Claude 發現矮行星候選者",
+      "url": "https://technews.tw/2026/12/09/anthropics-latest-discovery-is-out-of-this-world/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T04:00:19+00:00",
+      "short_snippet": "多倫多大學博士生 Nolan Koblischke 以 Anthropic Claude 搜尋公開望遠鏡影像， […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a121fee44ec53943b4a1",
+    "article": {
+      "title": "新思科技財報優 受惠 AI ASIC 需求、訂單創高",
+      "url": "https://finance.technews.tw/2026/12/09/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:55:04+00:00",
+      "short_snippet": "美國電子設計自動化（EDA）軟體商新思科技（Synopsys）財報出色，受惠客製化 AI 晶片（ASIC）帶動 […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-59e79b8e4ea520a3f6a3",
+    "article": {
+      "title": "科技股前瞻本益比遠低於消費股 大摩：強烈買進",
+      "url": "https://finance.technews.tw/2026/12/09/morgan-stanley-sees-strong-buy-signals-emerging-in-tech-stocks/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:50:50+00:00",
+      "short_snippet": "科技股近期重挫、企業獲利卻大幅攀升，導致估值顯著下滑。標準普爾 500 指數 11 大類股中，目前資訊科技、通 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e229ba15ce3bf8b8a4a6",
+    "article": {
+      "title": "抵禦 AI 網路攻擊，柯達 2027 年重啟微縮膠片稱可安全保存資料 500 年",
+      "url": "https://infosecu.technews.tw/2026/12/09/kodak-relaunch-microfilm/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:40:34+00:00",
+      "short_snippet": "據外媒報導，隨著 AI 模型越來越先進，資料要抵禦由 AI 驅動的網路攻擊也變得更加困難。為此，柯達決定重啟微 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3fb7912ef241dafb5295",
+    "article": {
+      "title": "英國逾 8 萬人研究：AI 情感依附恐增加個資外洩與被操控風險",
+      "url": "https://technews.tw/2026/12/09/a-british-government-agency-has-released-the-results-of-a-survey-on-topics-such-as-the-degree-of-human-attachment-to-ai/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:30:07+00:00",
+      "short_snippet": "英國 AI 安全研究院（AISI）12 月 8 日公布一系列研究結果，聚焦人工智慧如何影響人類情緒、判斷與行為 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-48971c335634c5e24df8",
+    "article": {
+      "title": "日本拚 30 年導入 35 萬台 AI 機器人、國產晶片「15 兆」日圓",
+      "url": "https://technews.tw/2026/12/09/japan-350k-ai-robots-15-trillion-yen-domestic-chips/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:25:15+00:00",
+      "short_snippet": "根據日本政府提出的草案內容顯示，日本政府目標在 2030 年導入 35 萬台 AI 機器人，且計劃將國產晶片銷 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0314096c74c3770a856f",
+    "article": {
+      "title": "李飛飛出任 AMD 首席科學家首發聲：AI 治理落後技術發展、籲建公共算力獨立檢驗",
+      "url": "https://infosecu.technews.tw/2026/12/09/fei-fei-li-amd-three-weeks-us-lacks-frontier-ai-evaluation/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:00:51+00:00",
+      "short_snippet": "素有「AI 教母」之稱的知名 AI 學者李飛飛，在超微（AMD）於 11 月中旬完成以 82 億美元股票收購其 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6827e6f5e51ba46f0c7c",
+    "article": {
+      "title": "崇越深度布局日本半導體市場，持續開展服務據點，攜手供應商前進參",
+      "url": "https://finance.technews.tw/2026/12/09/tsc-deepens-strategic-footprint-in-japans-semiconductor-market/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T03:00:45+00:00",
+      "short_snippet": "受惠全球 AI 與高效能運算（HPC）需求持續升溫，帶動矽晶圓、光阻及研磨液等先進製程材料銷售暢旺，加上客戶積 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-57069ee5e1b80143a836",
+    "article": {
+      "title": "800 V 普及之路仍漫長，安森美維持原有導入時程",
+      "url": "https://technews.tw/2026/12/09/800v-adoption-long-onsemi-maintains-schedule/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T02:59:02+00:00",
+      "short_snippet": "市場對 AI 資料中心導入 800 V 供電架構的時程仍存有分歧，不過，功率半導體大廠安森美（onsemi）執 […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-29f173bd7ab3121614d3",
+    "article": {
+      "title": "AI Agent 能自主做事了，為何企業還不敢放手？ 叡揚資訊解析可信任資料與治理成應用落地關鍵",
+      "url": "https://technews.tw/2026/12/09/ai-agents-autonomous-work-enterprise-trust-governance-deployment/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T02:56:10+00:00",
+      "short_snippet": "當企業對 AI 的關注從算力、模型轉向應用層面，考驗才正要開始。現在的 AI Agent 已能自主規劃流程、串 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7368e8e5750fad84293e",
+    "article": {
+      "title": "日月光突破封裝失效分析技術！一秒精準定位開短路，分析效率大幅提升",
+      "url": "https://technews.tw/2026/12/09/ase-achieves-breakthrough-in-ic-packaging-failure-analysis-technology/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T02:45:19+00:00",
+      "short_snippet": "日月光半導體宣布，正式導入獨家線上工作流程平台，可在一秒內精準識別低功耗元件封裝中的開路或短路（Open/Sh […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a347f20272a8d57fce59",
+    "article": {
+      "title": "兩家庭控 ChatGPT 涉兒子之死，英國醫界憂 AI 健康建議風險",
+      "url": "https://technews.tw/2026/12/09/ai-warning-from-doctors-as-families-blame-chatgpt-for-sons-deaths/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-09T02:40:46+00:00",
+      "short_snippet": "英國廣播公司（BBC）報導，美國與黎巴嫩兩個家庭指控，OpenAI 聊天機器人 ChatGPT 和兒子的死亡有 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
