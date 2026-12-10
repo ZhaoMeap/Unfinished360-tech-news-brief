@@ -99000,5 +99000,877 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-4dee5467bef3ee9907e0",
+    "article": {
+      "title": "Nikon targets AI chip packaging with large-panel lithography",
+      "url": "https://www.digitimes.com/news/a20261210VL230/nikon-packaging-equipment-ai-chip-panel.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T08:20:00+00:00",
+      "short_snippet": "Nikon is seeing strong customer interest in its digital lithography equipment for advanced semiconductor packaging as chipmakers explore larger panel formats to accommodate increasingly complex AI chips. The Japanese equipment maker plans to introduce a higher-throughput model in April 2027.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a643641f97002c764f19",
+    "article": {
+      "title": "Taiwan's trade surplus tops NT$6 trillion on strong chip, server exports",
+      "url": "https://www.digitimes.com/news/a20261210PD200/taiwan-exports-growth-demand-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T08:15:56+00:00",
+      "short_snippet": "Taiwan's exports rose 44.8% year-over-year to US$92.73 billion in November, marking 37 consecutive months of growth, according to preliminary customs trade figures released by the Department of Statistics, under Taiwan's Ministry of Finance (MOF).",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3391567bdc1eee6f6649",
+    "article": {
+      "title": "Walsin Technology posts 54% November revenue surge as AI server demand fuels expansion",
+      "url": "https://www.digitimes.com/news/a20261210PD232/walsin-component-demand-revenue-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:55:52+00:00",
+      "short_snippet": "Passive component manufacturer Walsin Technology said robust demand for AI-related applications, particularly AI servers, drove its November 2026 revenue up nearly 55% year-on-year to a record high for the month.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0ea0d47bec6ff73400f8",
+    "article": {
+      "title": "YMTC's seven-fab plan lands on a NAND market that has already turned",
+      "url": "https://www.digitimes.com/news/a20261210VL229/ymtc-nand-capacity-kioxia-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:55:00+00:00",
+      "short_snippet": "China's largest flash-memory maker is planning four more plants in Wuhan, according to people familiar with the matter. The new capacity would start arriving in the year analysts expect NAND prices to fall, and Kioxia and SK Hynix are the most exposed.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-be49c659514a06f25b34",
+    "article": {
+      "title": "Japan's HTL to set up facility supporting Tata Electronics' Dholera chip fab",
+      "url": "https://www.digitimes.com/news/a20261210VL207/photomask-equipment-supplier-india-fab-manufacturing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:53:35+00:00",
+      "short_snippet": "Japanese photomask equipment supplier HTL Co. Japan will set up a facility in India to support Tata Electronics' semiconductor fab in Dholera, Gujarat, Union Minister Ashwini Vaishnaw said on December 8, adding that New Delhi has asked the company to build critical equipment locally and help train Indian engineers.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-deea567d14183bcb4b68",
+    "article": {
+      "title": "Foxconn reportedly weighs India server production as rivals expand local AI hardware assembly",
+      "url": "https://www.digitimes.com/news/a20261210VL227/foxconn-hardware-production-dell-electronics.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:50:00+00:00",
+      "short_snippet": "Foxconn's interest in building servers in India would add the world's largest contract electronics manufacturer to a growing list of hardware makers, including HPE, Dell, Lenovo and Netweb Technologies, that have moved server assembly into the country as AI demand and tighter localization rules push buyers toward domestically built computing equipment.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b61994fec1d51a3aba20",
+    "article": {
+      "title": "SK Hynix eyes Malaysia memory packaging plant to diversify beyond China",
+      "url": "https://www.digitimes.com/news/a20261210VL222/sk-hynix-packaging-plant-testing-capacity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:46:35+00:00",
+      "short_snippet": "SK Hynix is considering building a memory chip packaging and testing plant in Malaysia as the South Korean chipmaker prepares for a sharp increase in DRAM production capacity. The investment would also help diversify its overseas conventional memory packaging operations, which are currently concentrated in China.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c09cb3181d80fa079453",
+    "article": {
+      "title": "Micron taps its Taiwan fab chief for global expansion; union cries foul over board swap",
+      "url": "https://www.digitimes.com/news/a20261210VL221/micron-taiwan-chairman-fab-capacity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:37:10+00:00",
+      "short_snippet": "Micron's Taiwan chief Dong-hui Lu is taking over the memory maker's global capacity build-out. The board changes he leaves behind have found themselves in the middle of a union fight.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c1ac9dcf6178b6f09cdf",
+    "article": {
+      "title": "NXP: cybersecurity is the ticket to AI data centers",
+      "url": "https://www.digitimes.com/news/a20261209PD236/nxp-cybersecurity-data-taipei-president.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:34:10+00:00",
+      "short_snippet": "NXP held its Innovation Technology Summit in Taipei on December 8, 2026, where Charles Dachs, NXP executive vice president and general manager of the Secure Connected Edge business, said cybersecurity has become essential as global investment in AI data centers reaches trillions of US dollars and a single day of downtime can cost hundreds of millions of US dollars in lost revenue opportunities.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b20e14aecf9e5b78a0e1",
+    "article": {
+      "title": "Gigabyte chief puts customers on notice over AI server transshipment",
+      "url": "https://www.digitimes.com/news/a20261210PD233/gigabyte-jensen-huang-chairman-nvidia-shanghai.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:33:30+00:00",
+      "short_snippet": "Gigabyte Technology will hold customers legally and contractually responsible if they move its products to countries or regions where they are not allowed, chairman Dandy Yeh said on December 10. He was speaking at the opening of the GAIFA computing center run by Giga Computing, Gigabyte's server subsidiary. Responding to recent questions about the AI industry and Gigabyte's shipments, Yeh said th",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e7fda26d652e3d351c2c",
+    "article": {
+      "title": "Nvidia expands AI push in chipmaking with Rapidus, Advantest, TEL",
+      "url": "https://www.digitimes.com/news/a20261210VL224/nvidia-advantest-rapidus-manufacturing-testing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:28:38+00:00",
+      "short_snippet": "Nvidia is expanding its AI push into semiconductor manufacturing through collaborations with Japan's Rapidus, Advantest and Tokyo Electron, targeting shorter chip development cycles, faster semiconductor testing and improved advanced packaging inspection.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-260cb93f03709ad78400",
+    "article": {
+      "title": "TSMC founder says Arizona unit cost is about twice Taiwan's",
+      "url": "https://www.digitimes.com/news/a20261210VL217/taiwan-arizona-tsmc-cost-morris-chang.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:17:46+00:00",
+      "short_snippet": "Making chips in Arizona still costs TSMC about twice as much per unit as in Taiwan, founder Morris Chang said, putting a figure on the price of the company's push to spread production beyond its home base.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3ef470ca9739daa98329",
+    "article": {
+      "title": "Taiwan weighs chip export curbs, raising risks for Samsung, SK Hynix",
+      "url": "https://www.digitimes.com/news/a20261210VL216/samsung-sk-hynix-taiwan-licensing-equipment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T07:11:55+00:00",
+      "short_snippet": "Samsung Electronics and SK Hynix could face disruptions to memory orders from Taiwanese AI server manufacturers as Taiwan considers expanding export controls on shipments to China beyond semiconductor manufacturing equipment to advanced chips and related products.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-93b5c395819006ecdc01",
+    "article": {
+      "title": "Tripod's November revenue hits record, 2026 target met early",
+      "url": "https://www.digitimes.com/news/a20261209PD229/tripod-pcb-revenue-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T06:43:36+00:00",
+      "short_snippet": "PCB maker Tripod Technology said November 2026 revenue reached a record monthly high on demand for memory modules, servers, and other markets, while cumulative revenue for the first 11 months of 2026 surpassed NT$100 billion (approx. US$3.03 billion), allowing it to reach its annual revenue target early.",
+      "tags": [
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8ec62705a5d484667abf",
+    "article": {
+      "title": "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers",
+      "url": "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T06:40:00+00:00",
+      "short_snippet": "NEDO and the Research Association for Advanced 3D Semiconductor Integration (RaaS) have developed foundational technologies for direct-bonded 3D stacking aimed at advanced semiconductors, including equipment, materials, dicing technologies, and evaluation devices for 12-inch wafers. The participants will pursue mass production and commercialization for AI semiconductors, high-performance computing",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-37ed788db90ce15d1cb2",
+    "article": {
+      "title": "TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach",
+      "url": "https://www.digitimes.com/news/a20261210VL226/tsmc-revenue-guidance-taiwan-chips.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T06:23:01+00:00",
+      "short_snippet": "TSMC's November revenue came in just below October's record but still 63.5% higher than a year earlier. The result leaves the company within comfortable reach of its fourth-quarter guidance, even after new US export rules forced it to turn away some advanced orders from Chinese chip designers.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7f6409b9f4760ef49d5d",
+    "article": {
+      "title": "Google to install its first on-premise quantum computer at MIT",
+      "url": "https://www.digitimes.com/news/a20261210VL223/mit-google-quantum-computer-commercial-quantum.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T04:29:18+00:00",
+      "short_snippet": "The Massachusetts Institute of Technology (MIT) will host Google's first on-premises commercial quantum computer, according to an announcement on December 9. This marks a change from Google's existing model of only giving users access to its quantum capabilities through the cloud, putting it closer to rivals like IBM that already place systems at customer sites.",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5857564afd44aec80fb0",
+    "article": {
+      "title": "Neousys Technology eyes 2027 growth from defense, semiconductor applications",
+      "url": "https://www.digitimes.com/news/a20261209PD240/growth-business-price-2027-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T04:17:57+00:00",
+      "short_snippet": "Driven by business growth and price adjustments following component price increases, rugged embedded systems maker Neousys Technology posted revenue of NT$1.932 billion (US$58.6 million) in the first three quarters of 2026, with earnings per share (EPS) of NT$10.63. Cumulative revenue for January to November 2026 reached NT$2.413 billion, up 55% year-over-year.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3deb3a629632974dda79",
+    "article": {
+      "title": "Taiwan opts for specialized small language models built on open-weight models, says digital minister",
+      "url": "https://www.digitimes.com/news/a20261210PD220/taiwan-language-data-funding-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T04:02:23+00:00",
+      "short_snippet": "Taiwan has both the capability and the funding to build large language models (LLMs) from scratch, but has chosen instead to develop small, specialized language models (SLMs) on top of international open-weight models, adapting them with local Taiwanese language data and domain expertise to suit the needs of its industries, Minister of Digital Affairs Yi-Jing Lin said at an AI forum in Singapore.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7650d9515eceeac596b6",
+    "article": {
+      "title": "China's smart EV ambitions confront a new bottleneck as US chip controls threaten to disrupt its automotive innovation cycle",
+      "url": "https://www.digitimes.com/news/a20261210VL214/automotive-automakers-manufacturing-chips-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-10T04:00:14+00:00",
+      "short_snippet": "China's smart EV manufacturers are confronting the potential spillover effects of US semiconductor export controls after the Bureau of Industry and Security (BIS) tightened restrictions on advanced computing chips on November 19.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a85b590b3cac68631a21",
+    "article": {
+      "title": "macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled",
+      "url": "https://news.ycombinator.com/item?id=50834526",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T06:51:04+00:00",
+      "short_snippet": "Article URL: https://lapcatsoftware.com/articles/2026/12/3.html Comments URL: https://news.ycombinator.com/item?id=50834526 Points: 65 # Comments: 4",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-530aef182795e7df9dd9",
+    "article": {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://news.ycombinator.com/item?id=50834275",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T06:20:01+00:00",
+      "short_snippet": "Article URL: https://github.com/apple-aiml-research/ml-simplefold Comments URL: https://news.ycombinator.com/item?id=50834275 Points: 18 # Comments: 0",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-729e14d8d7210c9b1414",
+    "article": {
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "url": "https://news.ycombinator.com/item?id=50833907",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T05:26:16+00:00",
+      "short_snippet": "an introduction to magical technology known as ultra-wideband(uwb). Comments URL: https://news.ycombinator.com/item?id=50833907 Points: 29 # Comments: 13",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9c929729d3899b5f8d8a",
+    "article": {
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://news.ycombinator.com/item?id=50833569",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T04:39:10+00:00",
+      "short_snippet": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 245 # Comments: 91",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-33fede161396132f525d",
+    "article": {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://news.ycombinator.com/item?id=50833479",
+      "source": "Hacker News",
+      "published_at": "2026-12-10T04:24:35+00:00",
+      "short_snippet": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 332 # Comments: 223",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-83f53d7fcbd43b0dff8a",
+    "article": {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "官方：Hugging Face",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "short_snippet": "",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6ec20511bc63ea6693da",
+    "article": {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treat",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-56f6b9b2d1838654ec96",
+    "article": {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners rem",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-93749ea5f98c582ddc37",
+    "article": {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM infer",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-57f21fa4cdc91e03ef2b",
+    "article": {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and s",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a2a1c1c31cbaaf875b25",
+    "article": {
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge ",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9488488e331b5640e614",
+    "article": {
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13974",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1d1236197b9a523ebeac",
+    "article": {
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "url": "https://arxiv.org/abs/2612.14029",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-59798186a5a5d2037329",
+    "article": {
+      "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+      "url": "https://arxiv.org/abs/2612.14034",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14034v1 Announce Type: new Abstract: Search agents must balance answer accuracy against the cost of tool calls. Existing methods optimize this trade-off over the policy's natural rollouts, treating the frontier of sampled endpoints as the best the policy can reach, and judge each search step only by its correctness or necessity. We instead track how answer reliability changes as tool ca",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1554b8ab79858e7ffa0d",
+    "article": {
+      "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+      "url": "https://arxiv.org/abs/2612.14069",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14069v1 Announce Type: new Abstract: Agents combining modules such as perception, dynamics and control must adapt without overwriting accurate ones, even when shared errors mix their effects. Motor learning credits errors to their source, recalls contexts and keeps accurate models locked. In factored contextual inference (FCI), each module keeps a sticky Chinese-restaurant-process conte",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3200296f4c6b3ec57725",
+    "article": {
+      "title": "Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm",
+      "url": "https://arxiv.org/abs/2612.14083",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14083v1 Announce Type: new Abstract: This study proposes an optimization method based on qualitative scores, specifically focusing on the similarity to nature-like features. The key to the proposed method is the utilization of a deep neural network trained for classifying depth images of objects, including natural objects. An evolutionary algorithm is employed to explore the parameters ",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-35f14eaff60dab5fc067",
+    "article": {
+      "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "url": "https://arxiv.org/abs/2612.14093",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14093v1 Announce Type: new Abstract: Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-31f6926008c81dfc849e",
+    "article": {
+      "title": "TMerge: Serializable Execution for Concurrent AI Agents at Parallel Speed",
+      "url": "https://arxiv.org/abs/2612.14219",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14219v1 Announce Type: new Abstract: This year has seen a huge surge in general-purpose AI agents and harnesses that help humans accomplish various computer-related tasks. As AI agents become more capable, there is an increasing need to run multiple agent tasks or sub-agents concurrently and for humans and agents to work in the same computer workspace. Concurrent execution in the same e",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3ee4d67789f52112a6dc",
+    "article": {
+      "title": "ATLAS: Agentic Template-Centric Log Search for Interactive Root Cause Analysis",
+      "url": "https://arxiv.org/abs/2612.14245",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14245v1 Announce Type: new Abstract: System logs provide critical observability into modern software environments, yet extracting actionable insights is increasingly impeded by the rigidity of standard retrieval methods. Engineers are currently forced to rely on keyword-driven searches that lack semantic flexibility, making debugging workflows vulnerable to log evolution and ineffective",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e2d2066ab73fda6d97ae",
+    "article": {
+      "title": "Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators",
+      "url": "https://arxiv.org/abs/2612.14304",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14304v1 Announce Type: new Abstract: This chapter summarizes the findings from a breakout session at the 2026 Automated Transportation Symposium (ATS 2026) on collision avoidance driver behavior reference models (CA-DBRMs). CA-DBRMs can be seen as a way to operationalize the notion of the level of safety of a competent and careful human driver, as used in the UNECE ADS Global Technical ",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-00e58f5a1a881a9e44bc",
+    "article": {
+      "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+      "url": "https://arxiv.org/abs/2612.14382",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14382v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully exploit the implicit and relational features of multimodal data. To address this limit",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2b75b2ba63e74ca71828",
+    "article": {
+      "title": "Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation",
+      "url": "https://arxiv.org/abs/2612.14393",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14393v1 Announce Type: new Abstract: Adaptive control in multi-agent domains faces a fundamental design choice: whether to switch policies mid-episode for rapid tactical responsiveness, or between episodes in a repeated match once full-trajectory evidence is available. Switching mid-episode is notoriously brittle when candidate policies maintain private temporal state and early sensor h",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-33e11e50ae4badef3916",
+    "article": {
+      "title": "HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV",
+      "url": "https://arxiv.org/abs/2612.14420",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14420v1 Announce Type: new Abstract: Speculative decoding drafters have moved to sliding-window attention to bound their KV memory and drafting time at long context, but a window cannot read distant context, and acceptance length falls by up to 43% at 256K tokens. We present HiDraft, a training-free, lossless method that gives a sliding-window drafter distant context at the memory and d",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6babe021e28dc5398a43",
+    "article": {
+      "title": "SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders",
+      "url": "https://arxiv.org/abs/2612.14434",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14434v1 Announce Type: new Abstract: Standard operating procedures (SOPs) describe individual processes, but assigning work across batches requires decisions about when a worker can switch tasks and where each batch can safely pause. In this work, we developed SOPs through AI To Orders (SATO), a scheduling harness for general-purpose large language models that assigns one worker's setup",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1fc4a0db58702a188e41",
+    "article": {
+      "title": "Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing",
+      "url": "https://arxiv.org/abs/2612.14457",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14457v1 Announce Type: new Abstract: Knowledge tracing estimates learner knowledge from educational interaction sequences. Online platforms continually introduce new exercises, yet standard benchmarks rarely specify when an exercise identity becomes directly addressable over time. Under the same chronological split, building a global item index in advance versus expanding the vocabulary",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-232a72cdbe3f1f49c6f0",
+    "article": {
+      "title": "Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions",
+      "url": "https://arxiv.org/abs/2612.14471",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14471v1 Announce Type: new Abstract: High-dimensional problems often become tractable once the right representation is found, such as a separable product, a cancelling substitution, or an ansatz that collapses a nonlocal term. We develop an autonomous reasoning mechanism for finding such representations and an AI system that implements it. Starting only from the problem statement, with ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2bd6fdf9c68b14a39c71",
+    "article": {
+      "title": "HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.14477",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14477v1 Announce Type: new Abstract: 3D Gaussian Splatting (3DGS) represents 3D scenes using millions of explicit Gaussian primitives, enabling high-quality real-time novel view synthesis with superior efficiency compared to NeRF-based approaches. Despite its effectiveness, deploying 3DGS on resource-constrained embedded platforms remains challenging. A major bottleneck arises during ra",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-edeb22d8faeb1b94fb0d",
+    "article": {
+      "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+      "url": "https://arxiv.org/abs/2612.14480",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14480v1 Announce Type: new Abstract: Automated analog testbench generation remains a critical bottleneck in circuit verification, as existing approaches struggle to reconcile generation flexibility with verification completeness. We propose a graph-grounded large language model agent for self-evolving analog testbench generation. The framework constructs a hierarchical graph representat",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9b1a83e0667d289aeca8",
+    "article": {
+      "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
+      "url": "https://arxiv.org/abs/2612.14564",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14564v1 Announce Type: new Abstract: Autoregressive decoding collapses the soft next-token distribution into a single hard token at every step, irreversibly discarding the model's uncertainty about alternative continuations. Recent training-free methods such as Soft Thinking re-inject this signal by replacing the \\emph{input embedding} with a soft mixture $\\esoft$ and use an entropy-bas",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-eea4bc670450a76b55c5",
+    "article": {
+      "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+      "url": "https://arxiv.org/abs/2612.14611",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14611v1 Announce Type: new Abstract: Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks. We first conduct an empirical study and di",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-246a133a5fcbfe151914",
+    "article": {
+      "title": "AI That Belongs to Us: Finding Common Ground in a Swiss Public Dialogue",
+      "url": "https://arxiv.org/abs/2612.14658",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14658v1 Announce Type: new Abstract: AI systems increasingly shape how people access information and make decisions. This has motivated growing efforts to give the public a greater voice in how these systems behave and are governed. Yet public input is not self-interpreting: apparent majorities may reflect shared views, depend on who participates, or mask systematic differences across g",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b493bfb7c876ed4ecf47",
+    "article": {
+      "title": "Replacing QKV with a Comparison Operator",
+      "url": "https://arxiv.org/abs/2612.14672",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14672v1 Announce Type: new Abstract: Query-key-value (QKV) attention is the default primitive for modeling interacting entities. We replace the entire QKV machinery with a single antisymmetric comparison operator, evaluated by one shared network on both orderings of each pair. Antisymmetric interactions, relative geometric features, and bias-free aggregation provide exact discrete conse",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2d8fb17858a33ee48faa",
+    "article": {
+      "title": "From AI-ready to Agent-ready: Towards New Paradigm of Scientific Data Sharing in Agentic AI Era",
+      "url": "https://arxiv.org/abs/2612.14701",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14701v1 Announce Type: new Abstract: Next-generation artificial intelligence (AI) is evolving from LLM-based applications toward agentic AI systems with autonomous perception, planning, decision-making, and execution capabilities. Meanwhile, the service of scientific data sharing is shifting from \"whether scientists can find and access data\" to \"whether they can use those data effective",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b517e85f5dfbf743701e",
+    "article": {
+      "title": "Visitor Acceptance of a Hybrid Human-AI Walking Tour",
+      "url": "https://arxiv.org/abs/2612.14714",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14714v1 Announce Type: new Abstract: Conversational technologies are reshaping heritage interpretation, yet field evidence from live guided tours remains scarce. This paper presents an exploratory pilot study of a hybrid human-AI walking tour in Valletta, Malta, in which visitors conversed with large language model (LLM) personas of historical figures alongside a licensed human guide. P",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-892eec0fc1042a305ecc",
+    "article": {
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.14725",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14725v1 Announce Type: new Abstract: Multimodal Large Language Models (MLLMs) have opened a new frontier for individual-vehicle intelligence, yet their potential in vehicle-infrastructure cooperation remains conspicuously untapped. At the core of this gap lies the absence of a rigorous benchmark tailored for the coupled demand of cross-view understanding and trajectory generation. To th",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0c9beba994ee1c555686",
+    "article": {
+      "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
+      "url": "https://arxiv.org/abs/2612.14731",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.14731v1 Announce Type: new Abstract: Verifying the factual accuracy of LLM-generated answers, particularly for complex questions involving multistep reasoning over structured data with implicit assumptions, remains challenging. Existing methods often rely on ground truth answers or do not scale to large tables. We propose an unsupervised, scalable, and automated evaluation framework tha",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-805fbf96a6d166c73c5f",
+    "article": {
+      "title": "大啖 AI 無人化與智慧零售商機！普達系統 12/11 以底價 20.9 元競拍",
+      "url": "https://finance.technews.tw/2026/12/10/panel-pc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T08:02:13+00:00",
+      "short_snippet": "普達系統為配合上櫃前公開承銷作業，預計 2026 年 12 月 29 日掛牌上櫃，本次公開承銷預計對外競價拍賣 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-299dd4da76206d139461",
+    "article": {
+      "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
+      "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T08:00:55+00:00",
+      "short_snippet": "人工智慧（AI）新創 Anthropic 美國時間 9 日宣布，Claude 推出「Explore」頁面，讓使 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-939600f550b3804c0053",
+    "article": {
+      "title": "最薄 iPhone 恐成絕響，爆料指 iPhone Air 系列可能在第二代畫下句點",
+      "url": "https://technews.tw/2026/12/10/iphone-air-3-could-get-cancelled-ending-apples-super-slim-iphone-experiment-early/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T07:50:35+00:00",
+      "short_snippet": "微博爆料帳號「定焦數碼」（Fixed Focus Digital）指稱，蘋果（Apple）在 2027 與 2 […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-095c777a989ed262e6c4",
+    "article": {
+      "title": "聯發科整合台積電 CoWoS-L 與英特爾 EMIB 技術，AI 晶片封裝進入成本與良率競賽",
+      "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T07:00:40+00:00",
+      "short_snippet": "外媒報導，IC 設計龍頭聯發科近期提交一項美國專利申請，提出將台積電 CoWoS-L 與英特爾 EMIB（Em […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6fa3408c6f79946a447b",
+    "article": {
+      "title": "iPhone 20 Pro 設計再曝光，傳鈦金屬機身回歸、全螢幕還得等等",
+      "url": "https://technews.tw/2026/12/10/iphone-20-pro-rendering/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T06:57:36+00:00",
+      "short_snippet": "2027 年適逢 iPhone 問世 20 週年，外界普遍預期蘋果將藉此推出具備全新設計的紀念機款。不過，據爆 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-87e59724d2da47bc37f3",
+    "article": {
+      "title": "Linux 進逼 PC 遊戲市場，微軟宣布 2027 年持續強化 Windows 遊戲效能",
+      "url": "https://technews.tw/2026/12/10/linux-pc-gaming-market-microsoft-enhance-windows-performance-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T06:50:45+00:00",
+      "short_snippet": "微軟（Microsoft）12 月 9 日在官方部落格回顧 2026 年 Windows 的 PC 遊戲相關工 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d8e26afe6838e2457f6b",
+    "article": {
+      "title": "台積電11月營收月減4.3%",
+      "url": "https://finance.technews.tw/2026/12/10/tsmc-2330-202611-financial-report/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T06:50:04+00:00",
+      "short_snippet": "台積電（2330）公布 11 月合併營收 5,619.07 億元，較上（10）月成長 -4.3%，與去年同期相 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f5cf490c0fd774440b9d",
+    "article": {
+      "title": "中國 AI 晶片自主化瓶頸不是設計，而是製造！先進封裝與 HBM 成追趕關鍵障礙",
+      "url": "https://technews.tw/2026/12/10/the-bottleneck-for-chinas-ai-chip-self-sufficiency-is-not-design/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T06:45:33+00:00",
+      "short_snippet": "市場研究機構 Counterpoint Research 發布最新分析指出，中國發展人工智慧（AI）半導體的最 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2164ccf701aaf9e08c8d",
+    "article": {
+      "title": "歐洲團隊實證 iMessage 隱私弱點，可在對方無察覺下判讀裝置、使用狀態與大致位置",
+      "url": "https://infosecu.technews.tw/2026/12/10/blue-bubbles-red-flags-investigating-privacy-leakage-in-apple-imessage/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-10T06:40:26+00:00",
+      "short_snippet": "德國施特拉爾松德應用科技大學等機構的研究人員在 CCS ′26 會議發表論文指出，攻擊者只需對方的電子郵件或電 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
   }
 ]
