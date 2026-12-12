@@ -102451,5 +102451,527 @@
         "Big Tech"
       ]
     }
+  },
+  {
+    "event_id": "evt-5543a982f0de6d2a70ce",
+    "article": {
+      "title": "10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "source": "官方：Google",
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "short_snippet": "A woman wearing a doctor's coat kneeling down and speaking to a child.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5ba0b7f89621ab98456a",
+    "article": {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge",
+      "published_at": "2026-12-11T23:13:05+00:00",
+      "short_snippet": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cdd7e4cb8fbbf396a6e6",
+    "article": {
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "source": "The Verge",
+      "published_at": "2026-12-11T20:00:00+00:00",
+      "short_snippet": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-142e875699aa777e9b32",
+    "article": {
+      "title": "Amazon’s newest Kindles just received their first big discount",
+      "url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-11T19:05:53+00:00",
+      "short_snippet": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy. Meanwhile, the upgraded version without ads, 32GB of storage, and an aluminum case is on sale for […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e5773043faaa32ba0d97",
+    "article": {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "short_snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4327d3bd88fca8ebf9b1",
+    "article": {
+      "title": "This is Microsoft’s new Windows 11 wallpaper",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "source": "The Verge",
+      "published_at": "2026-12-11T18:10:38+00:00",
+      "short_snippet": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d329288bc50fdc9d37f7",
+    "article": {
+      "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
+      "url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
+      "source": "The Verge",
+      "published_at": "2026-12-11T18:09:24+00:00",
+      "short_snippet": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and Google Home that no longer work. The problem appears to be issues with servers that Logitech's Harmony Hub relies on. According to […]",
+      "tags": [
+        "資料中心",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-897dadebb0cb0cede422",
+    "article": {
+      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+      "url": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:20:59+00:00",
+      "short_snippet": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace sector.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5fa16a2459e8997309e4",
+    "article": {
+      "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+      "url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:20:03+00:00",
+      "short_snippet": "LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established substrate manufacturers focus on more profitable server products.",
+      "tags": [
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0f20275e75a1a22d9721",
+    "article": {
+      "title": "OpenAI enters China for hardware, not ChatGPT",
+      "url": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:19:44+00:00",
+      "short_snippet": "OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales. The move gives OpenAI a legal base in China, where many of the suppliers building its first AI devices are located.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c36f06a9c9a66767ca43",
+    "article": {
+      "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+      "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:19:29+00:00",
+      "short_snippet": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-91af2011523711cdbf75",
+    "article": {
+      "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+      "url": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:18:47+00:00",
+      "short_snippet": "China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route Chinese companies still use to access American computing power: renting it remotely.",
+      "tags": [
+        "AI",
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cc4294be129627c0ba9d",
+    "article": {
+      "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+      "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:18:28+00:00",
+      "short_snippet": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-06146ccab8d1157ab74a",
+    "article": {
+      "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
+      "url": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:18:09+00:00",
+      "short_snippet": "As demand from AI servers for high-end MLCCs surges, Taiyo Yuden is accelerating capital expenditures to expand production capacity.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-84e345978f7db2e7465a",
+    "article": {
+      "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
+      "url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:17:48+00:00",
+      "short_snippet": "Five of six Taiwanese display driver IC (DDI) firms – Novatek Microelectronics, Raydium, Fitipower, Sitronix and ITH-KY – reported year-over-year revenue growth in November 2026, while FocalTech reported a decline. However, part of the increase reflected low comparison bases, and demand prospects remain challenging, with the PC and smartphone markets still struggling.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-970dd340c5ca06f2ba62",
+    "article": {
+      "title": "Macroblock targets scale-up AI optical communications, LED display growth by 2027",
+      "url": "https://www.digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:17:08+00:00",
+      "short_snippet": "LED display driver IC (DDI) maker Macroblock expects to benefit in 2027 from growth in both China and overseas LED display shipments, despite severe \"involution\" in China's LED display market. Its long-prepared Micro LED glass substrate business is also expected to begin contributing from mid-2027, in line with panel makers' progress.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9656f40f5810ac7a475b",
+    "article": {
+      "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+      "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:16:42+00:00",
+      "short_snippet": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3687eca36836b6b6588f",
+    "article": {
+      "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+      "url": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-11T17:01:00+00:00",
+      "short_snippet": "Electronics companies are moving beyond medical equipment to help biotech firms develop manufacturing processes, a shift that stands out at the 2026 Healthcare+ Expo Taiwan. Over the past decade, Taiwan's electronics and biotech industries have moved from a supplier relationship toward technology complementarity and joint development, bringing precision manufacturing, membrane filtration, microstr",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-50b6938c592ea63b76f8",
+    "article": {
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://news.ycombinator.com/item?id=50864368",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T10:20:18+00:00",
+      "short_snippet": "Article URL: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/ Comments URL: https://news.ycombinator.com/item?id=50864368 Points: 10 # Comments: 1",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-efb32bc22f7d498b068d",
+    "article": {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "url": "https://news.ycombinator.com/item?id=50864361",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T10:19:00+00:00",
+      "short_snippet": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I was heavily inspired by Shikhar's Emberwick [2] except in their case it was Fable 5.2 + fal MCP + one day. Simon Willison ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9e1a4bda95f34e80c2ec",
+    "article": {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://news.ycombinator.com/item?id=50863065",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T06:09:21+00:00",
+      "short_snippet": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 151 # Comments: 43",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-85d1e5cd3d5b11b69265",
+    "article": {
+      "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://news.ycombinator.com/item?id=50862399",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T03:38:42+00:00",
+      "short_snippet": "I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks. I imagined organic window-blobs that press into each other and stick together like soap bubbles, and solitons emitted when you click things, scurrying around and triggering things to happen. Fluid sims and all kinds of solitons, waves and ripples are normal fixtures in the reaction-diffusion world.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-697199470b779947ad5a",
+    "article": {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://news.ycombinator.com/item?id=50861666",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T01:34:36+00:00",
+      "short_snippet": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 66 # Comments: 22",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c0b8ef09382f1af9e816",
+    "article": {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://news.ycombinator.com/item?id=50860741",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T23:26:07+00:00",
+      "short_snippet": "Article URL: https://developers.googleblog.com/whats-new-in-tensorflow-222/ Comments URL: https://news.ycombinator.com/item?id=50860741 Points: 141 # Comments: 32",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8dbf13764e9ced588e33",
+    "article": {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://news.ycombinator.com/item?id=50855968",
+      "source": "Hacker News",
+      "published_at": "2026-12-11T17:12:56+00:00",
+      "short_snippet": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 210 # Comments: 40",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cfa0ae296747d5718ef9",
+    "article": {
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-11T22:35:56+00:00",
+      "short_snippet": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0a3b110157f9f7d5ce63",
+    "article": {
+      "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
+      "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-11T19:58:31+00:00",
+      "short_snippet": "We build a dual Intel Arc Pro B70 machine at the Micro Center grand opening in Austin, Texas and show you the system The post Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget appeared first on ServeTheHome .",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-18a938bcc4dfae797114",
+    "article": {
+      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
+      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T08:30:57+00:00",
+      "short_snippet": "人工智慧正協助材料科學家從龐大的舊文獻與資料庫中，挖掘出過去被忽略的關鍵線索。瑞典林雪平大學（Linköpin […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bb571e806b13a1be7a97",
+    "article": {
+      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
+      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T07:30:11+00:00",
+      "short_snippet": "麻省理工學院（MIT）一項最新調查顯示，人工智慧（AI）的快速進展，正在改變年輕數學研究者對未來職涯的規劃。受 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9b0e76e084620acfed84",
+    "article": {
+      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
+      "url": "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T07:00:16+00:00",
+      "short_snippet": "美國收緊 AI 晶片出口管制，輝達（NVIDIA）日前也表示加強 GPU 採購審查，延後申報的 10-Q 則揭 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-307a402dbafea410831a",
+    "article": {
+      "title": "AirPods 兩耳電量不一，多半是因充電接點髒污",
+      "url": "https://ccc.technews.tw/2026/12/12/why-your-airpods-sometimes-charge-unevenly/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T06:30:27+00:00",
+      "short_snippet": "不少 AirPods 用戶都遇過左右耳電量不一致，甚至懷疑耳機故障。美國科技媒體 Engadget 指出，這類 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d98d5de1819940b5596a",
+    "article": {
+      "title": "依托下代半導體封裝材料 FPIM Series，Taiyo Holdings 首次在 12 吋晶圓製備出 CD 為 500奈米的 RDL",
+      "url": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T06:00:46+00:00",
+      "short_snippet": "總部位於東京豐島區的 Taiyo Holdings 於 2026 年 12 月 4 日，在新加坡舉行的國際電子 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-68a738f025e7023dc9d8",
+    "article": {
+      "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
+      "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T06:00:11+00:00",
+      "short_snippet": "有經驗的急診醫師常能一眼看出病患是否病危，這種「臨床直覺」如今已能透過 AI 精準量化。發表於《Nature […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bcc979c76697d0137294",
+    "article": {
+      "title": "從例行整理到資料產品，資料代理如何為企業 AI 打好地基",
+      "url": "https://technews.tw/2026/12/12/how-data-agents-can-help-enterprises-scale-ai/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T03:30:55+00:00",
+      "short_snippet": "隨著企業加速導入人工智慧，資料是否能即時、可靠地供 AI 使用，正成為能否擴大應用的核心門檻。根據 2026 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-94a8a40f0e3f0e4422e9",
+    "article": {
+      "title": "讓頂級創投 a16z 認錯追投 16.5 億元，Pangram 憑什麼稱霸 AI 偵測市場？",
+      "url": "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T03:00:14+00:00",
+      "short_snippet": "當 Pangram 還叫 Checkfor.ai 時，Andreessen Horowitz（a16z）嫌它太 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4710bbece8f73c0dacda",
+    "article": {
+      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因",
+      "url": "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T02:30:19+00:00",
+      "short_snippet": "瑞典烏普薩拉大學（Uppsala University）研究團隊開發出一套名為 GlioTrace 的人工智慧 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9cc7ce890dcd110a0347",
+    "article": {
+      "title": "AI 時代的股神投資準則，巴菲特最後一筆大單為何是 Google",
+      "url": "https://finance.technews.tw/2026/12/12/buffett-ai-investment-rules-google-final-trade/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T02:00:18+00:00",
+      "short_snippet": "2026 年 12 月 1 日，巴菲特（Warren Buffett）以 96 歲高齡辭世。在新一代投資人眼中 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-865d72ec925a3b288b84",
+    "article": {
+      "title": "OpenAI 中國子公司落腳上海，搶攻 AI 硬體商機",
+      "url": "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T01:55:43+00:00",
+      "short_snippet": "據外電報導，OpenAI 已在中國大陸成立首家子公司，主要負責支援供應鏈營運。OpenAI 去年斥資 65 億 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2f205575290d0ef2ffbc",
+    "article": {
+      "title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
+      "url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T00:30:41+00:00",
+      "short_snippet": "人工智慧（AI）研發新藥的資金持續湧入，但早期臨床數據顯示，藥物探索加速，未必等於提高成功率。AI 設計藥物能 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
