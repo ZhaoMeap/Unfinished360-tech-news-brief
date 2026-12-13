@@ -102999,5 +102999,163 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-8cd1a5ce94156291dc39",
+    "article": {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "short_snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-803a504f7307130ce8d1",
+    "article": {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "short_snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c6c5115e1786a6eb7b62",
+    "article": {
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:20:14+00:00",
+      "short_snippet": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "tags": [
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4020c108f61c1a83b78b",
+    "article": {
+      "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "url": "https://news.ycombinator.com/item?id=50871734",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T01:05:38+00:00",
+      "short_snippet": "Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage Comments URL: https://news.ycombinator.com/item?id=50871734 Points: 58 # Comments: 34",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-026bb47e6445fecf68b6",
+    "article": {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://news.ycombinator.com/item?id=50870672",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T22:48:46+00:00",
+      "short_snippet": "Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 196 # Comments: 117",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7aee77e0356a8d69bcc2",
+    "article": {
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://news.ycombinator.com/item?id=50870425",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T22:26:36+00:00",
+      "short_snippet": "Article URL: https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50870425 Points: 40 # Comments: 12",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c255bf1007d175a6a679",
+    "article": {
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://news.ycombinator.com/item?id=50870327",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T22:17:45+00:00",
+      "short_snippet": "Article URL: https://github.com/jthwho/bmds Comments URL: https://news.ycombinator.com/item?id=50870327 Points: 46 # Comments: 12",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d4740caef33f45776907",
+    "article": {
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://news.ycombinator.com/item?id=50869674",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T21:13:04+00:00",
+      "short_snippet": "Article URL: https://www.tunbury.org/2026/12/02/zinc-fpga/ Comments URL: https://news.ycombinator.com/item?id=50869674 Points: 97 # Comments: 5",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-946d55900a2635917b70",
+    "article": {
+      "title": "The abc conjecture [pdf]",
+      "url": "https://news.ycombinator.com/item?id=50867875",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "short_snippet": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 497 # Comments: 477",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aeae44589b0d3d563d3c",
+    "article": {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://news.ycombinator.com/item?id=50866006",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T14:46:13+00:00",
+      "short_snippet": "Article URL: https://github.com/dadanobel/ptolemy Comments URL: https://news.ycombinator.com/item?id=50866006 Points: 105 # Comments: 32",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ac7d328b1f6e7e02a5c9",
+    "article": {
+      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+      "url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T01:30:36+00:00",
+      "short_snippet": "美國團隊開發出一套人工智慧（AI）模型，只需分析腹部 3D 外型，就能估算內臟脂肪，並預測心臟衰竭、慢性腎臟病 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2695855545cf6cb76219",
+    "article": {
+      "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+      "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T00:30:24+00:00",
+      "short_snippet": "比利時新創 Belfort Labs 11 月 30 日發表研究預覽版大型語言模型 Bel-0，號稱全球首款端 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
