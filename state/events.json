@@ -103157,5 +103157,123 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-eb5f38289c5f4822abd2",
+    "article": {
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://news.ycombinator.com/item?id=50875702",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T12:37:27+00:00",
+      "short_snippet": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 28 # Comments: 6 https://iforgot.apple.com/",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6723442511371583ce6d",
+    "article": {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://news.ycombinator.com/item?id=50873078",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T05:21:47+00:00",
+      "short_snippet": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 241 # Comments: 128",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e0d0662f948a29034b05",
+    "article": {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://news.ycombinator.com/item?id=50872883",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T04:34:55+00:00",
+      "short_snippet": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 136 # Comments: 20",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8c5a56ab1e23265c3d93",
+    "article": {
+      "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T09:13:41+00:00",
+      "short_snippet": "OpenAI 發布旗艦模型 GPT-6.3 Astra 新版本，標榜能自主運作超過一天，緊追競爭對手 Anth […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-057c8dbcafb6531d15ef",
+    "article": {
+      "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
+      "url": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T07:30:48+00:00",
+      "short_snippet": "生成式 AI 與大型語言模型，是否可被形容為正在製造傷害人類心智的「心理污染」？《富比士》專欄作家艾略特（La […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9c69f28feb81ec9aac4b",
+    "article": {
+      "title": "專訪》太空測地形、地底找能源，台法科技獎得主張中白跨域探索台灣土地風險與天然氫潛力",
+      "url": "https://technews.tw/2026/12/13/chung-pai-chang-geology-dinsar-geologic-hydrogen/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T06:00:27+00:00",
+      "short_snippet": "觀察地震、火山爆發事件造成的地表變形，過去得靠科學家背著儀器走進野外一吋吋量測；如今，科學家只需比對衛星傳回的 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aa8011e5cc362766c669",
+    "article": {
+      "title": "Nexstrom 納創科技布局台灣，攜手工研院推動二維半導體技術，加速邁向晶圓代工應用",
+      "url": "https://technews.tw/2026/12/13/nexstrom/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T06:00:00+00:00",
+      "short_snippet": "致力於打造全球首個晶圓級二維半導體材料平台的半導體科技公司 Nexstrom（納創科技），今日宣布進軍台灣，並 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-84d6b416c7a966071cf2",
+    "article": {
+      "title": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺",
+      "url": "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T05:30:55+00:00",
+      "short_snippet": "萊斯大學（Rice University）與 Meta Reality Labs 研究人員近日展示一種新方法， […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ecce2829282c1fa79f32",
+    "article": {
+      "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
+      "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T03:30:36+00:00",
+      "short_snippet": "生成式 AI 常被描述為能推理、比較選項，甚至自我審視，但實際使用時，卻常出現一種耐人尋味的現象：當模型先給出 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]

@@ -1,0 +1,838 @@
+{
+  "version": 2,
+  "collected_at": "2026-12-13T14:25:37.305229+00:00",
+  "scheduled_slot_id": "daily-2026-12-13-1517",
+  "report_file": "reports/daily/2026-12-13_1517_editor.md",
+  "articles": [
+    {
+      "title": "10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "source": "官方：Google",
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "short_snippet": "A woman wearing a doctor's coat kneeling down and speaking to a child.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "short_snippet": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "short_snippet": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:20:14+00:00",
+      "short_snippet": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "tags": [
+        "監管",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "source": "The Verge",
+      "published_at": "2026-12-12T13:00:00+00:00",
+      "short_snippet": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
+      "url": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:20:59+00:00",
+      "short_snippet": "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace sector.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
+      "url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:20:03+00:00",
+      "short_snippet": "LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established substrate manufacturers focus on more profitable server products.",
+      "tags": [
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "OpenAI enters China for hardware, not ChatGPT",
+      "url": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:19:44+00:00",
+      "short_snippet": "OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales. The move gives OpenAI a legal base in China, where many of the suppliers building its first AI devices are located.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+      "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:19:29+00:00",
+      "short_snippet": "Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to demand for electrical engineers, equipment technicians, and other skilled workers.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+      "url": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:18:47+00:00",
+      "short_snippet": "China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route Chinese companies still use to access American computing power: renting it remotely.",
+      "tags": [
+        "AI",
+        "半導體",
+        "監管"
+      ]
+    },
+    {
+      "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+      "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:18:28+00:00",
+      "short_snippet": "Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
+      "url": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:18:09+00:00",
+      "short_snippet": "As demand from AI servers for high-end MLCCs surges, Taiyo Yuden is accelerating capital expenditures to expand production capacity.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
+      "url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:17:48+00:00",
+      "short_snippet": "Five of six Taiwanese display driver IC (DDI) firms – Novatek Microelectronics, Raydium, Fitipower, Sitronix and ITH-KY – reported year-over-year revenue growth in November 2026, while FocalTech reported a decline. However, part of the increase reflected low comparison bases, and demand prospects remain challenging, with the PC and smartphone markets still struggling.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Macroblock targets scale-up AI optical communications, LED display growth by 2027",
+      "url": "https://www.digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:17:08+00:00",
+      "short_snippet": "LED display driver IC (DDI) maker Macroblock expects to benefit in 2027 from growth in both China and overseas LED display shipments, despite severe \"involution\" in China's LED display market. Its long-prepared Micro LED glass substrate business is also expected to begin contributing from mid-2027, in line with panel makers' progress.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+      "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-12T06:16:42+00:00",
+      "short_snippet": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+      "url": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-11T17:01:00+00:00",
+      "short_snippet": "Electronics companies are moving beyond medical equipment to help biotech firms develop manufacturing processes, a shift that stands out at the 2026 Healthcare+ Expo Taiwan. Over the past decade, Taiwan's electronics and biotech industries have moved from a supplier relationship toward technology complementarity and joint development, bringing precision manufacturing, membrane filtration, microstr",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://news.ycombinator.com/item?id=50875702",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T12:37:27+00:00",
+      "short_snippet": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 28 # Comments: 6 https://iforgot.apple.com/",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://news.ycombinator.com/item?id=50873078",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T05:21:47+00:00",
+      "short_snippet": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 241 # Comments: 128",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://news.ycombinator.com/item?id=50872883",
+      "source": "Hacker News",
+      "published_at": "2026-12-13T04:34:55+00:00",
+      "short_snippet": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 136 # Comments: 20",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "url": "https://news.ycombinator.com/item?id=50867875",
+      "source": "Hacker News",
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "short_snippet": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 581 # Comments: 541",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-11T22:35:56+00:00",
+      "short_snippet": "Third-party AI agents have opened a new channel for retailers to reach shoppers. But because those agents sit between the retailer and the shopper, a...",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget",
+      "url": "https://www.servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-11T19:58:31+00:00",
+      "short_snippet": "We build a dual Intel Arc Pro B70 machine at the Micro Center grand opening in Austin, Texas and show you the system The post Building a Dual Intel Arc Pro B70 64GB Local AI Machine on a Budget appeared first on ServeTheHome .",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T09:13:41+00:00",
+      "short_snippet": "OpenAI 發布旗艦模型 GPT-6.3 Astra 新版本，標榜能自主運作超過一天，緊追競爭對手 Anth […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
+      "url": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T07:30:48+00:00",
+      "short_snippet": "生成式 AI 與大型語言模型，是否可被形容為正在製造傷害人類心智的「心理污染」？《富比士》專欄作家艾略特（La […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "專訪》太空測地形、地底找能源，台法科技獎得主張中白跨域探索台灣土地風險與天然氫潛力",
+      "url": "https://technews.tw/2026/12/13/chung-pai-chang-geology-dinsar-geologic-hydrogen/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T06:00:27+00:00",
+      "short_snippet": "觀察地震、火山爆發事件造成的地表變形，過去得靠科學家背著儀器走進野外一吋吋量測；如今，科學家只需比對衛星傳回的 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Nexstrom 納創科技布局台灣，攜手工研院推動二維半導體技術，加速邁向晶圓代工應用",
+      "url": "https://technews.tw/2026/12/13/nexstrom/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T06:00:00+00:00",
+      "short_snippet": "致力於打造全球首個晶圓級二維半導體材料平台的半導體科技公司 Nexstrom（納創科技），今日宣布進軍台灣，並 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "免戴手套也能感受虛擬觸感！萊斯大學攜手 Meta 研發腕戴裝置，以微小振動模擬觸覺",
+      "url": "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T05:30:55+00:00",
+      "short_snippet": "萊斯大學（Rice University）與 Meta Reality Labs 研究人員近日展示一種新方法， […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
+      "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T03:30:36+00:00",
+      "short_snippet": "生成式 AI 常被描述為能推理、比較選項，甚至自我審視，但實際使用時，卻常出現一種耐人尋味的現象：當模型先給出 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+      "url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T01:30:36+00:00",
+      "short_snippet": "美國團隊開發出一套人工智慧（AI）模型，只需分析腹部 3D 外型，就能估算內臟脂肪，並預測心臟衰竭、慢性腎臟病 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+      "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-13T00:30:24+00:00",
+      "short_snippet": "比利時新創 Belfort Labs 11 月 30 日發表研究預覽版大型語言模型 Bel-0，號稱全球首款端 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
+      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T08:30:57+00:00",
+      "short_snippet": "人工智慧正協助材料科學家從龐大的舊文獻與資料庫中，挖掘出過去被忽略的關鍵線索。瑞典林雪平大學（Linköpin […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
+      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T07:30:11+00:00",
+      "short_snippet": "麻省理工學院（MIT）一項最新調查顯示，人工智慧（AI）的快速進展，正在改變年輕數學研究者對未來職涯的規劃。受 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "輝達加強自主審查！技嘉葉培城稱「審過才排產」，肯定黃仁勳貢獻",
+      "url": "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T07:00:16+00:00",
+      "short_snippet": "美國收緊 AI 晶片出口管制，輝達（NVIDIA）日前也表示加強 GPU 採購審查，延後申報的 10-Q 則揭 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "AirPods 兩耳電量不一，多半是因充電接點髒污",
+      "url": "https://ccc.technews.tw/2026/12/12/why-your-airpods-sometimes-charge-unevenly/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T06:30:27+00:00",
+      "short_snippet": "不少 AirPods 用戶都遇過左右耳電量不一致，甚至懷疑耳機故障。美國科技媒體 Engadget 指出，這類 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "依托下代半導體封裝材料 FPIM Series，Taiyo Holdings 首次在 12 吋晶圓製備出 CD 為 500奈米的 RDL",
+      "url": "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T06:00:46+00:00",
+      "short_snippet": "總部位於東京豐島區的 Taiyo Holdings 於 2026 年 12 月 4 日，在新加坡舉行的國際電子 […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
+      "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T06:00:11+00:00",
+      "short_snippet": "有經驗的急診醫師常能一眼看出病患是否病危，這種「臨床直覺」如今已能透過 AI 精準量化。發表於《Nature […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "從例行整理到資料產品，資料代理如何為企業 AI 打好地基",
+      "url": "https://technews.tw/2026/12/12/how-data-agents-can-help-enterprises-scale-ai/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T03:30:55+00:00",
+      "short_snippet": "隨著企業加速導入人工智慧，資料是否能即時、可靠地供 AI 使用，正成為能否擴大應用的核心門檻。根據 2026 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "讓頂級創投 a16z 認錯追投 16.5 億元，Pangram 憑什麼稱霸 AI 偵測市場？",
+      "url": "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T03:00:14+00:00",
+      "short_snippet": "當 Pangram 還叫 Checkfor.ai 時，Andreessen Horowitz（a16z）嫌它太 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因",
+      "url": "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T02:30:19+00:00",
+      "short_snippet": "瑞典烏普薩拉大學（Uppsala University）研究團隊開發出一套名為 GlioTrace 的人工智慧 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 時代的股神投資準則，巴菲特最後一筆大單為何是 Google",
+      "url": "https://finance.technews.tw/2026/12/12/buffett-ai-investment-rules-google-final-trade/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T02:00:18+00:00",
+      "short_snippet": "2026 年 12 月 1 日，巴菲特（Warren Buffett）以 96 歲高齡辭世。在新一代投資人眼中 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "OpenAI 中國子公司落腳上海，搶攻 AI 硬體商機",
+      "url": "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T01:55:43+00:00",
+      "short_snippet": "據外電報導，OpenAI 已在中國大陸成立首家子公司，主要負責支援供應鏈營運。OpenAI 去年斥資 65 億 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
+      "url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-12T00:30:41+00:00",
+      "short_snippet": "人工智慧（AI）研發新藥的資金持續湧入，但早期臨床數據顯示，藥物探索加速，未必等於提高成功率。AI 設計藥物能 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  ],
+  "evidence": {
+    "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5543a982f0de6d2a70ce"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-8cd1a5ce94156291dc39"
+    },
+    "https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-803a504f7307130ce8d1"
+    },
+    "https://theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-c6c5115e1786a6eb7b62"
+    },
+    "https://theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-584784bda73e866d7800"
+    },
+    "https://digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-897dadebb0cb0cede422"
+    },
+    "https://digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-5fa16a2459e8997309e4"
+    },
+    "https://digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-0f20275e75a1a22d9721"
+    },
+    "https://digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-c36f06a9c9a66767ca43"
+    },
+    "https://digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-91af2011523711cdbf75"
+    },
+    "https://digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-cc4294be129627c0ba9d"
+    },
+    "https://digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-06146ccab8d1157ab74a"
+    },
+    "https://digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-84e345978f7db2e7465a"
+    },
+    "https://digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-970dd340c5ca06f2ba62"
+    },
+    "https://digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-9656f40f5810ac7a475b"
+    },
+    "https://digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-3687eca36836b6b6588f"
+    },
+    "https://news.ycombinator.com/item?id=50875702": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-eb5f38289c5f4822abd2"
+    },
+    "https://news.ycombinator.com/item?id=50873078": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-6723442511371583ce6d"
+    },
+    "https://news.ycombinator.com/item?id=50872883": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-e0d0662f948a29034b05"
+    },
+    "https://news.ycombinator.com/item?id=50867875": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-946d55900a2635917b70"
+    },
+    "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-cfa0ae296747d5718ef9"
+    },
+    "https://servethehome.com/building-a-dual-intel-arc-pro-b70-64gb-local-ai-machine-on-a-budget": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-0a3b110157f9f7d5ce63"
+    },
+    "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-8c5a56ab1e23265c3d93"
+    },
+    "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-057c8dbcafb6531d15ef"
+    },
+    "https://technews.tw/2026/12/13/chung-pai-chang-geology-dinsar-geologic-hydrogen": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-9c69f28feb81ec9aac4b"
+    },
+    "https://technews.tw/2026/12/13/nexstrom": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-aa8011e5cc362766c669"
+    },
+    "https://technews.tw/2026/12/13/rice-meta-wrist-device-virtual-touch-vibrations": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-84d6b416c7a966071cf2"
+    },
+    "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-ecce2829282c1fa79f32"
+    },
+    "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "內容是預告／傳聞或預期，尚不是已發生且可核對的產品事件",
+      "quality_hint": "public summary",
+      "event_id": "evt-ac7d328b1f6e7e02a5c9"
+    },
+    "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-2695855545cf6cb76219"
+    },
+    "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-18a938bcc4dfae797114"
+    },
+    "https://technews.tw/2026/12/12/ai-impacts-mathematics": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-bb571e806b13a1be7a97"
+    },
+    "https://finance.technews.tw/2026/12/12/gigabyte-ceo-agree-wz-nvidia-kyc": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-9b0e76e084620acfed84"
+    },
+    "https://ccc.technews.tw/2026/12/12/why-your-airpods-sometimes-charge-unevenly": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-307a402dbafea410831a"
+    },
+    "https://technews.tw/2026/12/12/aiyo-holdings-fpim-series": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d98d5de1819940b5596a"
+    },
+    "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "內容是預告／傳聞或預期，尚不是已發生且可核對的產品事件",
+      "quality_hint": "public summary",
+      "event_id": "evt-68a738f025e7023dc9d8"
+    },
+    "https://technews.tw/2026/12/12/how-data-agents-can-help-enterprises-scale-ai": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-bcc979c76697d0137294"
+    },
+    "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-94a8a40f0e3f0e4422e9"
+    },
+    "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-4710bbece8f73c0dacda"
+    },
+    "https://finance.technews.tw/2026/12/12/buffett-ai-investment-rules-google-final-trade": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-9cc7ce890dcd110a0347"
+    },
+    "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-865d72ec925a3b288b84"
+    },
+    "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2f205575290d0ef2ffbc"
+    }
+  },
+  "source_diagnostics": [
+    {
+      "source": "Reuters",
+      "status": "目前無法取得（HTTP 401；不繞過存取限制）",
+      "count": 0
+    },
+    {
+      "source": "官方：Google",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "官方：Microsoft",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Apple Newsroom",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：FTC",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "The Verge",
+      "status": "已取得 4 則近 48 小時科技項目",
+      "count": 4
+    },
+    {
+      "source": "DIGITIMES",
+      "status": "已取得 11 則近 48 小時科技項目",
+      "count": 11
+    },
+    {
+      "source": "Hacker News",
+      "status": "已取得 4 則近 48 小時科技項目",
+      "count": 4
+    },
+    {
+      "source": "Reddit",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA Developer",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "官方：Ollama releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：ROCm releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：OpenBMC releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Hugging Face",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "研究：arXiv AI",
+      "status": "目前無法取得（沒有可解析的 RSS/Atom 項目）",
+      "count": 0
+    },
+    {
+      "source": "ServeTheHome",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "TechNews 台灣",
+      "status": "已取得 20 則近 48 小時科技項目",
+      "count": 20
+    },
+    {
+      "source": "X",
+      "status": "目前無法取得（介面保留，尚未接入 API）",
+      "count": 0
+    }
+  ]
+}
