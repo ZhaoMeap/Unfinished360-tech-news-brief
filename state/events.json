@@ -104554,5 +104554,324 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-838918bef1629a84ca38",
+    "article": {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge",
+      "published_at": "2026-12-14T15:27:04+00:00",
+      "short_snippet": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+      "tags": [
+        "AI",
+        "Big Tech",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-87c1519317d95cebd210",
+    "article": {
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge",
+      "published_at": "2026-12-14T15:00:00+00:00",
+      "short_snippet": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2812192360ad0d1a0b9b",
+    "article": {
+      "title": "Xbox lifts bans triggered by profane GTA VI achievement",
+      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
+      "source": "The Verge",
+      "published_at": "2026-12-14T10:36:50+00:00",
+      "short_snippet": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0ba69356ea12fc2ca82f",
+    "article": {
+      "title": "Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten",
+      "url": "https://www.digitimes.com/news/a20261214PD224/taiwan-hardware-software-competition-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-14T09:29:00+00:00",
+      "short_snippet": "Taiwan's drone industry is expanding rapidly, but intensifying competition and limited procurement demand are squeezing suppliers' margins. Against this backdrop, AbonMax is shifting from drone hardware and system integration toward AI models, computing infrastructure and software services, while targeting Southeast Asia as a key growth market. General Manager Jin-Xing Pan said the company aims to",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7eeaab6b575dda9fd6a4",
+    "article": {
+      "title": "NAND prices could fall in 1Q27, conventional DRAM in 2Q27",
+      "url": "https://www.digitimes.com/news/a20261214VL220/dram-2027-nand-nand-flash-demand.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-14T09:26:41+00:00",
+      "short_snippet": "NAND flash prices could start falling in the first quarter of 2027 and conventional DRAM prices in the second, earlier than previously expected, as demand for PCs and smartphones weakens, South Korea's Kiwoom Securities said.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1632b7d8f5fbb73a3a50",
+    "article": {
+      "title": "Anthropic CEO: AI models already speeding their own development by 20% to 30%",
+      "url": "https://www.digitimes.com/news/a20261214VL219/anthropic-ceo-development-openai-2028.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-14T09:14:06+00:00",
+      "short_snippet": "Anthropic CEO Dario Amodei said that AI is already significantly speeding its own development, with the boost rising from roughly 5% two years earlier to between 20% and 30% six months ago. The figures, coming even from a company that positions itself as safety-conscious, show the large strides frontier labs are making toward recursive self-improvement (RSI) at a time when AI-powered capabilities ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-33293349f13f5d588edb",
+    "article": {
+      "title": "Intel says 14A process yields are improving ahead of 2027 risk production",
+      "url": "https://www.digitimes.com/news/a20261214PD236/intel-production-2027-capacity-manufacturing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-14T08:43:53+00:00",
+      "short_snippet": "Intel said its 14A semiconductor manufacturing process is recording a sharp decline in defect density, with potential customers now evaluating capacity and delivery timelines ahead of risk production in 2027. The company expects 14A to enter volume production in 2028 as it expands its foundry business and prepares to use the process for its own chips.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0190f99ec807d56b5200",
+    "article": {
+      "title": "Morris Chang flags Taiwan power concerns: can grid expansion keep pace with AI chip growth?",
+      "url": "https://www.digitimes.com/news/a20261214PD233/tsmc-morris-chang-taiwan-growth-expansion.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-14T08:20:00+00:00",
+      "short_snippet": "TSMC founder Morris Chang noted in a recent Harvard Business Review interview that while Taiwan remains the core of the chipmaker's operations, the island faces structural challenges, including power shortages. As AI semiconductor expansion drives surging electricity demand, Taipower forecasts average annual load growth of 2.7% over the next decade and is accelerating its power development plans. ",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-92f33567a780c2748ab9",
+    "article": {
+      "title": "Samsung narrows SK Hynix's HBM lead to 9 points",
+      "url": "https://www.digitimes.com/news/a20261214VL216/samsung-sk-hynix-hbm-hbm4-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-14T08:07:26+00:00",
+      "short_snippet": "Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market to nine percentage points in the third quarter of 2026, down from 33 points a year earlier, while expanding sales of its HBM4 memory chips.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-089335fa6af29efb3d0d",
+    "article": {
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://news.ycombinator.com/item?id=50891222",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T15:21:29+00:00",
+      "short_snippet": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 4 # Comments: 1",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cfcf886565751b0217ba",
+    "article": {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T14:50:12+00:00",
+      "short_snippet": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models be",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-22b3127aefce1b0bd90b",
+    "article": {
+      "title": "Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://news.ycombinator.com/item?id=50890206",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T14:10:09+00:00",
+      "short_snippet": "TabRetake: edit a few lines of JSON, or tell Codex or Claude Code in one sentence, and it will automatically re-record a web app demo the way you asked. Whenever the web app I maintain gets an update, I have to re-record the demo materials all over again, and it often takes an afternoon to get it done, so I built this tool with Playwright + ffmpeg. Unlike common screen-recording and editing tools,",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7aed411fbcaaf961875a",
+    "article": {
+      "title": "GPUI Kit 1.0",
+      "url": "https://news.ycombinator.com/item?id=50890140",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T14:04:36+00:00",
+      "short_snippet": "Article URL: https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0 Comments URL: https://news.ycombinator.com/item?id=50890140 Points: 10 # Comments: 0",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9ef605787d2646ff849d",
+    "article": {
+      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "url": "https://news.ycombinator.com/item?id=50890109",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T14:02:47+00:00",
+      "short_snippet": "Article URL: https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md Comments URL: https://news.ycombinator.com/item?id=50890109 Points: 3 # Comments: 0",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-62241a12516a22ceb909",
+    "article": {
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "url": "https://news.ycombinator.com/item?id=50889337",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T13:06:50+00:00",
+      "short_snippet": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skillland/validator skillland check ./my-skill. I ran it on 4k+ popular skills: 1k+ never say when to use them, and 100+ pipe a download into a shell. Which rules look wrong to you? Commen",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-abb27dd5af83d892783e",
+    "article": {
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://news.ycombinator.com/item?id=50888828",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T12:20:10+00:00",
+      "short_snippet": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/ Comments URL: https://news.ycombinator.com/item?id=50888828 Points: 38 # Comments: 29",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-71a93c78e6fe36883037",
+    "article": {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://news.ycombinator.com/item?id=50888073",
+      "source": "Hacker News",
+      "published_at": "2026-12-14T10:40:24+00:00",
+      "short_snippet": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 232 # Comments: 114",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0808068b9c934aa93f21",
+    "article": {
+      "title": "短影音恐影響孩子專注力，專家籲每日閱讀 1 小時",
+      "url": "https://technews.tw/2026/12/14/short-videos-affect-children-attention-experts-urge-daily-reading/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T09:50:29+00:00",
+      "short_snippet": "短影音導致注意力碎片化，專家呼籲在 AI 快速普及的時代，孩子更需要透過深度閱讀累積知識，建立自己的「大腦資料 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f252e2793eccac0204d4",
+    "article": {
+      "title": "AI 模型難以預測，Anthropic 執行長坦言連專家也未必懂",
+      "url": "https://technews.tw/2026/12/14/ai-models-unpredictable-anthropic-ceo-experts/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T09:10:45+00:00",
+      "short_snippet": "人工智慧（AI）巨頭 Anthropic 執行長阿莫迪表示，Anthropic 並不了解 AI 模型內部的運作 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-40838c6fddc586d02b0b",
+    "article": {
+      "title": "光寶科加碼高雄廠 6.8 億元投資，擴大全球 AI 電源產能",
+      "url": "https://technews.tw/2026/12/14/lite-on-kaohsiung-power-upgrade-capex-growth/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T09:06:58+00:00",
+      "short_snippet": "因應 AI 資料中心高功率電源需求成長，光寶科持續擴大台灣及海外生產布局。光寶科今（14）日公告，董事會通過高 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-09d72a0216094482d806",
+    "article": {
+      "title": "AI 末日預言引焦慮，韋氏辭典 2026 年度代表字：能動性",
+      "url": "https://ccc.technews.tw/2026/12/14/ai-doomsday-anxiety-merriam-webster-2026-word-agency/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T09:00:41+00:00",
+      "short_snippet": "人工智慧（AI）末日預言層出不窮，甚至促使部分民眾開始囤積食物、飲用水和發電機，美國辭典出版商韋氏公司今天評選 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a7198cdb25552a37010f",
+    "article": {
+      "title": "昇騰晶片出貨量已逾百萬顆！華為徐直軍：今年營收有望首破 1 兆人民幣",
+      "url": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T08:39:43+00:00",
+      "short_snippet": "華為預期，旗下昇騰（Ascend）AI 晶片出貨量在 2026 年突破 100 萬顆後，未來五年還將成長 10 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-47ee9e7ac22c9544d734",
+    "article": {
+      "title": "元太董事會通過購置友達華亞段土地，交易金額逾 27 億元",
+      "url": "https://finance.technews.tw/2026/12/14/e-ink-and-auo/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T08:34:32+00:00",
+      "short_snippet": "E Ink 元太科技的董事會決議通過，向友達光電購置現有元太林口廠房所在的華亞段土地。 友達 14 日下午在重 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-94d367b26c56ef833624",
+    "article": {
+      "title": "美擬推「一毫秒點名」防堵輝達晶片外流，公開數據揭中國 AI 大廠疑早在用 Blackwell",
+      "url": "https://technews.tw/2026/12/14/us-investigates-nvidia-chips-flow-china/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-14T08:30:41+00:00",
+      "short_snippet": "美國國會正加速研擬一套更嚴格的晶片追蹤機制，試圖堵住輝達（Nvidia）高階 AI 晶片流向中國的漏洞。最新構 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
   }
 ]
