@@ -110810,5 +110810,114 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-afdc6030a5c29c886373",
+    "article": {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "published_at": "2026-12-17T13:30:00+00:00",
+      "short_snippet": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f2e6d710c598b175ce5d",
+    "article": {
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "source": "The Verge",
+      "published_at": "2026-12-17T13:07:21+00:00",
+      "short_snippet": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The European Commission says it found that TikTok features such as infinite scroll, autoplay, short videos, and personalised feeds lead to \"excessive and compulsive use of the […]",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8e958ea136588cb05791",
+    "article": {
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "source": "The Verge",
+      "published_at": "2026-12-17T11:26:21+00:00",
+      "short_snippet": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c23382efb5ffbdfbf9de",
+    "article": {
+      "title": "UMC expands capital budget to NT$138.9B to target AI with SiPh and advanced packaging",
+      "url": "https://www.digitimes.com/news/a20261217PD237/umc-siph-budget-packaging-capacity-expansion.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-17T13:17:55+00:00",
+      "short_snippet": "United Microelectronics (UMC) is accelerating capacity expansion and technology development as AI and high-performance computing (HPC) demand grows. UMC's board on December 16 approved expanding its capital budget to NT$138.9 billion (US$4.2 billion) for capacity construction, NT$36.1 billion more than the NT$102.8 billion approved at the end of October. The board also approved an IP licensing and",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ae62cdbfc3af005fcadf",
+    "article": {
+      "title": "Foxconn fires workers over alleged theft of AI products, reportedly Nvidia chips",
+      "url": "https://www.digitimes.com/news/a20261217PD240/foxconn-chips-nvidia-plant-ingrasys.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-17T13:12:12+00:00",
+      "short_snippet": "Foxconn has fired employees accused of stealing customer products from an AI server plant run by its subsidiary Ingrasys Technology in northern Taiwan. The company said it reported the case to police as soon as it discovered the problem.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2a1f9333d7cc8cb13a5f",
+    "article": {
+      "title": "Christianity as an Alignment Technology",
+      "url": "https://news.ycombinator.com/item?id=50935726",
+      "source": "Hacker News",
+      "published_at": "2026-12-17T13:50:11+00:00",
+      "short_snippet": "Article URL: https://asteriskmag.com/issues/16/christianity-as-an-alignment-technology Comments URL: https://news.ycombinator.com/item?id=50935726 Points: 26 # Comments: 8",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-44ad1086ff48f43e87a0",
+    "article": {
+      "title": "The case of the bug that caused network cards to catch fire",
+      "url": "https://news.ycombinator.com/item?id=50932698",
+      "source": "Hacker News",
+      "published_at": "2026-12-17T08:25:49+00:00",
+      "short_snippet": "Article URL: https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/ Comments URL: https://news.ycombinator.com/item?id=50932698 Points: 36 # Comments: 9",
+      "tags": [
+        "資料中心",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f5a7d5cd9523a2744fc3",
+    "article": {
+      "title": "美國擴大半導體技術出口管制台灣未獲豁免，經濟部聲明將爭取更便利措施",
+      "url": "https://technews.tw/2026/12/17/taiwan-has-not-been-granted-an-exemption-from-the-u-s-s-expanded-export-controls-on-semiconductor-technology/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-17T13:50:52+00:00",
+      "short_snippet": "針對美國商務部於15日宣布將量子與半導體等關鍵軟體及技術納入出口管制，其中備受矚目的晶背供電相關電子設計自動化 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
   }
 ]
