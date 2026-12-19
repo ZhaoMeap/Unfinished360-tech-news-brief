@@ -112533,5 +112533,441 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-4f3661a5955767928c8c",
+    "article": {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "官方：Google",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "short_snippet": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-adf11ea533feba3020ed",
+    "article": {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
+      "published_at": "2026-12-18T23:47:42+00:00",
+      "short_snippet": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-00f5e2a487439bb78582",
+    "article": {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source": "The Verge",
+      "published_at": "2026-12-18T23:04:08+00:00",
+      "short_snippet": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-133664741d227ad58b82",
+    "article": {
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "published_at": "2026-12-18T22:37:33+00:00",
+      "short_snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "tags": [
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-36855c60e8ea14f6bf89",
+    "article": {
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-18T15:21:38+00:00",
+      "short_snippet": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which beats its Black Friday low by $2. […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aec74c1a57bd39b3e517",
+    "article": {
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "source": "The Verge",
+      "published_at": "2026-12-18T14:18:28+00:00",
+      "short_snippet": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-812e3db4c2ee4f5a4994",
+    "article": {
+      "title": "Silksong’s first expansion feels like a grand pirate adventure",
+      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
+      "source": "The Verge",
+      "published_at": "2026-12-18T14:00:00+00:00",
+      "short_snippet": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest, whether it was a town covered in bells or a gross green […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2db6c7764d5f7c799e7f",
+    "article": {
+      "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
+      "url": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-19T00:22:13+00:00",
+      "short_snippet": "Washington's ambition to rebuild America's semiconductor manufacturing capabilities is increasingly moving beyond advanced logic chips toward another indispensable component of the modern technology ecosystem: memory.",
+      "tags": [
+        "半導體",
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d5262d472153959654e5",
+    "article": {
+      "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
+      "url": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-19T00:22:02+00:00",
+      "short_snippet": "What if the next major efficiency breakthrough in artificial intelligence (AI) comes not from making models think faster, but from finding a cheaper way to store and retrieve their previous calculations?",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-04fdd1b085a808b48c69",
+    "article": {
+      "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
+      "url": "https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-19T00:21:52+00:00",
+      "short_snippet": "Huawei Technologies is reportedly aiming to ship more than 2 million AI chips in 2027, roughly double this year's volume, as tighter US export controls drive Chinese customers toward domestic alternatives to Nvidia.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-05edd3e1b5e07482bffc",
+    "article": {
+      "title": "Samsung freezes pay for 600 executives as memory costs soar",
+      "url": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-19T00:18:07+00:00",
+      "short_snippet": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, television, and home appliance businesses, even as its memory operations generate record earnings.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-56baba797cde442c68f2",
+    "article": {
+      "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
+      "url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-19T00:17:30+00:00",
+      "short_snippet": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND faces delays.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ccf98099f55fe7e2c350",
+    "article": {
+      "title": "DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key",
+      "url": "https://www.digitimes.com/news/a20261216PD219/smart-cockpit-ai-agent-automotive-2030.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-18T17:28:00+00:00",
+      "short_snippet": "As the global automotive industry accelerates its transition toward AI-defined vehicles (AIDVs), AI applications are expanding beyond autonomous driving and voice recognition into a broader range of automotive services.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0e019b7ee5197dc91639",
+    "article": {
+      "title": "Foxconn interview, part 1: why quantum computing's payoff lies in the supply chain",
+      "url": "https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-18T16:46:00+00:00",
+      "short_snippet": "In the past two years, Google's Willow chip and Microsoft's work on topological qubits have pushed expectations for quantum computing to new highs. Guin-dar Lin, director of the Trapped-Ion Quantum Computing Laboratory at Hon Hai Research Institute, thinks the excitement is justified but aimed at the wrong things. Quantum computing has moved out of pure science and into systems engineering, he say",
+      "tags": [
+        "半導體",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f368c9b9e352228a50fb",
+    "article": {
+      "title": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+      "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-18T16:05:00+00:00",
+      "short_snippet": "Growing capex and capacity expansion by major semiconductor manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), Micron Technology, and ASE, alongside continued AI data center construction, are driving Taiwan's fab engineering industry into a prolonged period of order growth.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-749bc8bfafbd44824f64",
+    "article": {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://news.ycombinator.com/item?id=50960304",
+      "source": "Hacker News",
+      "published_at": "2026-12-19T01:45:19+00:00",
+      "short_snippet": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 20 # Comments: 7",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a4bfe9e40a1541a86aba",
+    "article": {
+      "title": "Muse Video 2",
+      "url": "https://news.ycombinator.com/item?id=50960160",
+      "source": "Hacker News",
+      "published_at": "2026-12-19T01:23:13+00:00",
+      "short_snippet": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 35 # Comments: 18",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6c45eab1567fa4285610",
+    "article": {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://news.ycombinator.com/item?id=50958822",
+      "source": "Hacker News",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "short_snippet": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 267 # Comments: 65",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f7a645f7769c80ff4509",
+    "article": {
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://news.ycombinator.com/item?id=50958326",
+      "source": "Hacker News",
+      "published_at": "2026-12-18T22:32:29+00:00",
+      "short_snippet": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 39 # Comments: 1",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-15ba3e0a2426fc1761cd",
+    "article": {
+      "title": "Muse Glimmer 1.5",
+      "url": "https://news.ycombinator.com/item?id=50957517",
+      "source": "Hacker News",
+      "published_at": "2026-12-18T21:24:54+00:00",
+      "short_snippet": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 322 # Comments: 100 https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-95d5924a6c2f10f20f3a",
+    "article": {
+      "title": "Gemini Helium",
+      "url": "https://news.ycombinator.com/item?id=50953587",
+      "source": "Hacker News",
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "short_snippet": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 624 # Comments: 496 https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bf1173fe44160d6dc5fd",
+    "article": {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://news.ycombinator.com/item?id=50953345",
+      "source": "Hacker News",
+      "published_at": "2026-12-18T16:15:01+00:00",
+      "short_snippet": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 584 # Comments: 363",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-01e93580bc305207fd6e",
+    "article": {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "source": "官方：NVIDIA Developer",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "short_snippet": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-211f2890a59c22d0876a",
+    "article": {
+      "title": "ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11",
+      "url": "https://www.servethehome.com/asus-ugen-intel-arc-pro-b70-review-b70-cranked-up-to-11/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-18T21:00:51+00:00",
+      "short_snippet": "Today we are taking a look at ASUS's high-end Arc Pro AI inference card for workstations, the UGen Intel Arc Pro B70. With 32GB of RAM, the card is a highly affordable way to fill out a workstation for local AI inference The post ASUS UGen Intel Arc Pro B70 Review: B70 Cranked Up To 11 appeared first on ServeTheHome .",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3369dcca0ae67ac69f3e",
+    "article": {
+      "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
+      "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T02:30:04+00:00",
+      "short_snippet": "AI 代理（AI agent）能在數秒內處理完例行工作，卻可能把耗時數小時的棘手案件留給專業人員。薩盧賈（Ra […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dfbbeb66ec002e8c421c",
+    "article": {
+      "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
+      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T02:27:24+00:00",
+      "short_snippet": "Google 於近日發表 Gemini Helium，鎖定除錯、多步驟辦公任務等大量工作，聲稱程式開發回合速度 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b136a31ae907afa91c75",
+    "article": {
+      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
+      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T02:00:54+00:00",
+      "short_snippet": "技嘉旗下專攻 AI 伺服器的技鋼科技，10 日啟用位於土城的 AI 算力中心，並由新成立的子公司「技算力」負責 […]",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2304e7eac327b0f69d53",
+    "article": {
+      "title": "中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰",
+      "url": "https://finance.technews.tw/2026/12/19/major-chinese-tech-firms-seek-to-renegotiate-long-term-memory-contracts/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T02:00:40+00:00",
+      "short_snippet": "南韓《韓國經濟新聞》（KED Global）報導指出，中國三大科技大廠阿里巴巴（Alibaba）、字節跳動（B […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2f59ed2ab711e6f966f3",
+    "article": {
+      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
+      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T02:00:19+00:00",
+      "short_snippet": "隨著美國持續收緊對中國高頻寬記憶體（HBM）的出口管制，加上輝達（NVIDIA）部分合規AI晶片對中國市場的出 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6e278fde00d6bbd50196",
+    "article": {
+      "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推視覺模型套件正面挑戰 OpenAI Astra",
+      "url": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T01:30:22+00:00",
+      "short_snippet": "總部位於舊金山的 AI 研究團隊 Memories.ai 於 12 月 8 日推出名為「Memories Re […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-22966be7f822a2dfca7b",
+    "article": {
+      "title": "AI 載板成為新瓶頸，日本百年企業揖斐電讓輝達、英特爾搶著要產能",
+      "url": "https://technews.tw/2026/12/19/ibiden-abf/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-19T01:00:31+00:00",
+      "short_snippet": "AI 晶片需求持續爆發，供應鏈瓶頸正延伸至 AI 載板。日本百年企業揖斐電（IBIDEN）憑 AI 載板技術， […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dad638c54358717c2604",
+    "article": {
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-18T16:00:59+00:00",
+      "short_snippet": "美國西北大學（Northwestern University）醫學團隊近期進行的一項研究指出，市面上 10 款 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
   }
 ]
