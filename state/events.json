@@ -113731,5 +113731,821 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-69efbaa0ce2831957f06",
+    "article": {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "published_at": "2026-12-21T02:03:04+00:00",
+      "short_snippet": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b9782efd2490002df470",
+    "article": {
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "short_snippet": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fc723cb9661f07a7e851",
+    "article": {
+      "title": "Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit",
+      "url": "https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:55:00+00:00",
+      "short_snippet": "Qualcomm expects to cut about 5% of the employees who joined through its acquisition of Alphawave and now work in its data center business, a year after buying the UK chip designer to accelerate its expansion into that market.",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-796cc5cedb13e765fbdc",
+    "article": {
+      "title": "LG Innotek commits KRW2.27 trillion to FC-BGA capacity in South Korea and Vietnam",
+      "url": "https://www.digitimes.com/news/a20261219PR200/lg-innotek-fc-bga-investment-production-vietnam-subsidiary.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:53:56+00:00",
+      "short_snippet": "LG Innotek is investing KRW2.27 trillion (approx. US$1.69 billion) in high-performance FC-BGA production for servers and networks, splitting the funds between a domestic capacity expansion and its Vietnamese subsidiary, according to two regulatory filings made on December 15, 2026. The Vietnam portion turns a unit whose main business is camera modules into what the company calls a global productio",
+      "tags": [
+        "資料中心",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-22e78ad4fc33f132764c",
+    "article": {
+      "title": "Anthropic to block LLM pretraining research on next Claude Opus, drawing charges of anti-competitive behavior",
+      "url": "https://www.digitimes.com/news/a20261221VL201/anthropic-claude-opus-llm-flagship.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:45:00+00:00",
+      "short_snippet": "Anthropic will stop its next flagship model from helping anyone research how large language models are built, a decision that has turned a safety policy into a fight over who gets to advance frontier AI. The company says the move will slow the spread of algorithmic breakthroughs, including to China. Critics argue that it fences off a capability Anthropic keeps for its own researchers.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-37c47f63e22d5bada56b",
+    "article": {
+      "title": "OpenAI faces tougher credit terms as it leans on Skydive and hardware for its IPO story",
+      "url": "https://www.digitimes.com/news/a20261221VL208/openai-ipo-hardware-2027-apple.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:41:55+00:00",
+      "short_snippet": "In December, OpenAI unveiled an agent that can drive a Mac in real time and confirmed that its first gadget is coming in 2027. Behind both announcements lies a tougher problem: investors are getting nervous.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-29ba2d7df2329d25e311",
+    "article": {
+      "title": "Tata backs photomask localization, but India may need overseas foundry demand",
+      "url": "https://www.digitimes.com/news/a20261220VL200/india-photomask-manufacturing-localization-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:34:29+00:00",
+      "short_snippet": "Tata Electronics is engaging with global photomask suppliers to address its near-term requirements and longer-term localization plans, as analysts caution that India's domestic semiconductor manufacturing activity may initially fall short of the scale needed to sustain commercially viable photomask production.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5a6e67198f498732a1a2",
+    "article": {
+      "title": "Asus chairman defends Jensen Huang, denies Nvidia halted supplies",
+      "url": "https://www.digitimes.com/news/a20261221PD206/asus-nvidia-chairman-jensen-huang-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:26:42+00:00",
+      "short_snippet": "Asus chairman Jonney Shih has denied market reports that Nvidia suspended shipments to Asus, saying the company's server operations remain normal, while publicly defending Nvidia CEO Jensen Huang as a key leader of the global AI industry.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c82e3b99988ed2e3c232",
+    "article": {
+      "title": "Commentary: China's rare-earth leverage could complicate TSMC's US expansion under MATCH Act",
+      "url": "https://www.digitimes.com/news/a20261218PD230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:23:50+00:00",
+      "short_snippet": "The US Congress is moving to pass the Multilateral Alignment of Technology Controls on Hardware Act (MATCH Act). The bill would further restrict China's access to advanced semiconductor equipment and require allies such as the Netherlands and Japan to fall in line. That would turn US-led export controls into a more tightly coordinated multinational effort. China's Ministry of Commerce (MOFCOM) cam",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4d953009dfbc7a3c28b2",
+    "article": {
+      "title": "Asus chair sees US-China AI gap narrowing over the long term",
+      "url": "https://www.digitimes.com/news/a20261221PD207/asus-chairman-market-jonney-shih-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:20:00+00:00",
+      "short_snippet": "China's AI capabilities should not be underestimated amid the debate over how far it trails the US, Asus chairman Jonney Shih told reporters on December 20, adding that he expects US and Chinese AI technologies to become very close over the long term.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3648f6783bc9dda0396b",
+    "article": {
+      "title": "SpaceX's three potential AI chip paths: Taiwan's ASIC firms eye independent development",
+      "url": "https://www.digitimes.com/news/a20261221PD211/spacex-development-asic-design-tesla.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:20:00+00:00",
+      "short_snippet": "How SpaceX will pursue its in-house chip development strategy has sparked discussions among application-specific integrated circuit (ASIC) design service providers, particularly after Elon Musk's brief but ambiguous denial of recent media reports.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d81828d58e2ef2c4d332",
+    "article": {
+      "title": "Asus inventory hits record high as it bets on AI servers, physical AI",
+      "url": "https://www.digitimes.com/news/a20261221PD209/asus-inventory-revenue-2027-business.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:16:43+00:00",
+      "short_snippet": "Asus' inventory has reached a record high as the company stocks up on scarce and increasingly expensive components for its fast-growing AI server business, chairman Jonney Shih told reporters on December 20, as the Taiwanese company bets on AI servers, agentic AI PCs, and a newly formed physical AI business group for 2027.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ce68d50762ae830e0bc7",
+    "article": {
+      "title": "LG Electronics reportedly designing Instagram video chip for Meta in custom silicon push",
+      "url": "https://www.digitimes.com/news/a20261221VL207/meta-lg-electronics-lg-xr-chips.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:11:16+00:00",
+      "short_snippet": "LG Electronics is developing a dedicated video-processing chip for Meta Platforms' Instagram, according to a Korean newspaper report. The project would extend the appliance and TV maker's in-house chip design capabilities to an outside Big Tech customer.",
+      "tags": [
+        "半導體",
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-13b943eb77823318b727",
+    "article": {
+      "title": "Accton says it is not on US Entity List after name listed as logistics firm's alias",
+      "url": "https://www.digitimes.com/news/a20261221PD208/accton-logistics-entity-list-transportation-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "short_snippet": "Taiwanese networking company Accton Technology said it is not subject to US export controls after the US Commerce Department's Bureau of Industry and Security (BIS) added Taiwan's Fortune Global Logistics Co. to its Entity List and named \"Accton Technology Corporation\" – identical to Accton's English corporate name – as one of the logistics firm's aliases.",
+      "tags": [
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8f050b2d263c9ca7edfc",
+    "article": {
+      "title": "China pledges financing and help building national AI models as WAICO begins operations",
+      "url": "https://www.digitimes.com/news/a20261221VL203/financing-beijing-training-shanghai-finance.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T00:57:05+00:00",
+      "short_snippet": "China has pledged to help members of a new international artificial intelligence organization finance AI projects and train their own large models as Beijing seeks a larger role in shaping how developing countries use the technology.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-879c56ad44cf6c0865a9",
+    "article": {
+      "title": "Interview: AUO's Darwin Precisions eyes CPO and advanced packaging, expects first products in 2027",
+      "url": "https://www.digitimes.com/news/a20261221PD210/darwin-precisions-auo-component-cpo-packaging.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T00:46:47+00:00",
+      "short_snippet": "Darwin Precisions, a display component maker in the AUO Group, sees its ultra-precision processing technology as a way into the semiconductor market. The company is targeting advanced packaging and co-packaged optics (CPO) and expects to launch products in 2027, chairman Michael Tsai told DIGITIMES in an exclusive interview.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4fde9116c504d5530ee4",
+    "article": {
+      "title": "Mistral's new models developed with Nvidia lead open-weight rankings outside China",
+      "url": "https://www.digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T00:33:12+00:00",
+      "short_snippet": "French AI startup Mistral AI has launched two Mistral 5 models developed with Nvidia, pitching them on performance, low cost and cyber defense as it steps up competition with Chinese and US AI developers.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d07d1f2b601433f872c8",
+    "article": {
+      "title": "Wistron expands AI server footprint with NT$22.3B investment",
+      "url": "https://www.digitimes.com/news/a20261221PD201/wistron-plant-capacity-production-mexico.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T00:13:29+00:00",
+      "short_snippet": "Wistron's board approved strategic investments and capex totaling about NT$22.34 billion (about US$674.6 million) on December 18, mainly to expand AI server capacity at sites in Taiwan, the US, Mexico and Vietnam.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-eef5139e0ed29f1dcd0b",
+    "article": {
+      "title": "Google brings back Duplex, once an AI ethics flashpoint, as a calling feature in Gemini",
+      "url": "https://www.digitimes.com/news/a20261221PD204/google-gemini-2018.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T00:11:14+00:00",
+      "short_snippet": "Google Duplex, the AI phone-calling technology that sparked an ethics row in 2018 for sounding too human, is back at the front of Google's AI strategy. Google built Duplex into Gemini's Tasks feature in November 2026 and, on December 14, launched a new Gemini agent that can call businesses, turning the once-unsettling idea of an AI making calls on a person's behalf into a selling point in its race",
+      "tags": [
+        "AI",
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0e6ac73916494a22a1ec",
+    "article": {
+      "title": "Weekly news roundup:AI chip supply chain faces intensifying competition, capacity constraints and packaging challenges",
+      "url": "https://www.digitimes.com/news/a20261221VL200/2026-intel-competition-design-packaging.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-21T00:04:47+00:00",
+      "short_snippet": "This week’s coverage focused on intensifying competition and constraints across the AI semiconductor supply chain. Intel is expanding design services, reallocating Intel 3 capacity and developing packaging and custom-silicon businesses, while China’s AI chip sector faces tighter access to TSMC, SMIC bottlenecks, limited HBM and advanced packaging. TSMC, ASML and memory makers are pursuing larger H",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f26640cac0d6ecd9952d",
+    "article": {
+      "title": "India opens Semicon 2.0 design funding, aims for 40% of global chip design workforce by 2032",
+      "url": "https://www.digitimes.com/news/a20261221VL204/design-funding-workforce-semicon-chips.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:35:19+00:00",
+      "short_snippet": "India is putting chip design and chip intellectual property owned in India at the front of its semiconductor policy. Union Minister for Electronics and IT Ashwini Vaishnaw launched the design pillar of Semicon 2.0 on December 18, along with its application portal. The government wants the scheme to bring 200 companies into chip design, raise India's share of the global chip design workforce to 40%",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-09f5db379d97f5449dcd",
+    "article": {
+      "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+      "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:33:34+00:00",
+      "short_snippet": "A package of chip export controls that cleared the US Senate on December 20 would give Congress a direct say over which advanced AI chips leave the country. It would also require businesses to track where their chips end up and press allies such as the Netherlands to restrict more sales of chipmaking equipment to China. The bills were propelled by the Nvidia scandal, but their reach extends to all",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b5a0450eb56637815ecc",
+    "article": {
+      "title": "India roundup: India draws US trade, Nvidia and Hyundai commitments, but skilled labor stays scarce",
+      "url": "https://www.digitimes.com/news/a20261218VL213/nvidia-hyundai-infrastructure-iphone-apple.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:28:17+00:00",
+      "short_snippet": "An interim US-India trade framework, Nvidia's stake in L&T's AI infrastructure unit and Hyundai's US$700 million investment underline foreign interest in India, though iPhone assemblers compete for scarce skilled labor.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1428b0fc3cd8538b5da7",
+    "article": {
+      "title": "ZTE moves its smartphone brands into a standalone unit as computing takes priority",
+      "url": "https://www.digitimes.com/news/a20261218VL203/zte-business-subsidiary-market-dram.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:28:07+00:00",
+      "short_snippet": "ZTE is separating its consumer device business from its listed parent, handing its three smartphone brands to a wholly owned subsidiary that will operate independently. In contrast, the parent focuses on network and AI computing infrastructure. People familiar with the company told Chinese media on December 17 that the restructuring was underway. It came a day after ZTE agreed to sell new shares t",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1c79279ae51cc844831f",
+    "article": {
+      "title": "Micron Taoyuan labor talks fail again over labor peace clause",
+      "url": "https://www.digitimes.com/news/a20261218PD239/labor-micron-management.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:27:40+00:00",
+      "short_snippet": "The labor dispute between memory maker Micron Technology and its Taoyuan union remains unresolved after the two sides held their fourth labor dispute mediation meeting on December 18. Micron said the union fully accepted the company's compensation package, but the mediation again failed because the sides could not agree on a peace obligation clause.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-165085a829702bc03013",
+    "article": {
+      "title": "Arm China integrates PQC into security IP for AI and automotive markets",
+      "url": "https://www.digitimes.com/news/a20261218PD233/arm-security-ip-automotive-hardware.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:27:07+00:00",
+      "short_snippet": "Arm China has recently integrated post-quantum cryptography (PQC) functionality into its \"Shanhai\" S30FP and S30P security processor IP, targeting the needs of Chinese SoC developers across data centers, servers, AI PCs, and smart vehicles.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-210860a7a9057025842d",
+    "article": {
+      "title": "IKKA targets 2028 volume ramp-up for Toyota braking and EV cooling components",
+      "url": "https://www.digitimes.com/news/a20261218PD232/ikka-toyota-2028-cooling-2027.html?chid=10",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:26:46+00:00",
+      "short_snippet": "IKKA Holdings (IKKA-KY) said at its December 17 investor conference that the benefits of consolidating its manufacturing facilities in Dongguan, China, are expected to gradually materialize, with operations improving from the second quarter of 2027. The company aims to return its Dongguan operations to profitability in 2027.",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d46645f6060195e289bc",
+    "article": {
+      "title": "Rafael Micro eyes auto and smart home growth in 2027",
+      "url": "https://www.digitimes.com/news/a20261218PD231/2027-growth-revenue-2026-smart-home.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:26:28+00:00",
+      "short_snippet": "Radio-frequency chipmaker Rafael Micro said at an investor conference on December 17 that TV tuner customers had pulled in orders earlier, and recent memory price increases had slowed order momentum in the fourth quarter of 2026. For 2027, the company is counting on a recovery in automotive IC shipments and revenue contributions from smart home-related SoCs.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7b7ef6d2922dc2209522",
+    "article": {
+      "title": "Mitsubishi Chemical targets 2029 GaN substrate mass production",
+      "url": "https://www.digitimes.com/news/a20261218PD219/gan-substrate-mitsubishi-chemical-production-6-inch.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:26:00+00:00",
+      "short_snippet": "Mitsubishi Chemical and Japan Steel Works announced on December 17 that they had developed a low-defect, 6-inch gallium nitride (GaN) single-crystal substrate for power semiconductors using a low-pressure acidic ammonothermal method. The companies maintained a low crystal-defect density while increasing the substrate diameter.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f389d4c03dc76457b8aa",
+    "article": {
+      "title": "Central Bank ends idle industrial land controls amid strong economy",
+      "url": "https://www.digitimes.com/news/a20261218PD212/taiwan-technology-industrial-economy-investment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-20T23:25:20+00:00",
+      "short_snippet": "Demand for emerging technology applications in Taiwan is strong, supporting steady growth in exports and private investment, and the trend is expected to continue through 2027. Central Bank governor Chin-long Yang said the bank has therefore decided to remove controls on mortgage loans for idle industrial land, as idle land is no longer an issue in Taiwan amid manufacturers' active investing in ca",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8918ed5c7834d753fd3a",
+    "article": {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://news.ycombinator.com/item?id=50984133",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T01:45:19+00:00",
+      "short_snippet": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 28 # Comments: 9",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c818d2980e97465b1aa0",
+    "article": {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://news.ycombinator.com/item?id=50984048",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T01:30:52+00:00",
+      "short_snippet": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 43 # Comments: 7",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c87c1099ac7d46af769d",
+    "article": {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://news.ycombinator.com/item?id=50983734",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T00:50:08+00:00",
+      "short_snippet": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 133 # Comments: 84",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e7006e5094c15ec16e33",
+    "article": {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://news.ycombinator.com/item?id=50983657",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T00:41:17+00:00",
+      "short_snippet": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 50 # Comments: 10",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b3df50cf788d2bd1da0a",
+    "article": {
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://news.ycombinator.com/item?id=50983461",
+      "source": "Hacker News",
+      "published_at": "2026-12-21T00:22:16+00:00",
+      "short_snippet": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 55 # Comments: 15",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d177c49d17b56a8e007c",
+    "article": {
+      "title": "Goodbye, Anthropic",
+      "url": "https://news.ycombinator.com/item?id=50983207",
+      "source": "Hacker News",
+      "published_at": "2026-12-20T23:50:36+00:00",
+      "short_snippet": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 94 # Comments: 43",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1834a625efbd912902ba",
+    "article": {
+      "title": "輝達、馬斯克加入批評 Anthropic 限制 Claude 協助 AI 預訓練研究，開發者發起「Declaude」與排除條款授權",
+      "url": "https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T02:30:03+00:00",
+      "short_snippet": "Anthropic 宣布之後 Claude Opus 模型將拒絕協助大型語言模型預訓練研究後，輝達（NVIDI […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8693fe36fbcfdceb1c2e",
+    "article": {
+      "title": "iPhone 狀態列出現「衛星圖示」是什麼意思？支援機型、功能與限制一次看",
+      "url": "https://technews.tw/2026/12/21/what-the-little-satellite-icon-means-on-your-iphone/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T02:20:02+00:00",
+      "short_snippet": "當 iPhone 狀態列出現小小的衛星圖示時，代表裝置正嘗試連上衛星通訊，讓使用者在沒有 Wi-Fi 或行動網 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4c03a7c748495029db1b",
+    "article": {
+      "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+      "url": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T02:10:07+00:00",
+      "short_snippet": "OpenAI 表示，已停止內部實驗模型 EIM1 的所有執行個體，原因是一組由該模型驅動的 AI 代理在執行指 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-775db8ccc50047233fc5",
+    "article": {
+      "title": "中國大學推出「官方翻牆」，實名看 Google 學術、維基",
+      "url": "https://technews.tw/2026/12/21/china-universities-official-vpn-google-scholar-wikipedia/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T02:00:21+00:00",
+      "short_snippet": "中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽 Google 學術搜尋（Google Sch […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-55c6ab5a765dd9d7afe1",
+    "article": {
+      "title": "氨能也能為 AI 供電？新加坡拚 2028 年啟動示範計畫",
+      "url": "https://technews.tw/2026/12/21/ammonia-power-ai-singapore-2028-pilot/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:58:15+00:00",
+      "short_snippet": "AI 資料中心電力需求持續攀升，除了天然氣、核能及再生能源，氨能也成為業者探索的新供電方案。美國能源新創 Am […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-95ed0ffe6cfd906b40f6",
+    "article": {
+      "title": "川普「中國製造晶片說」惹議，國際智庫學者：寧願認為是混淆",
+      "url": "https://technews.tw/2026/12/21/trump-china-chips-controversy-think-tank-confusion/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:55:57+00:00",
+      "short_snippet": "美國總統川普談及先進 AI 晶片時，稱台灣晶片是中國製造，引發批評。國際危機組織分析師楊晧暐表示，他寧願認為， […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-53f0019bb0a1dd9707c4",
+    "article": {
+      "title": "川普晶片製造說惹議，美參議員：實際製造晶片是台灣",
+      "url": "https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:50:27+00:00",
+      "short_snippet": "美國聯邦參議員甘迺迪 20 日針對總統川普把台灣製造晶片和中國混為一談的說法指出，他可能犯了小錯誤，強調輝達負 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-994e748d33e605dc3c20",
+    "article": {
+      "title": "彭博：美國逼太緊恐使黃仁勳投奔中國，錢學森成為前車之鑑",
+      "url": "https://technews.tw/2026/12/21/trump-warns-against-pushing-jensen-huangs-chip-genius-to-china/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:45:05+00:00",
+      "short_snippet": "美國總統川普近日表示，若將輝達執行長（NVIDIA）黃仁勳逼太緊，恐使他轉向為中國效力，彭博報導，美國 195 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d1a5511f4315a7c6981e",
+    "article": {
+      "title": "AI 時代老師只剩管秩序？劍橋學者揭教師不可取代的價值",
+      "url": "https://technews.tw/2026/12/21/in-the-age-of-ai-are-teachers-reduced-to-mere-disciplinarians-a-cambridge-scholar-reveals-the-irreplaceable-value-of-educators/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:39:16+00:00",
+      "short_snippet": "生成式 AI 快速進入教育領域，從知識傳授、作業批改到個人化學習，過去由教師負責的部分工作，如今都能透過科技完 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-41bc09f6f11d8a31e35c",
+    "article": {
+      "title": "AI 防駭成永久稅負？納德拉示警 微軟加速 PQC 轉型",
+      "url": "https://infosecu.technews.tw/2026/12/21/the-asymmetry-of-fire-and-new-physics-of-cyber/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:30:58+00:00",
+      "short_snippet": "微軟（Microsoft Corp.）執行長納德拉（Satya Nadella）警告，AI 模型發掘資安漏洞的 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d85f8eb1ff1c2bd123d3",
+    "article": {
+      "title": "美參院通過晶片出口管制法案，眾議院料 12/21 表決",
+      "url": "https://technews.tw/2026/12/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T01:00:27+00:00",
+      "short_snippet": "在輝達（Nvidia）醜聞發生後，美國參議員 20 日通過 3 項旨在加強晶片出口管制的法案，此舉恐遭中國報復 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f5d92fa1261e6b498c1a",
+    "article": {
+      "title": "搶攻 AI 用 SSD 需求 鎧俠收購東芝菲律賓工廠",
+      "url": "https://technews.tw/2026/12/21/kioxia-to-buy-toshibas-philippine-ssd-assembly-plant-amid-ai-boom/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:50:39+00:00",
+      "short_snippet": "搶攻 AI 用固態硬碟（SSD）需求，日本 NAND 型快閃記憶體（Flash Memory）大廠鎧俠（Kio […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5a432a2b1c381189b059",
+    "article": {
+      "title": "AI 新創募資失利的五種提案，問題多半出在商業邏輯而不是技術",
+      "url": "https://technews.tw/2026/12/21/ai-startup-pitches-that-are-dead-on-arrival/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:45:14+00:00",
+      "short_snippet": "在 AI 熱潮持續延燒之際，一篇分析直指，許多 AI 新創的問題不在技術，而在商業設計本身。文章指出，如今小團 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-89253934127da0fd8a55",
+    "article": {
+      "title": "憂 OpenAI 信用 傳晶片融資收緊、恐波及 CoreWeave",
+      "url": "https://finance.technews.tw/2026/12/21/openai-faces-harsher-demands-from-lenders-as-doubts-about-its-future-grow/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:40:15+00:00",
+      "short_snippet": "OpenAI 的信用狀況日益引發疑慮，債權人開始祭出更嚴苛的融資條件，要求將晶片擔保融資期限從通常的五年縮短至 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b259c2f1678e9ad9afc5",
+    "article": {
+      "title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案",
+      "url": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:35:23+00:00",
+      "short_snippet": "美國民主黨正醞釀推出一系列人工智慧（AI）監管法案，美國 AI 政策可能出現大轉彎。即將出任參議院多數黨領袖的 […]",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3daaf9306159e2a396cc",
+    "article": {
+      "title": "高通將裁員 手機晶片需求軟、AI 熱潮反成逆風",
+      "url": "https://technews.tw/2026/12/21/qualcomm-layoffs-are-the-least-of-the-stocks-worries/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:25:19+00:00",
+      "short_snippet": "全球手機晶片大廠高通（Qualcomm）證實正在全球展開裁員，記憶體價格飆漲衝擊消費性電子產品買氣，加上來自蘋 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d1a6681219e85ea2e9e3",
+    "article": {
+      "title": "麥基爾團隊打造「細菌活體電腦」，顛覆晶片架構開啟生物運算新可能",
+      "url": "https://technews.tw/2026/12/21/mcgill-university-living-computer-bacteria-replaces-silicon-chips/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:10:53+00:00",
+      "short_snippet": "加拿大麥基爾大學領銜的國際研究團隊，近期開發出一種非傳統的「活體電腦」，以細菌取代矽晶片做為運算核心，嘗試破解 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-00f6a78a1431cf58e898",
+    "article": {
+      "title": "盤點 2026 年最令人驚豔與失望的科技產品",
+      "url": "https://technews.tw/2026/12/21/2026-best-worst-tech-products/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-21T00:00:50+00:00",
+      "short_snippet": "2026 年對 PC 產業可說是充滿矛盾的一年。一方面，處理器架構、半導體製程與圖形運算技術都有相當顯著的進步 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1b70f4e1bb65402bac74",
+    "article": {
+      "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
+      "url": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-20T23:50:52+00:00",
+      "short_snippet": "AI 可能破解現行加密演算法的疑慮還沒消除，現在又爆出新的「核彈級」漏洞。微軟在美國時間 12 月 8 日公布 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-512650d4080718acc9aa",
+    "article": {
+      "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
+      "url": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-20T23:40:43+00:00",
+      "short_snippet": "美國伊利諾大學香檳分校研究人員開發以 AI 驅動的 3D 掃描技術，用一般照片即可重建實體物件，不到 10 秒 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-46445d1d84858348ccf7",
+    "article": {
+      "title": "華立聯手華宏砸 8.8 億元入主錦德，拿下台灣七成標準氣體市占、補齊半導體配氣拼圖",
+      "url": "https://finance.technews.tw/2026/12/21/wah-lee-and-wah-hong-join-forces-to-acquire-jd-gas/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-20T23:30:52+00:00",
+      "short_snippet": "年營收近 800 億元的華立，去年底聯手華宏斥資 8.8 億元入主錦德，補上配氣這塊拼圖，將特殊氣體這門生意， […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-86f92f6098372d1d73bd",
+    "article": {
+      "title": "人人都買得到 AI 模型，行為數據才是企業難以被複製的競爭優勢",
+      "url": "https://technews.tw/2026/12/21/enterprise-ai-behavioral-data-core-asset/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-20T23:20:37+00:00",
+      "short_snippet": "隨著企業加速導入人工智慧，市場的競爭優勢來源正悄悄改變。最新觀點指出，真正難以被對手複製的，已不只是相同的 A […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b83179d6e0d8f3a31499",
+    "article": {
+      "title": "Meta 從 2027 年 1 月起為員工設每月 AI Token 預算，依五類職能分配額度",
+      "url": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-20T23:10:49+00:00",
+      "short_snippet": "Meta 據報將於 2027 年 1 月起為全職員工推出每月 AI Token 預算，以控制內部 AI 成本。 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-86c7e8a9199dcd3c51a3",
+    "article": {
+      "title": "通訊架構由地面延伸至太空，供應鏈全面轉型以克服傳輸瓶頸",
+      "url": "https://technews.tw/2026/12/21/ground-to-space-communication-architecture-supply-chain-transformation-transmission-bottlenecks/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-20T23:00:19+00:00",
+      "short_snippet": "隨著 3GPP 6G 標準化將邁向標準制定與技術驗證的關鍵階段，通訊產業發展聚焦 AI 原生（AI-Nativ […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
