@@ -117484,5 +117484,725 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-7c1cf0ecc2bfc6454c2c",
+    "article": {
+      "title": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "source": "官方：Google",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "short_snippet": "GM is building its new OnStar AI Assistant with Google Cloud and Gemini to power smarter, context-aware vehicle controls. Find out how.",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-570a1880712614bb46bf",
+    "article": {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "source": "官方：Google",
+      "published_at": "2026-12-22T14:30:00+00:00",
+      "short_snippet": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-170a8dc8c2e96f26317c",
+    "article": {
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "short_snippet": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many available for just $1.99 a month for two […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a28e65daeef001edd267",
+    "article": {
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "source": "The Verge",
+      "published_at": "2026-12-22T15:19:40+00:00",
+      "short_snippet": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b3a0ce84106a80adf6d2",
+    "article": {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge",
+      "published_at": "2026-12-22T13:27:18+00:00",
+      "short_snippet": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-068a5beecd75404549d4",
+    "article": {
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge",
+      "published_at": "2026-12-22T10:41:22+00:00",
+      "short_snippet": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+      "tags": [
+        "AI",
+        "資料中心",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-23b7b8b97fe9cade2349",
+    "article": {
+      "title": "FICT targets Chiplet integration with multilayer glass substrate",
+      "url": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T16:55:00+00:00",
+      "short_snippet": "Glass is considered a key material for next-generation semiconductor packaging substrates, but stress generated during processing can easily cause cracking, creating a major obstacle to commercialization. FICT, a semiconductor packaging and substrate company headquartered in Nagano, Japan, is developing a multilayer glass substrate called G-ALCS that uses resin between multiple glass sheets to rel",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-37fe3e0ba87de47b43aa",
+    "article": {
+      "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+      "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T16:52:00+00:00",
+      "short_snippet": "Intel CEO Lip-Bu Tan said last month that a single customer has committed to purchasing nearly US$2.2 billion worth of the company's D-series AI GPUs, code-named \"Crescent Island,\" while another hyperscaler is also expected to join. The commitment strengthens Intel's push into the AI inference market, but production capacity remains a key challenge.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c2c58afaedb5988d2be5",
+    "article": {
+      "title": "South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory",
+      "url": "https://www.digitimes.com/news/a20261221PD216/display-3d-materials-aluminum-dram.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T16:38:00+00:00",
+      "short_snippet": "A South Korean research team led by Yonsei University, working in conjunction with Chungnam National University and the Electronics and Telecommunications Research Institute (ETRI), has increased the average grain size of indium gallium oxide (IGO) crystals roughly 21-fold by adding aluminum, which also helped to improve the electrical performance and operational stability of transistors. These re",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fd20ead2703dd54898de",
+    "article": {
+      "title": "Nexora's EDA business passes half of revenue on Synopsys HAPS modules",
+      "url": "https://www.digitimes.com/news/a20261222PD209/eda-revenue-synopsys-business-design.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T16:30:00+00:00",
+      "short_snippet": "Nexora Technology, a Taiwanese FPGA design and systems integration company, has become a key supplier of high-speed modules for Synopsys' HAPS prototyping platforms and is the sole supplier of some key models. Its EDA business accounted for 56.34% of revenue in the first nine months of 2026, making it the company's main growth driver.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8255bdb052a685961f13",
+    "article": {
+      "title": "Intel warns AI may threaten encryption sooner than quantum computing as PQC urgency grows",
+      "url": "https://www.digitimes.com/news/a20261222PD234/intel-quantum-quantum-computing-security-cybersecurity.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T16:05:00+00:00",
+      "short_snippet": "Quantum computers are not yet capable of breaking current encryption technologies at scale, but cybersecurity threats may arrive sooner. Pushkar Ranade, Intel's chief technology officer, said advanced AI models could challenge the security of existing cryptographic algorithms while running on traditional computers, meaning enterprises can no longer plan security upgrades solely around the pace of ",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f09c980baafc89bb5a37",
+    "article": {
+      "title": "Samsung taps Cubixel for HBM inspection tools",
+      "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T14:55:00+00:00",
+      "short_snippet": "Samsung Electronics has taken delivery of a holographic inspection system, jointly developed with South Korean equipment maker Cubixel, for use on a mass-production line, as increasingly complex high-bandwidth memory (HBM) packages drive demand for advanced inspection tools.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-af6422fb0d174e2f1378",
+    "article": {
+      "title": "MiniMax partners with four China-based EDA firms after M4 completes 55nm AI accelerator design",
+      "url": "https://www.digitimes.com/news/a20261222PD237/design-minimax-eda-accelerator-55nm.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T14:09:00+00:00",
+      "short_snippet": "Shanghai-based AI model developer MiniMax on December 22, 2026, announced a strategic partnership with four China-based electronic design automation (EDA) companies—Empyrean Technology, Primarius, Giga Design Automation and Xpeedic—as well as the National Center of Technology Innovation for EDA.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-21e5c468f81b6dbfb8f1",
+    "article": {
+      "title": "Foxconn enlists Kawasaki for AI robotics joint venture in Taiwan",
+      "url": "https://www.digitimes.com/news/a20261222PD236/foxconn-kawasaki-robot-subsidiary-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T13:08:00+00:00",
+      "short_snippet": "Foxconn and its subsidiary Pan-International Industrial Corp. said on December 22 that they would sign a memorandum of understanding with Japan's Kawasaki Heavy Industries to set up an AI robotics joint venture in Taiwan, as physical AI and robotics reshape industry. Foxconn's venture capital fund and Pan-International will together own 51% of the joint venture, which will be headquartered in Taiw",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5d2f6b7b2eaf125182da",
+    "article": {
+      "title": "US Congress passes chip export control bill; Taiwan says foundries will comply",
+      "url": "https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T10:13:42+00:00",
+      "short_snippet": "The US Senate recently passed the Export Controls Modernization Act by unanimous consent, and the House of Representatives followed with a 331-0 vote on December 21, sending the bill to President Donald Trump for his signature. Taiwan's Ministry of Economic Affairs (MOEA) said in a statement that Taiwanese companies mainly provide foundry services for advanced AI chips and will comply with the rel",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7b3d298efabb2d460a15",
+    "article": {
+      "title": "Ledlink Optics strengthens automotive lens business and steps up AI cooling push",
+      "url": "https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T10:06:35+00:00",
+      "short_snippet": "Optical lens maker Ledlink Optics said it will refine its product mix and expand into higher-value markets. It sees two core growth drivers: optical lenses for automotive and professional smart lighting, and AI server cooling and precision plastic components. Its AI-related products have expanded from Nvidia's H and B series to the new Rubin generation, and the company is upbeat about the business",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-24ee141b4f41eb72e4af",
+    "article": {
+      "title": "Samsung, SK Hynix face US export license deadline for China fabs",
+      "url": "https://www.digitimes.com/news/a20261222VL226/sk-hynix-samsung-nand-equipment-plant.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T09:08:55+00:00",
+      "short_snippet": "US licenses allowing Samsung Electronics and SK Hynix to ship chipmaking equipment to their Chinese factories are due to expire on December 31, leaving their plans to upgrade memory production in doubt despite a proposed exemption under export-control legislation passed by the US Congress.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a5c4cd42b1e7d7696976",
+    "article": {
+      "title": "Murata expands MLCC capacity to meet surging orders",
+      "url": "https://www.digitimes.com/news/a20261222PD233/murata-mlcc-capacity-production-demand.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T08:53:27+00:00",
+      "short_snippet": "Murata Manufacturing says orders for its products far exceed existing capacity and that it is stepping up investment to expand production. President Norio Nakajima told Reuters that demand for electronic components used in AI data centers continues to rise, with potential growth extending to autonomous driving, robotics and medical equipment.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f8d9069c5097e94a89aa",
+    "article": {
+      "title": "China's Longsys launches removable LPDDR modules to cut PC memory costs",
+      "url": "https://www.digitimes.com/news/a20261222VL224/longsys-electronics-lpddr-memory-module-pc.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T08:48:25+00:00",
+      "short_snippet": "Chinese memory module and storage supplier Longsys has launched its first LPDIMM, a removable low-power memory module for laptops, mini PCs and edge artificial intelligence (AI) devices, as rising memory prices put pressure on PC manufacturers' margins.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-835d60f806bd9dcb5db2",
+    "article": {
+      "title": "Kinpo Group targets automotive ODM expansion with CES 2027 showcase",
+      "url": "https://www.digitimes.com/news/a20261222PD229/kinpo-ces-2027-automotive-odm-smart-cockpit.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T08:31:57+00:00",
+      "short_snippet": "Kinpo Group will return to CES 2027 in Las Vegas in January to further promote its automotive electronics business. Exhibiting at the Intelligent Mobility Taiwan Pavilion organized by the Taiwan Advanced Automotive Technology Development Association (TADA), the company will showcase its latest automotive electronics technologies and integrated solutions while highlighting its smart mobility strate",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-87630b240c26c560bca7",
+    "article": {
+      "title": "Malaysia tells data center operators to screen clients after US blacklists nine Malaysia-linked entities",
+      "url": "https://www.digitimes.com/news/a20261222VL221/data-center-cloud-chips-business-entity-list.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-22T07:00:29+00:00",
+      "short_snippet": "Malaysia's Ministry of Investment, Trade and Industry (MITI) has advised all data center operators in the country to screen their customers, counterparties and business partners against the US Entity List, after Washington added nine Malaysia-linked entities to the trade blacklist.",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e330f810c3a3471072e1",
+    "article": {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://news.ycombinator.com/item?id=51008586",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T15:58:09+00:00",
+      "short_snippet": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 245 # Comments: 61",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9f1734631dec7c8af4d5",
+    "article": {
+      "title": "Show HN: Native macOS Immich App",
+      "url": "https://news.ycombinator.com/item?id=51008514",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T15:53:08+00:00",
+      "short_snippet": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 17 # Comments: 3",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-78b3cabbd9ed8ba97ba5",
+    "article": {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://news.ycombinator.com/item?id=51006486",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T13:38:26+00:00",
+      "short_snippet": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 431 # Comments: 314",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-687acfdbb58c5fd2d2f7",
+    "article": {
+      "title": "Astra Refuses to Write Code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T09:46:26+00:00",
+      "short_snippet": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked through the mathematics, wrote experimental code, and ran preliminary tests. I uploaded the working code and asked Astra to integrate it into my existing solver. It refused. After four months of working toget",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d883ed7472ca991e487a",
+    "article": {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T07:34:38+00:00",
+      "short_snippet": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 1125 # Comments: 298",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7b8f6bed15377215c3c7",
+    "article": {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "published_at": "2026-12-22T07:21:28+00:00",
+      "short_snippet": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 887 # Comments: 393",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-129ca766a93bf5f780a3",
+    "article": {
+      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T11:00:44+00:00",
+      "short_snippet": "路透 22 日引述知情人士報導，英特爾（Intel）已在中國市場取得重大人工智慧（AI）晶片採購承諾。字節跳動 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4d88579f8d07c94cdb7b",
+    "article": {
+      "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
+      "url": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T10:50:59+00:00",
+      "short_snippet": "美國國會通過嚴格的晶片出口管制法案，新法案旨在提高阿里巴巴、騰訊與字節跳動等中國科技巨擘取得美國先進人工智慧（ […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-25f5c00ea47e3a20db50",
+    "article": {
+      "title": "美國會通過晶片出口管制法案，經部：台廠將與客戶遵守法規",
+      "url": "https://finance.technews.tw/2026/12/22/us-chip-export-control-bill-taiwan-manufacturers-comply/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T10:40:40+00:00",
+      "short_snippet": "美國參眾兩院通過晶片出口管制法案，對此經濟部今天表示，台廠在全球高階 AI 晶片供應鏈，主要提供代工服務，是依 […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ebc86797d77f6324e1cf",
+    "article": {
+      "title": "美通過晶片出口管制法案，日本憂損害各國自主決定權",
+      "url": "https://technews.tw/2026/12/22/us-chip-export-control-bill-japan-fears-national-autonomy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T10:30:51+00:00",
+      "short_snippet": "日本經濟產業大臣赤澤亮正今天表示，美國為進一步限制中國獲取人工智慧（AI）晶片和尖端設備而推出的新措施，可能損 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7cce06c9233dedfc43de",
+    "article": {
+      "title": "11 月外銷訂單 1,309 億美元創高，累計前 11 月破 1 兆美元大關",
+      "url": "https://finance.technews.tw/2026/12/22/november-export-orders-exceed-130-9-billion-dollars/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T10:20:32+00:00",
+      "short_snippet": "人工智慧（AI）需求續強，經濟部今天公布 11 月外銷訂單為 1,309.8 億美元，創歷年單月新高，年增 7 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5a666c23ca8033249d77",
+    "article": {
+      "title": "金融時報：中國召集晶片製造商評估美晶片出口管制新法影響",
+      "url": "https://technews.tw/2026/12/22/ft-china-summons-chipmakers-assess-us-export-controls/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T10:10:59+00:00",
+      "short_snippet": "英國金融時報引述兩名知情人士報導，中國國家發展和改革委員會上週召集國內兩大存儲晶片製造商，評估美國針對晶片設備 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-db97f7288eb382d33e86",
+    "article": {
+      "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
+      "url": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T10:00:42+00:00",
+      "short_snippet": "Google 把搜尋引擎改造成 AI 答案產生器，以對抗 ChatGPT，卻也動搖自家最賺錢的廣告生意。《華爾 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f191d68600fe0f4783d1",
+    "article": {
+      "title": "亞馬遜結盟 AI 新創 Instinct 掌控 AI 購物主導權",
+      "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:50:12+00:00",
+      "short_snippet": "電商巨頭亞馬遜（Amazon）宣布與 AI 新創公司 Instinct 合作，將旗下 AI 購物助理整合至第三 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c80a9a773a3ccea1bc02",
+    "article": {
+      "title": "美企「國安許可大軍」浮上檯面，黃仁勳案例突顯科技高層資安與合法風險",
+      "url": "https://technews.tw/2026/12/22/us-ai-national-security-crisis/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:40:43+00:00",
+      "short_snippet": "美國企業界一支鮮少為外界所見的「國安許可大軍」正逐漸浮上檯面。根據相關報導，全美持有政府機密許可的私部門員工多 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fe30250c99eb74872e39",
+    "article": {
+      "title": "牧德通過 AMD 相關設備認證，訂單滿載、交期延至八個月",
+      "url": "https://technews.tw/2026/12/22/maketech-amd-equipment-certification-orders-full-delivery-8-months/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:32:23+00:00",
+      "short_snippet": "檢測設備大廠牧德加速拓展半導體市場，目前已通過日月光集團內 AMD 相關產品的檢測設備認證。牧德執行長陳復生今 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-416715485fab17d8aa8b",
+    "article": {
+      "title": "AI 晶片大型化帶動抗翹曲需求，山太士平衡膜 2027 年迎放量契機",
+      "url": "https://finance.technews.tw/2026/12/22/httpstranslate-google-comslzh-twtlentextamc%e7%9a%84%e5%b9%b3%e8%a1%a1%e8%86%9c-2027-%e5%b9%b4%e8%bf%8e%e6%94%be%e9%87%8f%e5%a5%91%e6%a9%9foptranslatetextamcs-bipolar-membr/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:30:45+00:00",
+      "short_snippet": "隨著AI晶片與先進封裝技術快速演進，晶片尺寸（Die Size）持續放大，翹曲控制（Warpage Contr […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-20deff72e5feff000602",
+    "article": {
+      "title": "美國會通過晶片管制法案 中：若一意孤行必反制",
+      "url": "https://technews.tw/2026/12/22/us-congress-chip-control-bill-china-countermeasures/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:15:51+00:00",
+      "short_snippet": "美東時間 2026 年 12 月 21 日，美國國會審議通過《2026 年出口管制現代化法案》，涵蓋先前《硬體 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b4f9bbeb5eed46314c43",
+    "article": {
+      "title": "Lightmatter 揭 2027 三大趨勢預測！雷射、光纖成供應新瓶頸",
+      "url": "https://technews.tw/2026/12/22/lightmatter-2027-ai-trend/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:14:15+00:00",
+      "short_snippet": "隨著 AI 從生成式 AI 邁向代理型 AI，資料中心效能將愈來愈取決於加速器之間的互連效率與協同運算能力。隨 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bb7e386944bdfbd89c0b",
+    "article": {
+      "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+      "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:10:47+00:00",
+      "short_snippet": "《金融時報》引述知情人士報導，Anthropic 自己預估，能在無人介入下大幅自我改進的 AI 系統最快 20 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e9bfd6722991d3f0e015",
+    "article": {
+      "title": "澳資料中心商 NextDC 爆利空股價崩 42% 股東怒告",
+      "url": "https://finance.technews.tw/2026/12/22/nextdc-faces-construction-delays-as-shareholders-file-lawsuit/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T09:00:11+00:00",
+      "short_snippet": "澳洲資料中心營運大廠 NextDC 因墨爾本資料中心擴建工程受阻，10 月無預警大砍財測，導致股價單日崩跌近 […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b25f553f8e208d776121",
+    "article": {
+      "title": "你的 AI 認識我的 AI，「Muse 網路」解鎖助理協作新模式",
+      "url": "https://technews.tw/2026/12/22/meta-introduces-muse-network/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:34:34+00:00",
+      "short_snippet": "Meta 建立 Muse 網路（Muse Network），可將自己的 Muse 與信任之人的 Muse 相互 […]",
+      "tags": [
+        "AI",
+        "資料中心",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-996f624b67a4b0496169",
+    "article": {
+      "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
+      "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:30:00+00:00",
+      "short_snippet": "韓國積極推動自主 AI 服務「全民 AI」，韓國總統李在明今天表示，若完全依賴海外 AI 服務，等同放棄數位主 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3761c118785c3b740fc2",
+    "article": {
+      "title": "AI＋資安雙利多 網通股思科、Arista 可望一魚兩吃",
+      "url": "https://infosecu.technews.tw/2026/12/22/cisco-and-arista-benefit-from-ai-cybersecurity-boom/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:20:45+00:00",
+      "short_snippet": "人工智慧（AI）帶動資料中心建置熱潮，日益嚴峻的資安威脅也掀起網通設備汰換潮。美國股市名嘴克芮麥（Jim Cr […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c57251199fe55ccd0f08",
+    "article": {
+      "title": "PQC、零信任成資安新重點，中華電明年擴編人力",
+      "url": "https://finance.technews.tw/2026/12/22/cht-pqc-zero-trust/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:14:21+00:00",
+      "short_snippet": "AI 技術快速發展，不僅降低駭客發動攻擊的門檻，也加速現有密碼學體系面臨安全威脅的時間。繼美國政府呼籲加快後量 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3052df2195de4ef271a9",
+    "article": {
+      "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
+      "url": "https://finance.technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:10:42+00:00",
+      "short_snippet": "美國參、眾兩院先後通過嚴格的晶片出口管制包裹法案，將送交總統川普簽署。歐洲旋即嚴正譴責美國這項可能威脅歐洲科技 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b11a6688f8d235729cdc",
+    "article": {
+      "title": "AI 資料商 Micro1 豪砸逾 1 億美元併購 OpenHands，估值飆至 80 億美元擴大資料版圖",
+      "url": "https://technews.tw/2026/12/22/micro1-acquires-openhands-over-100m/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:05:35+00:00",
+      "short_snippet": "AI 資料商 Micro1 將以逾 1 億美元收購代理式 AI 程式開發新創 OpenHands。Micro1 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-05c87d5587930a3eced7",
+    "article": {
+      "title": "山太士 AI 半導體材料助攻前三季 EPS 達 5.99 元、半導體營收占比達 85%",
+      "url": "https://finance.technews.tw/2026/12/22/santaiss-ai-semiconductor-materials-drive-eps-to-nt5-99-in-first-three-quarters/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T08:00:08+00:00",
+      "short_snippet": "半導體與顯示器機能材料廠山太士董事長吳學宗表示，受惠產品組合優化及AI半導體需求快速成長，公司近三年營運呈現「 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f1e51f15f1b1227fc6e6",
+    "article": {
+      "title": "鴻海子公司攜川崎重工在台成立 AI 機器人公司，首攻製造與醫療",
+      "url": "https://finance.technews.tw/2026/12/22/foxconn-panpi-physical-ai/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T07:53:27+00:00",
+      "short_snippet": "鴻海集團加速布局實體 AI（Physical AI）市場，旗下廣宇科技今日宣布與日本川崎重工簽署合作備忘錄（M […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-80dfe02604ce40a3f341",
+    "article": {
+      "title": "量子運算威脅升高 全球資安保險保費看漲",
+      "url": "https://finance.technews.tw/2026/12/22/global-cyber-insurance-premiums-set-to-rise/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T07:50:25+00:00",
+      "short_snippet": "人工智慧（AI）技術突飛猛進，卻為全球保險業帶來新挑戰。從 AI 代理程式失控、網路攻擊手法日益複雜，到資料中 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5bddcb736147fe55fa61",
+    "article": {
+      "title": "主打高 CP 值！月之暗面推 Kimi K3.2 Flash，每百萬 Token 輸入不到 10 元",
+      "url": "https://technews.tw/2026/12/22/moonshot-tencent-ai-models/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T07:41:12+00:00",
+      "short_snippet": "中國 AI 新創月之暗面（Moonshot AI）再推出新模型，主打速度與低成本。根據《彭博社》報導，月之暗面 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-602ab822c26eb9421087",
+    "article": {
+      "title": "Gemini 可匯入 ChatGPT 與 Claude 聊天紀錄，單檔上限 5GB",
+      "url": "https://technews.tw/2026/12/22/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-22T07:40:47+00:00",
+      "short_snippet": "Google 積極爭取其他 AI 服務的使用者轉換平台。Gemini 官方帳號 21 日 X 發文，宣傳可將其 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
   }
 ]
