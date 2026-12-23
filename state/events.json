@@ -119651,5 +119651,151 @@
         "產品與平台"
       ]
     }
+  },
+  {
+    "event_id": "evt-c2fa52570f8918783dc9",
+    "article": {
+      "title": "Friend’s AI pendant is now $999 per month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "source": "The Verge",
+      "published_at": "2026-12-23T14:03:21+00:00",
+      "short_snippet": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4c990ed1e4c3cb59975d",
+    "article": {
+      "title": "The year wearables got creepy",
+      "url": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+      "source": "The Verge",
+      "published_at": "2026-12-23T13:00:00+00:00",
+      "short_snippet": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-93451a405ddea5590517",
+    "article": {
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "published_at": "2026-12-23T12:30:00+00:00",
+      "short_snippet": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b6a3b54c93a28bcb3bb6",
+    "article": {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://news.ycombinator.com/item?id=51022963",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T13:43:24+00:00",
+      "short_snippet": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 40 # Comments: 9",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-330088710d69c2585411",
+    "article": {
+      "title": "The Great AI Freakout Is Coming",
+      "url": "https://news.ycombinator.com/item?id=51022760",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T13:24:42+00:00",
+      "short_snippet": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 62 # Comments: 55",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b59567601277c0440b9c",
+    "article": {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://news.ycombinator.com/item?id=51022703",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T13:19:20+00:00",
+      "short_snippet": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 75 # Comments: 23",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b27647645f78441ff830",
+    "article": {
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://news.ycombinator.com/item?id=51022452",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T12:58:14+00:00",
+      "short_snippet": "Article URL: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/ Comments URL: https://news.ycombinator.com/item?id=51022452 Points: 25 # Comments: 2",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-32759b87fbff2091c327",
+    "article": {
+      "title": "Show HN: Cubicles",
+      "url": "https://news.ycombinator.com/item?id=51021826",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T11:58:33+00:00",
+      "short_snippet": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember. Comments URL: https://news.ycombinator.com/item?id=51021826 Points: 28 # Comments: 16",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0d031580265256b359c7",
+    "article": {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T08:57:45+00:00",
+      "short_snippet": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything ",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9d30a8d826f535f4d3a0",
+    "article": {
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://news.ycombinator.com/item?id=51019777",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T07:44:01+00:00",
+      "short_snippet": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 129 # Comments: 24",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-36de1f5a290c2c5839fe",
+    "article": {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://news.ycombinator.com/item?id=51019176",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T06:27:34+00:00",
+      "short_snippet": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 285 # Comments: 89",
+      "tags": [
+        "產品與平台"
+      ]
+    }
   }
 ]
