@@ -121495,5 +121495,458 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-6591d4bc1d89af0fa891",
+    "article": {
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-24T15:30:00+00:00",
+      "short_snippet": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3fead39cf3ae66e4877e",
+    "article": {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge",
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "short_snippet": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "tags": [
+        "AI",
+        "Big Tech",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d3fe2b6c4a09614c1484",
+    "article": {
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "published_at": "2026-12-24T12:34:55+00:00",
+      "short_snippet": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+      "tags": [
+        "Big Tech",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-09e303ba25330b193fc8",
+    "article": {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "published_at": "2026-12-24T12:00:00+00:00",
+      "short_snippet": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c6c13b2872e9ceff618a",
+    "article": {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "published_at": "2026-12-24T10:50:37+00:00",
+      "short_snippet": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1b59a0b7dffb3478f567",
+    "article": {
+      "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+      "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T16:35:00+00:00",
+      "short_snippet": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began reshaping both enterprise productivity and the economics of software.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-457289934080cfb1c2f2",
+    "article": {
+      "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
+      "url": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T12:51:48+00:00",
+      "short_snippet": "MediaTek's Rick Tsai has been listed as among the world's top 10 CEOs according to performance on the S&P1200 based on shareholder returns this year. His appearance on the list illustrates the successful transformation of the chipmaker known for smartphone silicon to the lucrative AI data center market.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f80255e599587ae0cfab",
+    "article": {
+      "title": "BlackBerry's playbook: How Western automakers could cash in on patents",
+      "url": "https://www.digitimes.com/news/a20261224PD217/blackberry-iphone-patent-automakers-business.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T08:55:00+00:00",
+      "short_snippet": "After the iPhone upended its phone business, BlackBerry made a decisive move: it sold 32,000 noncore legacy patents to fund its transformation. In the third quarter, revenue at its automotive software unit, QNX, hit a record high. Germany's auto industry, by contrast, is short of cash amid the shift to EVs and competition from China, and is stuck in a cycle of layoffs and plant closures. Automaker",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a7778dd8e9286c84f267",
+    "article": {
+      "title": "Physical AI could extend stretchable display tech to robot e-skin",
+      "url": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T08:55:00+00:00",
+      "short_snippet": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to electronic skin (e-skin) for robots. Mechanical reliability, signal transmission, and compatibility ",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-77c56c5987c852325b73",
+    "article": {
+      "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
+      "url": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T08:35:00+00:00",
+      "short_snippet": "As 2026 draws to a close, chipmakers are still broadly downbeat about demand in 2027. Memory remains in short supply and keeps getting more expensive, forcing smartphone and PC brands to raise prices and cut low-end models, and consumer demand is cooling as a result.",
+      "tags": [
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-98b9aa82eb8649b9905f",
+    "article": {
+      "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+      "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T08:20:00+00:00",
+      "short_snippet": "SK Hynix is reportedly stepping up efforts to qualify South Korean suppliers of probe cards used in high-bandwidth memory (HBM) production, as rising demand for AI chips stretches component supplies and threatens to slow the company's expansion.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-46c6f8b05540fa10448a",
+    "article": {
+      "title": "Polytronics says embedded die substrates deliver 6x performance, TCLAD orders strong",
+      "url": "https://www.digitimes.com/news/a20261224PD222/polytronics-technology-subsidiary-performance-embedded-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T08:08:00+00:00",
+      "short_snippet": "After five years of restructuring, Polytronics Technology's US subsidiary TCLAD has shown significant operational improvement since 2026 and is expected to stop weighing on the group's overall performance and become one of its next growth drivers. Polytronics expects its 2026 earnings to reach a nearly five-year high, with growth momentum continuing into 2027 as both its protection component and t",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cd1fe7a062d968e03aa1",
+    "article": {
+      "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+      "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T08:00:47+00:00",
+      "short_snippet": "Continued expansion of AI data centers has driven demand for advanced and mature process nodes, as well as advanced packaging, lifting utilization across Taiwan's foundry industry quarter by quarter since early 2026. Overall utilization had exceeded 90% by year-end, with some facilities fully loaded.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-39515b9d058b0505e50d",
+    "article": {
+      "title": "G-Tech targets military drones and semiconductor equipment for growth",
+      "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T07:59:21+00:00",
+      "short_snippet": "G-Tech Optoelectronics, a glass-processing company, is transforming its operations around two growth engines for 2027: military drone systems and semiconductor packaging equipment. Together with US strategic partner Aerkomm, G-Tech expects its new US plant to begin shipments in the first quarter of 2027 to markets including the Middle East and Europe, supporting quarter-over-quarter revenue growth",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4a98011237892f269be8",
+    "article": {
+      "title": "US-China truce buys time for tariffs, not chip export controls",
+      "url": "https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T07:47:07+00:00",
+      "short_snippet": "The US and China have bought six more months of tariff peace. They have not bought any for semiconductors.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6422787854b81f33de56",
+    "article": {
+      "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
+      "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T07:30:01+00:00",
+      "short_snippet": "Samsung Electronics is reportedly preparing to build a 1.4nm chip pilot line in 2027 as it targets mass production in 2029 and seeks to narrow its technology gap with Taiwan Semiconductor Manufacturing Company (TSMC) amid growing demand for artificial intelligence (AI) chips.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-40c70727b34df2788044",
+    "article": {
+      "title": "AI data centers and EU rules drive new breaker investment",
+      "url": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T07:07:32+00:00",
+      "short_snippet": "Demand for circuit breakers and switchgear is rising as AI data centers adopt direct-current (DC) power distribution and European Union regulations phase out fluorinated gases in high-voltage equipment. ABB is investing about US$200 million across Europe to expand production of breakers, low-voltage switchgear and uninterruptible power supply (UPS) systems, while GE Vernova and Hitachi Energy have",
+      "tags": [
+        "AI",
+        "資料中心",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1c80bc9eed704ae38c59",
+    "article": {
+      "title": "Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president",
+      "url": "https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T07:01:00+00:00",
+      "short_snippet": "In January 2024, news spread widely among Taiwan's academic community that TSMC would donate two sets of 12-inch chipmaking equipment to the government—the first such donation in Taiwan's history. The government later accepted the donation and launched the TSRI 2.0 plan. It also proposed the broader Taiwan Chip-based Industrial Innovation Program (Taiwan CbI). However, installing the equipment wil",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-aafd1d8444a294eb23e1",
+    "article": {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:58:39+00:00",
+      "short_snippet": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% fin",
+      "tags": [
+        "AI",
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a38c0f5271e5974581d5",
+    "article": {
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:58:26+00:00",
+      "short_snippet": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 01",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-89f055dbb0c600601096",
+    "article": {
+      "title": "The Hackintosh Is Back",
+      "url": "https://news.ycombinator.com/item?id=51039008",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "short_snippet": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 184 # Comments: 81",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f335270ebd8f5a591f81",
+    "article": {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://news.ycombinator.com/item?id=51036911",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T12:47:51+00:00",
+      "short_snippet": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 313 # Comments: 176",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b62de003f84c1c75ed91",
+    "article": {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "short_snippet": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 796 # Comments: 482",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-01b10e06735e3bda474e",
+    "article": {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://news.ycombinator.com/item?id=51036098",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T11:23:22+00:00",
+      "short_snippet": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 320 # Comments: 827",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1bb50ee43d55f3986aef",
+    "article": {
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://news.ycombinator.com/item?id=51035653",
+      "source": "Hacker News",
+      "published_at": "2026-12-24T10:20:46+00:00",
+      "short_snippet": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 147 # Comments: 70",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d271a20968b4ccc88c6e",
+    "article": {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://news.ycombinator.com/item?id=51026332",
+      "source": "Hacker News",
+      "published_at": "2026-12-23T17:46:50+00:00",
+      "short_snippet": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 478 # Comments: 227",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3a6cbfd18bcecf1313ba",
+    "article": {
+      "title": "009836 爆 IPO 責任額爭議上市首日遭大賣，金管會要求調查",
+      "url": "https://finance.technews.tw/2026/12/24/009836-ipo-case/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T10:30:00+00:00",
+      "short_snippet": "華南永昌投信發行的全球娛樂科技優選 ETF（009836）爆出 IPO 責任額爭議，甚至昨天上市首日即遭自家華 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bbe35809a6d24ab2474d",
+    "article": {
+      "title": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
+      "url": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T09:44:19+00:00",
+      "short_snippet": "近期 AI 伺服器產業受到出口管制及市場不確定性影響，技嘉董事長葉培城今日於尾牙致詞時坦言，該公司近期確實遭遇 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-38caeb1c431fb036e13f",
+    "article": {
+      "title": "Claude Code 怎麼用更有效率？Boris Cherny 親授 12 項實戰技巧",
+      "url": "https://technews.tw/2026/12/24/boris-cherny-s-tips-for-using-claude-code-in-2026/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T09:29:24+00:00",
+      "short_snippet": "Anthropic 的 Claude Code 該怎麼用，才能發揮最大效益。自 2024 年打造這項工具的產品 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ab80fd7fa8d0841507cc",
+    "article": {
+      "title": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
+      "url": "https://finance.technews.tw/2026/12/24/observation-indicators/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T08:47:11+00:00",
+      "short_snippet": "面對台股震盪、成交量萎縮及市場對 AI 資本支出的疑慮，國泰證期顧問部研究團隊最新釋出 2027 年台股展望， […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f19452ce74ffcb237fbf",
+    "article": {
+      "title": "金融時報：美企買回 1.2 兆美元庫藏股，金額創新高",
+      "url": "https://finance.technews.tw/2026/12/24/us-corporate-buybacks-hit-record-highs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T08:40:52+00:00",
+      "short_snippet": "英國金融時報報導，隨著晶片製造商與工程業者將受惠於人工智慧（AI）熱潮賺取的收益，大量買回自家股票，美國企業 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cdbe0b2c482dd99a01e9",
+    "article": {
+      "title": "不靠傳統電池也能飛，美國大學成功以 SOFC 驅動無人機",
+      "url": "https://technews.tw/2026/12/24/us-university-powers-drone-with-sofc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T08:12:54+00:00",
+      "short_snippet": "固態氧化物燃料電池（SOFC）除了應用於資料中心，也逐漸拓展至航空領域。美國康乃狄克大學（UConn）近日公布 […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-23207b3a6a600035227e",
+    "article": {
+      "title": "日企祭出 AI 時代「刀狩令」，員工擅自動手工作就扣考績",
+      "url": "https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-24T08:10:05+00:00",
+      "short_snippet": "總部位於東京的翻譯公司 MetaReal 22 日宣布，對母公司與子公司 Rozetta 的全體員工實施「作業 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
   }
 ]
