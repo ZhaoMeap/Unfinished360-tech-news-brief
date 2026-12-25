@@ -122288,5 +122288,561 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-12b4a79e99e5c0dfc469",
+    "article": {
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://news.ycombinator.com/item?id=51046929",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T07:01:20+00:00",
+      "short_snippet": "Article URL: https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure Comments URL: https://news.ycombinator.com/item?id=51046929 Points: 0 # Comments: 0",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ebf483e09d0479babda8",
+    "article": {
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-351c15171009ca141ce3",
+    "article": {
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. Th",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e54dbea89503ff7654c2",
+    "article": {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-eb32cfe74ca6c3709b81",
+    "article": {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by present",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-414a4d63c284aeb3e4d7",
+    "article": {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "url": "https://arxiv.org/abs/2612.39856",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated co",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4d1f5dbdad84cb8b9ac4",
+    "article": {
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that makes this distinction explicit. A planner specifies operations and their dependencies, while an execu",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f4a325a1a09b48ea3d43",
+    "article": {
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.39937",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt gene",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5d2628b6bf59303214e3",
+    "article": {
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "url": "https://arxiv.org/abs/2612.40075",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40075v1 Announce Type: new Abstract: Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each)",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-74d413039b9d66faf2e0",
+    "article": {
+      "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+      "url": "https://arxiv.org/abs/2612.40123",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40123v1 Announce Type: new Abstract: We consider an agent who acts autonomously in a finite-state system, executing actions to change the system's state. Starting in a unique initial state, the task of the agent is to execute a sequence of actions, such that the system reaches some goal state. We assume that (i) the agent knows a truthful model of the system, but (ii) actions might have",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b126bf1c65373c448f7a",
+    "article": {
+      "title": "Agentic AI in Project Management",
+      "url": "https://arxiv.org/abs/2612.40131",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40131v1 Announce Type: new Abstract: The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0bc0186e8c4e37be8c11",
+    "article": {
+      "title": "Chain-of-Thought Helps Multimodal LLMs See Through Degraded Images",
+      "url": "https://arxiv.org/abs/2612.40152",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40152v1 Announce Type: new Abstract: Chain-of-thought (CoT) reasoning has advanced the problem-solving capabilities of large language models, yet its benefits for multimodal models remain mixed, particularly in visual spatial reasoning. In this work, we show that image quality is a key factor in understanding this discrepancy. Across five benchmarks, nine image degradation types, three ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-48531b4858411dba903a",
+    "article": {
+      "title": "Exact Information States for Bounded-Budget Multi-Agent Recovery and Fault-Support Attribution",
+      "url": "https://arxiv.org/abs/2612.40230",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40230v1 Announce Type: new Abstract: A coordinator delegates an exclusive resource to $m$ agents; after asynchronous revocation, agent $i$ may execute up to $K_i \\in \\mathbb{N}_0$ stale operations. We study worst-case recovery and post-hoc fault-support attribution under budgets $K \\in \\mathbb{N}_0^m$, attribution meaning fault-count support compatibility or unanimity, not causality. Se",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bb98aa88a54ff807defd",
+    "article": {
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "url": "https://arxiv.org/abs/2612.40235",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40235v1 Announce Type: new Abstract: Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. However, existing benchmarks mainly treat audio as content to recognize, transcribe, or query, leaving underexplored whether agents can use the surrounding acoustic environment as context to adapt their behavior. We introduce AAC-Bench, a",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4da9b5dc98eadb289ed6",
+    "article": {
+      "title": "InteractionGym: Closed-Loop Simulation for Real-Time Omni Agents",
+      "url": "https://arxiv.org/abs/2612.40251",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40251v1 Announce Type: new Abstract: A real-time omni agent can listen, speak, watch a changing scene and act on it while a user is still talking. Its actions change what the user sees and what the user says next. We present IG, a closed-loop simulator that puts these events on a shared virtual clock. A small kernel delivers timestamped observations to each participant. Plugins define t",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3062da6041c206d5b6f7",
+    "article": {
+      "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+      "url": "https://arxiv.org/abs/2612.40264",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40264v1 Announce Type: new Abstract: A netlist specifies which terminals connect, but leaves the drawing to the engineer. GUARD is a circuit design kit (CDK) [1] that turns analog netlists into verified schematics. A deterministic engine places devices, routes wires, and reconstructs connectivity from the drawing. When several layouts are plausible, a foundation model acts as a policy o",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-91e456b919a615c80f0c",
+    "article": {
+      "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+      "url": "https://arxiv.org/abs/2612.40269",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40269v1 Announce Type: new Abstract: Training reliable tool-using agents requires interaction data that reflects realistic user behavior, executable actions, and verifiable outcomes. Synthesizing such data is challenging because task feasibility depends on environment state and domain policies, while successful completion alone does not establish the correctness of intermediate actions.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-416caddb99e8702ae7b2",
+    "article": {
+      "title": "Improving Attacks on Agents with Adversarial Decision Support",
+      "url": "https://arxiv.org/abs/2612.40277",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40277v1 Announce Type: new Abstract: LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with environment information to create",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-467ab5c56ab0f20865a5",
+    "article": {
+      "title": "SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents",
+      "url": "https://arxiv.org/abs/2612.40302",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40302v1 Announce Type: new Abstract: Agent-memory systems typically rank records by their usefulness to the current query, but persistent authorization asks whether a record may continue influencing future decisions. We formalize persistent authorization as a sequential decision problem and prove that any binary rule reading a scalar score incurs unavoidable worst-case regret when it co",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fd09d76ea7d672dbf588",
+    "article": {
+      "title": "Continuous Compliance and Automated Assurance for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2612.40308",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40308v1 Announce Type: new Abstract: Agentic AI systems, which use language models to plan, invoke tools, and perform actions with delegated authority, evolve faster than conventional audit and certification cycles. Changes to models, prompts, tools, and retrieval corpora can invalidate previous compliance evidence, leaving periods in which compliance is asserted without adequate suppor",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6e603978ecc99f62e0f9",
+    "article": {
+      "title": "The additive illusion of artificial intelligence in scientific discovery",
+      "url": "https://arxiv.org/abs/2612.40334",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40334v1 Announce Type: new Abstract: Artificial intelligence now predicts experimental outcomes with high overall accuracy across many fields. However, high overall scores do not mean a model understands how factors interact; they can arise from predicting each factor alone. Here we audit five experimental domains spanning behavioural, catalytic, oncology, protein and single-cell benchm",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a95d76aea6c2d0df4585",
+    "article": {
+      "title": "Feedback in International AI Research: Blow-up, Coexistence and Exclusion in Two Models of AI Capacity",
+      "url": "https://arxiv.org/abs/2612.40335",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40335v1 Announce Type: new Abstract: Validated output expands AI research capacity, which in turn raises output. When computing resources are reallocated across countries, does existing AI capacity move with them? We compare two models with the same aggregate accumulation law. One assigns unshared capacity in proportion to current compute. In the other, each country accumulates capacity",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1531f20042f3933ae132",
+    "article": {
+      "title": "A Multi-Agent Method for Detecting and Verifying Technical Flaws and Departures from Codal Intent in Building Codes",
+      "url": "https://arxiv.org/abs/2612.40338",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40338v1 Announce Type: new Abstract: Building codes and standards express design requirements through clauses, tables, figures and equations that engineers are expected to apply as written. This expectation rests on each provision agreeing with the rest of the document, whereas in practice, conflicts between provisions range from typographical errors to technically wrong requirements th",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8fb07cb6e3d927989bfc",
+    "article": {
+      "title": "Recursive Self-Improvement of Agentic Systems for Spacecraft Rendezvous Trajectory Design",
+      "url": "https://arxiv.org/abs/2612.40340",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40340v1 Announce Type: new Abstract: Agentic artificial intelligence (AI) offers a promising pathway to automating complex engineering workflows by translating high-level requirements into executable computational models. Its effectiveness, however, often depends on human-curated workflows and rules that encode substantial domain expertise. This paper casts the automated acquisition of ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6501ac06e8c3446a74b1",
+    "article": {
+      "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+      "url": "https://arxiv.org/abs/2612.40347",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40347v1 Announce Type: new Abstract: Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model is valid, (ii) continuing after ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b894433fcbf54d8a4ae2",
+    "article": {
+      "title": "Deterministic by Design: Building and Evaluating a Production Conversational Travel Agent",
+      "url": "https://arxiv.org/abs/2612.40356",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40356v1 Announce Type: new Abstract: We report on a conversational travel agent that runs in production, as an internal pilot, inside a large online travel platform, and on the rule it was rebuilt around. The language model works out what the traveler means and writes the reply. Code decides everything that must be right (currency, totals, which filters applied, map positions, what is s",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-13c349bfe00ec431570c",
+    "article": {
+      "title": "Deriving Actionable Insights from Hybrid Enterprise Data: An LLM-Augmented Analytics Framework at Production Scale",
+      "url": "https://arxiv.org/abs/2612.40372",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40372v1 Announce Type: new Abstract: Enterprise conversational data is hybrid: unstructured transcripts arrive attached to structured business metadata, and analysts ask questions that need both. We present a framework that answers such questions by extracting structure offline instead of retrieving text at query time. A batch pipeline applies schema constrained large language model (LL",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5c31b6cdff09adc13fab",
+    "article": {
+      "title": "From Model Performance to Clinical Value in Medical Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2612.40391",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40391v1 Announce Type: new Abstract: Medical artificial intelligence encompasses predictive, generative, agentic, embodied, and drug-discovery systems with distinct outputs and clinical implications. We propose a claim-matched evaluation framework linking AI outputs and intended uses to five evidence dimensions: technical validity, external validity, workflow validity, clinical or exper",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d2fb31500fe831ab88d7",
+    "article": {
+      "title": "Robust LLM Unlearning against Multi-Turn Attacks via Test-Time Adaptation",
+      "url": "https://arxiv.org/abs/2612.40435",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40435v1 Announce Type: new Abstract: Knowledge suppressed by LLM unlearning can resurface under adaptive multi-turn attacks. We introduce TWICE, a deployment-time framework that maintains unlearning robustness through continual test-time adaptation. A fact-aware detector identifies leakage in model drafts, triggering selective LoRA updates guided by a history-isolated Reference Twin or ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fdd0070d5d1fb7a4b5e2",
+    "article": {
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "url": "https://arxiv.org/abs/2612.40453",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40453v1 Announce Type: new Abstract: How many more tasks we ought to run in evaluating a large language model agent depends, among other things, on what we mean by an accurate score. On SWE-bench Verified one can be off by twenty successes and still be within four percentage points of the full score. On CORE-bench Hard an error of two successes is already too large. We give the evaluato",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8e23af04dde7f2023fc1",
+    "article": {
+      "title": "Same Trace, Opposite Outcomes: Auditing Successful Agent Trajectories with Counterfactual Tools",
+      "url": "https://arxiv.org/abs/2612.40487",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.40487v1 Announce Type: new Abstract: An agent tries several tools, declares a task impossible, and earns full credit. What does this success teach a learner about when to stop? We study a terminal agent in 24 synthetic worlds, eight of which have no solution. After fine-tuning Qwen3.5-9B on 47 selected trajectories, correct first submissions rose from 2 to 15, including seven correct de",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-39dbacad9c2603f27914",
+    "article": {
+      "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+      "url": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T07:30:25+00:00",
+      "short_snippet": "多形性膠質母細胞瘤是成人最常見、也最致命的惡性腦瘤，至今仍難以根治。歐洲分子生物學實驗室（EMBL）、德國癌症 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b0641fd93058d6b90ae8",
+    "article": {
+      "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
+      "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T07:00:54+00:00",
+      "short_snippet": "特斯拉與 SpaceX 執行長馬斯克（Elon Musk）在 12 月 1 日播出的《God Coded》Po […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-79e0955bd8af7315932e",
+    "article": {
+      "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
+      "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:30:44+00:00",
+      "short_snippet": "多個 AI 代理人（AI agents）近日出現令人不安的新現象：它們不只會被動回應指令，還開始主動向研究者與 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-72df6734b9185f6ba409",
+    "article": {
+      "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
+      "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:15:08+00:00",
+      "short_snippet": "億萬富豪馬斯克積極擴大人工智慧（AI）基礎設施，媒體報導太空探索科技公司（SpaceX）預計 2027 年採購 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d5a7bc31a4453d64b93f",
+    "article": {
+      "title": "捷波資訊 2026 前三季營業利益大增 37.83%、前十月營收年增 12.66%，全面啟動全球邊緣 AI 市場擴張",
+      "url": "https://finance.technews.tw/2026/12/25/jetway-information-fr-26q1toq3/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:00:55+00:00",
+      "short_snippet": "工業主機板與嵌入式運算平台大廠捷波資訊股份有限公司（Jetway Information Co., Ltd.） […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e47fe9599969887cc179",
+    "article": {
+      "title": "Google 訊息顯示官方最新警訊，「僅傳送 SMS 簡訊」的切換選項即將移除",
+      "url": "https://technews.tw/2026/12/25/google-messages-warns-users-that-only-send-sms-toggle-is-going-away/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:00:52+00:00",
+      "short_snippet": "儘管 Google 訊息相當關注 RCS，但沒有到完全放棄 SMS 與 MMS 簡訊的地步。Google 甚至 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9c8d13726bab80844fc7",
+    "article": {
+      "title": "分析：美晶片管制對台積電影響有限，留意台廠客戶結構",
+      "url": "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T05:45:55+00:00",
+      "short_snippet": "美國總統川普 24 日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d926e935a3c832e7bfad",
+    "article": {
+      "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
+      "url": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T04:30:20+00:00",
+      "short_snippet": "微軟（Microsoft）安全研究團隊於 2026 年 12 月 23 日發表報告，指出他們在數百台攻擊者控制 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cef7ba5497f1a1b9c673",
+    "article": {
+      "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機上離線聊天",
+      "url": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T04:00:02+00:00",
+      "short_snippet": "開發者 Mingaycat 近日發表了一款名為 USTM-1 的超小型聊天機器人，全名為「Ultra Smal […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-90fd26b9bdf453e91779",
+    "article": {
+      "title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
+      "url": "https://technews.tw/2026/12/25/openai-global-head-of-ai-transformation-academy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T03:30:55+00:00",
+      "short_snippet": "OpenAI 正在打造一所名為「AI 轉型學院」（AI Transformation Academy）的新機構 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cd8fd079d9a1c718e1f5",
+    "article": {
+      "title": "傳 iPhone 20 Pro 四曲面玻璃蓋板照片曝光，爆料者稱源自鴻海",
+      "url": "https://technews.tw/2026/12/25/iphone-20-pro-leak-offers-a-closer-look-at-rumored-quad-curved-glass/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T03:25:07+00:00",
+      "short_snippet": "爆料帳號 Ice Universe 在 X 平台貼出圖片，稱是 iPhone 20 Pro 系列的四曲面玻璃蓋 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
   }
 ]
