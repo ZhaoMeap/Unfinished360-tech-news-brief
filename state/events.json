@@ -122844,5 +122844,162 @@
         "產品與平台"
       ]
     }
+  },
+  {
+    "event_id": "evt-d46bdb390336892e59b5",
+    "article": {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "published_at": "2026-12-25T13:00:00+00:00",
+      "short_snippet": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ac6276e20f0ce191fc30",
+    "article": {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "short_snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-bc44dabd844383a4aa22",
+    "article": {
+      "title": "2026 review: Who has been paying for inflation in consumer hardware?",
+      "url": "https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T16:35:00+00:00",
+      "short_snippet": "Since 2020, US consumer prices have risen 28%. Budget phone buyers more than absorbed that: entry-level launch prices rose 44%. Flagship buyers paid only 4% more and in real terms got cheaper phones. Over the same years, device makers, Apple above all, quietly carried much of the inflation in their mainstream lines by holding launch prices still.",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e559ee5d782ddc82e6ad",
+    "article": {
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "url": "https://news.ycombinator.com/item?id=51051252",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T16:49:28+00:00",
+      "short_snippet": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verifi",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-82fce3bd5a7db29d4bdf",
+    "article": {
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T15:49:54+00:00",
+      "short_snippet": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 70 # Comments: 15",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-977dd5f6b313084e6740",
+    "article": {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T15:34:21+00:00",
+      "short_snippet": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problem",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f3f3da228e12b3fc9bdb",
+    "article": {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://news.ycombinator.com/item?id=51050198",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T14:59:14+00:00",
+      "short_snippet": "Article URL: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a Comments URL: https://news.ycombinator.com/item?id=51050198 Points: 52 # Comments: 10",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cf7f4d9308e8dfd7ae51",
+    "article": {
+      "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+      "url": "https://news.ycombinator.com/item?id=51049676",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T14:02:29+00:00",
+      "short_snippet": "Small PoC of SwiftUI-like framework running on iOS and Android using Fabric, React Native's renderer, with Hot reload. Inspired from Blood Native, built by Claude Code. Not sure if it is worth it to push further in the current AI agent age. Probably a long way from SwiftUI feature parity. Comments URL: https://news.ycombinator.com/item?id=51049676 Points: 32 # Comments: 8",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7b99f07b641209f0dc2f",
+    "article": {
+      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+      "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T09:00:20+00:00",
+      "short_snippet": "一項刊登於《PNAS Nexus》的線上實驗發現，與 AI 聊天機器人對話五分鐘後，29% 的受試者放棄原本的 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e0194408394823d6c208",
+    "article": {
+      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T08:10:52+00:00",
+      "short_snippet": "韓國海關當局今天表示，懷疑駭客利用人工智慧（AI）入侵海關線上申報系統，可能導致約 86 萬人的個資外洩。 路 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ea87e17ad6a37b7c09e7",
+    "article": {
+      "title": "只花 300 歐元就取代瑪麗亞·凱莉？德國聖誕市集為省授權費，整條街都播 AI 聖誕歌",
+      "url": "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T08:00:02+00:00",
+      "short_snippet": "每到 12 月，瑪麗亞·凱莉（Mariah Carey）的經典歌曲〈All I Want for Christ […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-181e74cbab25e5cc7c78",
+    "article": {
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T07:45:04+00:00",
+      "short_snippet": "知情人士透露，軟銀集團正暫緩子公司 SB Energy Inc. 的上市計畫，這家公司正主導美國俄亥俄州一座耗 […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
   }
 ]
