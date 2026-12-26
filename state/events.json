@@ -123347,5 +123347,31 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-202b42ca8e2ca61d1709",
+    "article": {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "published_at": "2026-12-26T13:00:00+00:00",
+      "short_snippet": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-747fcfea0e1cb4c5886d",
+    "article": {
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://news.ycombinator.com/item?id=51060623",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T13:05:59+00:00",
+      "short_snippet": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 9 # Comments: 0",
+      "tags": [
+        "資料中心"
+      ]
+    }
   }
 ]

@@ -1,0 +1,904 @@
+{
+  "version": 2,
+  "collected_at": "2026-12-26T14:13:17.042589+00:00",
+  "scheduled_slot_id": "daily-2026-12-26-2117",
+  "report_file": "reports/daily/2026-12-26_2117_editor.md",
+  "articles": [
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "published_at": "2026-12-26T13:00:00+00:00",
+      "short_snippet": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+      "tags": [
+        "監管"
+      ]
+    },
+    {
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "published_at": "2026-12-25T13:00:00+00:00",
+      "short_snippet": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "short_snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "short_snippet": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-24T15:30:00+00:00",
+      "short_snippet": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
+      "url": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-26T05:15:53+00:00",
+      "short_snippet": "The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets, where their compute bills, losses, and growth rates are now disclosed and priced daily.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Column: What should the body of physical AI look like?",
+      "url": "https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-26T05:15:37+00:00",
+      "short_snippet": "Which robot form factor is attracting the most attention from the global robotics research community?",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+      "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-26T05:15:26+00:00",
+      "short_snippet": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all three major memory suppliers, including Micron Technology, sampling the next-generation chips by December.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
+      "url": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-26T05:15:17+00:00",
+      "short_snippet": "Amid its accelerating push toward AI sovereignty, the US is increasingly exposing not only the magnitude of its technological ambitions but also the vulnerabilities underlying them, as its industrial expansion prospects face mounting constraints associated with its own power infrastructure.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+      "url": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-26T05:15:06+00:00",
+      "short_snippet": "Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's two largest memory chipmakers as they seek to reduce manufacturing risks in China and diversify their supply chains, according to DIGITIMES Intelligence.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
+      "url": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-26T05:14:42+00:00",
+      "short_snippet": "Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market growth slows.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+      "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-25T17:21:00+00:00",
+      "short_snippet": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in normal commercial deployment, it exposed a fundamental vulnerability in the emer",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "2026 review: How memory crunch is reshaping the phone market",
+      "url": "https://www.digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-25T02:55:37+00:00",
+      "short_snippet": "Rising memory prices are squeezing smartphone makers and consumers at once. Memory prices in 2026 are five to six times their level at the end of the third quarter of 2025, according to DIGITIMES senior analyst Luke Lin, and global smartphone retail prices have risen about 20% since January. Brands are responding the same way: raising prices, cutting low-margin models and limiting production. Buye",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "TSMC widens foundry lead as AI boom lifts rivals",
+      "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-25T02:55:19+00:00",
+      "short_snippet": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending on artificial intelligence (AI) infrastructure surged.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+      "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T18:17:00+00:00",
+      "short_snippet": "The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to replace foreign ones and even limited exports of some of its technology.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+      "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T17:33:00+00:00",
+      "short_snippet": "AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manager of Keysight Technologies Taiwan, spoke with DIGITIMES about the pain points of system-level valid",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+      "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T16:35:00+00:00",
+      "short_snippet": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began reshaping both enterprise productivity and the economics of software.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "2026 review: Who has been paying for inflation in consumer hardware?",
+      "url": "https://www.digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-24T16:35:00+00:00",
+      "short_snippet": "Since 2020, US consumer prices have risen 28%. Budget phone buyers more than absorbed that: entry-level launch prices rose 44%. Flagship buyers paid only 4% more and in real terms got cheaper phones. Over the same years, device makers, Apple above all, quietly carried much of the inflation in their mainstream lines by holding launch prices still.",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://news.ycombinator.com/item?id=51060623",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T13:05:59+00:00",
+      "short_snippet": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 9 # Comments: 0",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://news.ycombinator.com/item?id=51058031",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T06:21:09+00:00",
+      "short_snippet": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 106 # Comments: 125",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://news.ycombinator.com/item?id=51056331",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T01:53:14+00:00",
+      "short_snippet": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 60 # Comments: 8",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://news.ycombinator.com/item?id=51055742",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T00:39:14+00:00",
+      "short_snippet": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 107 # Comments: 66",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "150 Years of the Telephone",
+      "url": "https://news.ycombinator.com/item?id=51054657",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T22:34:07+00:00",
+      "short_snippet": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 114 # Comments: 36",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "v0.40.26",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "source": "官方：Ollama releases",
+      "published_at": "2026-12-25T00:38:52+00:00",
+      "short_snippet": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer r https://github.com/ollama/ollama/pull/20728",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB",
+      "url": "https://www.servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-24T18:00:12+00:00",
+      "short_snippet": "We took Qwen4-35B-A3B and Meta Glimmer 1.5 for a spin on an Apple iMac M6 24GB model to see how they will run The post Running Qwen4-35B-A3B and Meta Glimmer 1.5 on the Apple iMac M6 24GB appeared first on ServeTheHome .",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "從 AI 融資破兆到 CCC 級債警訊！PIMCO 用 11 張圖解讀 2027 年信用分化",
+      "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T09:43:59+00:00",
+      "short_snippet": "AI 從企業獲利題材轉變為總體經濟驅動力量，相關融資需求達到前所未有的規模，實質殖利率攀升至數十年高點，PIM […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "幫程式碼「瘦身」能解決 AI 吃電怪獸危機，MIT 學者揭資料中心減碳新解方",
+      "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T08:30:06+00:00",
+      "short_snippet": "隨著 AI 資料中心在美國各地大舉興建，龐大的能源消耗與地方反彈正引發熱議。《富比士》（Forbes）專欄作者 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "CBAM 與碳費帶動減碳需求！淨零永續、智慧能源雙展明年 10/27 登場",
+      "url": "https://technews.tw/2026/12/26/net-zero-taiwan/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T07:03:57+00:00",
+      "short_snippet": "迎戰 AI 算力缺電與碳費夾擊，由貿協與 SEMI 旗下綠能暨永續發展聯盟（GESA）聯手主辦的「台灣國際淨零 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "低價值麵包蟲殼躍升穿戴黑科技，觸控手背貼片就能無線指揮四足機器人",
+      "url": "https://technews.tw/2026/12/26/scientists-mealworms-electronic-skin-control-robots/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T07:00:36+00:00",
+      "short_snippet": "未來只要輕觸手背上的「電子皮膚」（e-skin）貼片，就能即時操控家務機器人。這項穿戴式裝置如今已成真，但原料 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
+      "url": "https://technews.tw/2026/12/26/pgi-denodo-tableau-manufacturing-ai-agent-data-governance/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T06:00:42+00:00",
+      "short_snippet": "製造業導入 AI Agent 的關鍵瓶頸往往不在模型能力，而在底層資料治理。企業 AI 營運夥伴 PGi 樺鼎 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
+      "url": "https://technews.tw/2026/12/26/cc/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T03:23:13+00:00",
+      "short_snippet": "SpaceX 執行長馬斯克（Elon Musk）證實旗下 AI 團隊 xAI 的大型語言模型訓練，已啟動一款規 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
+      "url": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T02:30:39+00:00",
+      "short_snippet": "隨著自主式 AI 快速普及，企業面臨的資安風險正急劇升高。多份最新分析指出，能夠自行規畫、適應環境、橫向移動並 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "未點名台灣卻可能要買單？美國晶片新法過關，伺服器廠恐增合規成本",
+      "url": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T02:00:35+00:00",
+      "short_snippet": "本月三度赴國會接受質詢的輝達（Nvidia）執行長黃仁勳，等來的是一部被議員稱為「史上最嚴」的晶片出口管制法案 […]",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
+      "url": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T01:30:54+00:00",
+      "short_snippet": "美國新創公司 Superheat 計畫於 CES 2027 展示結合 AI 伺服器的熱水器原型機「Superh […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
+      "url": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T01:00:20+00:00",
+      "short_snippet": "根據《財訊》雙週刊報導，半導體矽晶圓大廠環球晶圓於 12 月 21 日舉行股東臨時會，決議通過發行總額以 5 […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+      "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T09:00:20+00:00",
+      "short_snippet": "一項刊登於《PNAS Nexus》的線上實驗發現，與 AI 聊天機器人對話五分鐘後，29% 的受試者放棄原本的 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "韓國海關疑遭 AI 駭客入侵，恐釀約 86 萬人個資外洩",
+      "url": "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T08:10:52+00:00",
+      "short_snippet": "韓國海關當局今天表示，懷疑駭客利用人工智慧（AI）入侵海關線上申報系統，可能導致約 86 萬人的個資外洩。 路 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "只花 300 歐元就取代瑪麗亞·凱莉？德國聖誕市集為省授權費，整條街都播 AI 聖誕歌",
+      "url": "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T08:00:02+00:00",
+      "short_snippet": "每到 12 月，瑪麗亞·凱莉（Mariah Carey）的經典歌曲〈All I Want for Christ […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T07:45:04+00:00",
+      "short_snippet": "知情人士透露，軟銀集團正暫緩子公司 SB Energy Inc. 的上市計畫，這家公司正主導美國俄亥俄州一座耗 […]",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+      "url": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T07:30:25+00:00",
+      "short_snippet": "多形性膠質母細胞瘤是成人最常見、也最致命的惡性腦瘤，至今仍難以根治。歐洲分子生物學實驗室（EMBL）、德國癌症 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
+      "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T07:00:54+00:00",
+      "short_snippet": "特斯拉與 SpaceX 執行長馬斯克（Elon Musk）在 12 月 1 日播出的《God Coded》Po […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
+      "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:30:44+00:00",
+      "short_snippet": "多個 AI 代理人（AI agents）近日出現令人不安的新現象：它們不只會被動回應指令，還開始主動向研究者與 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
+      "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:15:08+00:00",
+      "short_snippet": "億萬富豪馬斯克積極擴大人工智慧（AI）基礎設施，媒體報導太空探索科技公司（SpaceX）預計 2027 年採購 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "捷波資訊 2026 前三季營業利益大增 37.83%、前十月營收年增 12.66%，全面啟動全球邊緣 AI 市場擴張",
+      "url": "https://finance.technews.tw/2026/12/25/jetway-information-fr-26q1toq3/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:00:55+00:00",
+      "short_snippet": "工業主機板與嵌入式運算平台大廠捷波資訊股份有限公司（Jetway Information Co., Ltd.） […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google 訊息顯示官方最新警訊，「僅傳送 SMS 簡訊」的切換選項即將移除",
+      "url": "https://technews.tw/2026/12/25/google-messages-warns-users-that-only-send-sms-toggle-is-going-away/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T06:00:52+00:00",
+      "short_snippet": "儘管 Google 訊息相當關注 RCS，但沒有到完全放棄 SMS 與 MMS 簡訊的地步。Google 甚至 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "分析：美晶片管制對台積電影響有限，留意台廠客戶結構",
+      "url": "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-25T05:45:55+00:00",
+      "short_snippet": "美國總統川普 24 日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  ],
+  "evidence": {
+    "https://theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-202b42ca8e2ca61d1709"
+    },
+    "https://theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d46bdb390336892e59b5"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-ac6276e20f0ce191fc30"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-9eea104e6f7cb6666baf"
+    },
+    "https://theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-6591d4bc1d89af0fa891"
+    },
+    "https://digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-0c574f6105af445f6158"
+    },
+    "https://digitimes.com/news/a20261223PD210/robot-2026-startup.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-191733009f538e88440c"
+    },
+    "https://digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-0a52abc2dbfe7b848f8f"
+    },
+    "https://digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-155a88c570c399ba6625"
+    },
+    "https://digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-f4ed0da712b8d681682d"
+    },
+    "https://digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-afa4f98990d97996901f"
+    },
+    "https://digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-829d3d24e7a607eca2c3"
+    },
+    "https://digitimes.com/news/a20261224VL224/2026-market-2025-shipments-samsung.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-896a134596483af49251"
+    },
+    "https://digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-57b3981e148aa61d0fb6"
+    },
+    "https://digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-1728f70e186f0e13d075"
+    },
+    "https://digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-64dfcb8d0d4d7f873143"
+    },
+    "https://digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-1b59a0b7dffb3478f567"
+    },
+    "https://digitimes.com/news/a20261221VL218/2026-2020-inflation-launch-price.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-bc44dabd844383a4aa22"
+    },
+    "https://news.ycombinator.com/item?id=51060623": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-747fcfea0e1cb4c5886d"
+    },
+    "https://news.ycombinator.com/item?id=51058031": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-ea363a579f4e9c33130f"
+    },
+    "https://news.ycombinator.com/item?id=51056331": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-fa76a78705197701e42a"
+    },
+    "https://news.ycombinator.com/item?id=51055742": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-211051c7dd82a7855889"
+    },
+    "https://news.ycombinator.com/item?id=51054657": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-e092a7131b644b49eaff"
+    },
+    "https://github.com/ollama/ollama/releases/tag/v0.40.26": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-f4aa21de27acdcec41ef"
+    },
+    "https://servethehome.com/running-qwen4-35b-a3b-and-meta-glimmer-1-5-on-the-apple-imac-m6-24gb": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-4923e84900faf6f50c7f"
+    },
+    "https://finance.technews.tw/2026/12/26/pimco-ccc": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c4679c54032d1ad8d8ad"
+    },
+    "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-91eea5accc930597f9b4"
+    },
+    "https://technews.tw/2026/12/26/net-zero-taiwan": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-da7c7f7c6e8123aaf742"
+    },
+    "https://technews.tw/2026/12/26/scientists-mealworms-electronic-skin-control-robots": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-fcc04046401224dcc01c"
+    },
+    "https://technews.tw/2026/12/26/pgi-denodo-tableau-manufacturing-ai-agent-data-governance": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-540ecb290b47d786ab6d"
+    },
+    "https://technews.tw/2026/12/26/cc": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-1bf12bd8b34b370fc6c6"
+    },
+    "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2cd63e61efb9db6952b5"
+    },
+    "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-41d1996694f898745b8a"
+    },
+    "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-37d41a7324e63d20dd1c"
+    },
+    "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c79fb53b494923bce35b"
+    },
+    "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-7b99f07b641209f0dc2f"
+    },
+    "https://infosecu.technews.tw/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860000-travellers": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-e0194408394823d6c208"
+    },
+    "https://technews.tw/2026/12/25/german-christmas-markets-turn-to-ai-carols-to-avoid-licensing-fees": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-ea87e17ad6a37b7c09e7"
+    },
+    "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-181e74cbab25e5cc7c78"
+    },
+    "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-39dbacad9c2603f27914"
+    },
+    "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-b0641fd93058d6b90ae8"
+    },
+    "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-79e0955bd8af7315932e"
+    },
+    "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-72df6734b9185f6ba409"
+    },
+    "https://finance.technews.tw/2026/12/25/jetway-information-fr-26q1toq3": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d5a7bc31a4453d64b93f"
+    },
+    "https://technews.tw/2026/12/25/google-messages-warns-users-that-only-send-sms-toggle-is-going-away": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-e47fe9599969887cc179"
+    },
+    "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-9c8d13726bab80844fc7"
+    }
+  },
+  "source_diagnostics": [
+    {
+      "source": "Reuters",
+      "status": "目前無法取得（HTTP 401；不繞過存取限制）",
+      "count": 0
+    },
+    {
+      "source": "官方：Google",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Microsoft",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Apple Newsroom",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：FTC",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "The Verge",
+      "status": "已取得 5 則近 48 小時科技項目",
+      "count": 5
+    },
+    {
+      "source": "DIGITIMES",
+      "status": "已取得 13 則近 48 小時科技項目",
+      "count": 13
+    },
+    {
+      "source": "Hacker News",
+      "status": "已取得 5 則近 48 小時科技項目",
+      "count": 5
+    },
+    {
+      "source": "Reddit",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA Developer",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Ollama releases",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "官方：ROCm releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：OpenBMC releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Hugging Face",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "研究：arXiv AI",
+      "status": "目前無法取得（沒有可解析的 RSS/Atom 項目）",
+      "count": 0
+    },
+    {
+      "source": "ServeTheHome",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "TechNews 台灣",
+      "status": "已取得 21 則近 48 小時科技項目",
+      "count": 21
+    },
+    {
+      "source": "X",
+      "status": "目前無法取得（介面保留，尚未接入 API）",
+      "count": 0
+    }
+  ]
+}
