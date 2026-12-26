@@ -123001,5 +123001,166 @@
         "資料中心"
       ]
     }
+  },
+  {
+    "event_id": "evt-829d3d24e7a607eca2c3",
+    "article": {
+      "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
+      "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-25T17:21:00+00:00",
+      "short_snippet": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in normal commercial deployment, it exposed a fundamental vulnerability in the emer",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-211051c7dd82a7855889",
+    "article": {
+      "title": "Thin NbP wires outperform copper in computer chips – ASM International",
+      "url": "https://news.ycombinator.com/item?id=51055742",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T00:39:14+00:00",
+      "short_snippet": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 10 # Comments: 3",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-21382271627929d3b127",
+    "article": {
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://news.ycombinator.com/item?id=51055600",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T00:25:10+00:00",
+      "short_snippet": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 74 # Comments: 65",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c30cdd2d6d8a95fb8998",
+    "article": {
+      "title": "Hardening Neural Networks for Space",
+      "url": "https://news.ycombinator.com/item?id=51055548",
+      "source": "Hacker News",
+      "published_at": "2026-12-26T00:19:57+00:00",
+      "short_snippet": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 17 # Comments: 0",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b0e79cb8b2c7aeef08f8",
+    "article": {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://news.ycombinator.com/item?id=51054983",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T23:17:07+00:00",
+      "short_snippet": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 95 # Comments: 49",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e092a7131b644b49eaff",
+    "article": {
+      "title": "150 Years of the Telephone",
+      "url": "https://news.ycombinator.com/item?id=51054657",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T22:34:07+00:00",
+      "short_snippet": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 57 # Comments: 17",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-37515b8a804fe0c081cd",
+    "article": {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://news.ycombinator.com/item?id=51053188",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T19:58:31+00:00",
+      "short_snippet": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 240 # Comments: 137",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7ce98d1db86e8159be33",
+    "article": {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://news.ycombinator.com/item?id=51051727",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T17:35:19+00:00",
+      "short_snippet": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 54 # Comments: 2",
+      "tags": [
+        "AI",
+        "資料中心",
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2cd63e61efb9db6952b5",
+    "article": {
+      "title": "代理型 AI 讓攻擊更快更自動，企業資安須從「阻絕」轉向「韌性優先」",
+      "url": "https://finance.technews.tw/2026/12/26/agentic-ai-cybersecurity-threats/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T02:30:39+00:00",
+      "short_snippet": "隨著自主式 AI 快速普及，企業面臨的資安風險正急劇升高。多份最新分析指出，能夠自行規畫、適應環境、橫向移動並 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-41d1996694f898745b8a",
+    "article": {
+      "title": "未點名台灣卻可能要買單？美國晶片新法過關，伺服器廠恐增合規成本",
+      "url": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T02:00:35+00:00",
+      "short_snippet": "本月三度赴國會接受質詢的輝達（Nvidia）執行長黃仁勳，等來的是一部被議員稱為「史上最嚴」的晶片出口管制法案 […]",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-37d41a7324e63d20dd1c",
+    "article": {
+      "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
+      "url": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T01:30:54+00:00",
+      "short_snippet": "美國新創公司 Superheat 計畫於 CES 2027 展示結合 AI 伺服器的熱水器原型機「Superh […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c79fb53b494923bce35b",
+    "article": {
+      "title": "美光為何願以每股至少 900 元認購環球晶可轉債？徐秀蘭解析 10 年長約布局",
+      "url": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-26T01:00:20+00:00",
+      "short_snippet": "根據《財訊》雙週刊報導，半導體矽晶圓大廠環球晶圓於 12 月 21 日舉行股東臨時會，決議通過發行總額以 5 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
   }
 ]
