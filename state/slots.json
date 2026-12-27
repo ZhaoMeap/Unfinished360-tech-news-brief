@@ -21349,25 +21349,185 @@
       "scheduled_slot_id": "daily-2026-12-27-1517",
       "scheduled_at_utc": "2026-12-27T07:17:00+00:00",
       "actual_started_at_utc": "2026-12-27T13:57:21.359097+00:00",
-      "completed_at_utc": null,
-      "status": "running",
+      "completed_at_utc": "2026-12-27T13:57:43.532870+00:00",
+      "status": "completed",
       "catch_up": true,
       "run_id": "52119013216",
-      "output_file": null,
+      "output_file": "reports/daily/2026-12-27_1517_editor.md",
       "attempts": 1,
-      "previous_attempts": []
+      "previous_attempts": [],
+      "output_sha256": "06d70fcf688fe48077d3a80c9a46c4baf6dd9e84b753dabb603ee7721f390c2f",
+      "error": null,
+      "source_diagnostics": [
+        {
+          "source": "Reuters",
+          "status": "目前無法取得（HTTP 401；不繞過存取限制）"
+        },
+        {
+          "source": "官方：Google",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Microsoft",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：NVIDIA",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Apple Newsroom",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：FTC",
+          "status": "目前無法取得（HTTP 404）"
+        },
+        {
+          "source": "The Verge",
+          "status": "已取得 1 則近 48 小時科技項目"
+        },
+        {
+          "source": "DIGITIMES",
+          "status": "已取得 12 則近 48 小時科技項目"
+        },
+        {
+          "source": "Hacker News",
+          "status": "已取得 5 則近 48 小時科技項目"
+        },
+        {
+          "source": "Reddit",
+          "status": "目前無法取得（HTTP 404）"
+        },
+        {
+          "source": "官方：NVIDIA Developer",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Ollama releases",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：ROCm releases",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：OpenBMC releases",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Hugging Face",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "研究：arXiv AI",
+          "status": "目前無法取得（沒有可解析的 RSS/Atom 項目）"
+        },
+        {
+          "source": "ServeTheHome",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "TechNews 台灣",
+          "status": "已取得 19 則近 48 小時科技項目"
+        },
+        {
+          "source": "X",
+          "status": "目前無法取得（介面保留，尚未接入 API）"
+        }
+      ]
     },
     "daily-2026-12-27-2117": {
       "scheduled_slot_id": "daily-2026-12-27-2117",
       "scheduled_at_utc": "2026-12-27T13:17:00+00:00",
       "actual_started_at_utc": "2026-12-27T13:57:21.359097+00:00",
-      "completed_at_utc": null,
-      "status": "running",
+      "completed_at_utc": "2026-12-27T13:57:54.851183+00:00",
+      "status": "completed",
       "catch_up": true,
       "run_id": "52119013216",
-      "output_file": null,
+      "output_file": "reports/daily/2026-12-27_2117_editor.md",
       "attempts": 1,
-      "previous_attempts": []
+      "previous_attempts": [],
+      "output_sha256": "4094c8058460442415a6d375eb726cbbc2301f263139b925b040d26c9322987c",
+      "error": null,
+      "source_diagnostics": [
+        {
+          "source": "Reuters",
+          "status": "目前無法取得（HTTP 401；不繞過存取限制）"
+        },
+        {
+          "source": "官方：Google",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Microsoft",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：NVIDIA",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Apple Newsroom",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：FTC",
+          "status": "目前無法取得（HTTP 404）"
+        },
+        {
+          "source": "The Verge",
+          "status": "已取得 1 則近 48 小時科技項目"
+        },
+        {
+          "source": "DIGITIMES",
+          "status": "已取得 12 則近 48 小時科技項目"
+        },
+        {
+          "source": "Hacker News",
+          "status": "已取得 5 則近 48 小時科技項目"
+        },
+        {
+          "source": "Reddit",
+          "status": "目前無法取得（HTTP 404）"
+        },
+        {
+          "source": "官方：NVIDIA Developer",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Ollama releases",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：ROCm releases",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：OpenBMC releases",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "官方：Hugging Face",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "研究：arXiv AI",
+          "status": "目前無法取得（沒有可解析的 RSS/Atom 項目）"
+        },
+        {
+          "source": "ServeTheHome",
+          "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）"
+        },
+        {
+          "source": "TechNews 台灣",
+          "status": "已取得 19 則近 48 小時科技項目"
+        },
+        {
+          "source": "X",
+          "status": "目前無法取得（介面保留，尚未接入 API）"
+        }
+      ]
     }
   }
 }

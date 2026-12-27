@@ -123625,5 +123625,59 @@
         "產品與平台"
       ]
     }
+  },
+  {
+    "event_id": "evt-f11a46de26e0e2a17103",
+    "article": {
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://news.ycombinator.com/item?id=51072320",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T10:10:21+00:00",
+      "short_snippet": "Article URL: https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026 Comments URL: https://news.ycombinator.com/item?id=51072320 Points: 22 # Comments: 4",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1cf7a7ca4ebf8d8b79c9",
+    "article": {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://news.ycombinator.com/item?id=51072023",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T09:16:39+00:00",
+      "short_snippet": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 210 # Comments: 142",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-81ccc18c4f0d5218ae0e",
+    "article": {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://news.ycombinator.com/item?id=51070459",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T04:46:00+00:00",
+      "short_snippet": "Article URL: https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51070459 Points: 76 # Comments: 38",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-532276bdfac6d91335c6",
+    "article": {
+      "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
+      "url": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-27T08:30:00+00:00",
+      "short_snippet": "牛津大學基因體醫學背景的 Marshall Gould 罹患慢性疲勞症候群後，與夥伴打造 AI 健康助理 Ju […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
