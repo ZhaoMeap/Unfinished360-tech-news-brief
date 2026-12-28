@@ -124431,5 +124431,437 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-2cae6c14b828dfb5cb16",
+    "article": {
+      "title": "China's first AI law leaves its most important term undefined",
+      "url": "https://www.digitimes.com/news/a20261228VL223/beijing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T07:59:52+00:00",
+      "short_snippet": "China has sent its first dedicated artificial intelligence law to lawmakers, moving to bring a patchwork of AI rules under one framework. The draft promises special oversight for \"key AI,\" but the official summary doesn't say what that means.",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2c2a81381241a402cd52",
+    "article": {
+      "title": "Google adds cryptographic safeguards to Gemini's Carbon and Neon models",
+      "url": "https://www.digitimes.com/news/a20261228PD220/google-gemini-deepmind-cybersecurity-anthropic.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T07:53:56+00:00",
+      "short_snippet": "Google DeepMind has introduced dedicated safeguards for its latest Gemini models, Carbon and Neon, to prevent them from being used to break widely used encryption technologies.",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-39ab6be4f5085b8339c9",
+    "article": {
+      "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
+      "url": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T06:20:08+00:00",
+      "short_snippet": "SK Hynix is seeking to expand its research partnerships in Taiwan beyond Taiwan Semiconductor Manufacturing Company (TSMC) to work more closely with local chip designers and server manufacturers.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-075a5a42dc54ae2462dd",
+    "article": {
+      "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
+      "url": "https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T06:01:03+00:00",
+      "short_snippet": "US President Donald Trump plans to let the Export Controls Modernization Act of 2026 become law without his signature. He has warned that it could raise the risk of conflict between the US and China and make a Chinese attack on Taiwan inevitable. Acer founder Stan Shih said a US mindset of wanting to win everything does not fit the future of human civilization.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8ea497a7d91ecd90e5f9",
+    "article": {
+      "title": "Tesla's first private Cybercab delivery puts asset-light robotaxi model to the test",
+      "url": "https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austin.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T05:55:00+00:00",
+      "short_snippet": "Tesla CEO Elon Musk announced on social media platform X on December 23, 2026, that the first Cybercab had officially been delivered to an external private buyer.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ebec81dfcabed40a91b0",
+    "article": {
+      "title": "Samsung revamps 2nm design kit to boost mobile chips",
+      "url": "https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T04:29:20+00:00",
+      "short_snippet": "Samsung Electronics has substantially revised its 2nm process design kit (PDK) as its chip design and foundry divisions work more closely together to incorporate chip design requirements early in process development. The benefits are expected to become increasingly evident in mobile processors from 2027 onward.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2483534d78b413d26126",
+    "article": {
+      "title": "China's Geely completes 72-satellite network, taking a different route to commercializing space connectivity",
+      "url": "https://www.digitimes.com/news/a20261228VL205/commercial-geely-satellite-communications-market-manufacturing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T04:17:14+00:00",
+      "short_snippet": "Growing commercial opportunities in satellite communications have attracted considerable market attention in recent years, positioning aerospace as an emerging frontier for the technology industry as constellation operators increasingly pursue diversified applications and user needs.",
+      "tags": [
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e6b3f084c24d758bad65",
+    "article": {
+      "title": "Asian chip stocks slide as Trump clears way for US export curbs",
+      "url": "https://www.digitimes.com/news/a20261228VL214/equipment-taiwan-sk-hynix-tsmc.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T04:03:01+00:00",
+      "short_snippet": "Semiconductor shares fell across Taiwan, South Korea and Japan in early trading on December 28 after US President Donald Trump said he would let legislation tightening chip export controls on China become law without his signature, raising risks for Japanese equipment suppliers and South Korean chipmakers with factories in China.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-583de63ece0dbc0af562",
+    "article": {
+      "title": "Why AI orders leave Taiwanese contract manufacturers with negative free cash flow, but not North American peers",
+      "url": "https://www.digitimes.com/news/a20261223VL224/cash-flow-2026-revenue-electronics-wiwynn.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T04:00:23+00:00",
+      "short_snippet": "Taiwanese and North American electronics contract manufacturers (ODM/EMS) have both grown on AI infrastructure orders in recent years. Yet free cash flow is negative in the first group and positive in the second. In the four quarters from the fourth quarter of calendar 2025 through the third quarter of calendar 2026 (the trailing four quarters), free cash flow was negative at all eight Taiwanese c",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3a09c24142597c64ebf9",
+    "article": {
+      "title": "Singapore charges Megaspeed over transfer of Dell, Asus servers with Nvidia chips",
+      "url": "https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T03:55:43+00:00",
+      "short_snippet": "Update: This story has been updated with details of the charges and the alleged server purchases.",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a0ce0602f6fe22b9fd57",
+    "article": {
+      "title": "Primax Electronics, Foxconn Technology target Japan food service robots for 2027 mass production",
+      "url": "https://www.digitimes.com/news/a20261224PD233/primax-foxconn-ftc-production-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T03:45:00+00:00",
+      "short_snippet": "On December 24, Primax Electronics and Foxconn Technology (FTC) announced a strategic partnership under which Primax Tymphany Group will contribute technologies in AI sensor fusion, intelligent sensing, edge AI, and robotics system integration, while FTC will leverage its mass-production capabilities. By combining their respective strengths, the two companies aim to accelerate the transition of ro",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fa9ec667eaa0591c0280",
+    "article": {
+      "title": "China's top 12-inch wafer maker plans US$2.35bn push before its core business makes money",
+      "url": "https://www.digitimes.com/news/a20261228VL210/12-inch-wafer-business-capacity-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T03:40:00+00:00",
+      "short_snippet": "Xi'an Eswin Material Technology plans to spend CNY15.7 billion (about US$2.35 billion) on 12-inch silicon wafer capacity in Wuhan and Hefei, extending China's push to supply more of the material on which its chips are made. The two projects would lift the company's capacity above 3 million wafers a month, nearly triple September's output of about 1.1 million. Its core business, though, is still lo",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a25e8fe7ed5e36c7d209",
+    "article": {
+      "title": "DIGITIMES Insight: Arm's AGI CPU turns Nvidia, Qualcomm from licensees into server chip rivals",
+      "url": "https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T03:35:35+00:00",
+      "short_snippet": "Arm crossed a line in March 2026. With the launch of its AGI CPU, the world's largest supplier of silicon intellectual property began designing and selling chips of its own. The move strengthens an Arm ecosystem that had already gained a firm foothold in data centers through adoption by cloud service providers. It also sets Arm against some of the companies that license its technology.",
+      "tags": [
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ff41381f3c9243709f54",
+    "article": {
+      "title": "China's new silicon photonics foundry gives itself six months to match global leaders",
+      "url": "https://www.digitimes.com/news/a20261228VL207/photonics-silicon-90nm-materials-manufacturing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T03:21:58+00:00",
+      "short_snippet": "Xingyue Photonics has opened what is described as China's first dedicated 8-inch, 90nm silicon photonics production line, giving the country's optical chip designers a domestic route from prototype to volume manufacturing. The Suzhou foundry unveiled its first wafer on December 26 and has set itself a six-month deadline to catch up with the world's leaders.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-51be40b16f9cb8175d88",
+    "article": {
+      "title": "Cerebras sued over AI chip lifespan, depreciation estimates",
+      "url": "https://www.digitimes.com/news/a20261228VL211/cerebras-ipo-hardware-equipment-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-28T03:07:19+00:00",
+      "short_snippet": "Cerebras Systems faces a proposed investor class action alleging that the artificial intelligence (AI) chipmaker overstated the durability of its wafer-scale processors in its May 2026 initial public offering (IPO) documents and inflated gross margins by using unjustified equipment depreciation estimates.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-46a1764cb4f68800927a",
+    "article": {
+      "title": "亞馬遜 AI 健康助理遭誘導，自曝程式碼潛在漏洞",
+      "url": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T08:00:32+00:00",
+      "short_snippet": "根據英國《金融時報》（Financial Times）於 2026 年 12 月 28 日的報導，研究人員成功 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c1ccd7ad74a7097ce40b",
+    "article": {
+      "title": "第四代半導體挑戰 SiC？日本氧化鎵磊晶跨入 8 吋",
+      "url": "https://technews.tw/2026/12/28/fourth-half-generation-semiconductors-challenge-sic-japan-gallium-oxide-epitaxy-8-inch/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T07:32:24+00:00",
+      "short_snippet": "當全球功率半導體大廠積極推動碳化矽（SiC）晶圓由 6 吋轉向 8 吋之際，第四代半導體材料氧化鎵（Ga₂O₃ […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cc12e2366639dee65a65",
+    "article": {
+      "title": "Mistral AI Vibe 沙盒遭未授權存取，客戶 GitHub 原始碼與機密恐陷外洩風險",
+      "url": "https://infosecu.technews.tw/2026/12/28/mistral-ai-vibe-sandbox-compromised/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T06:50:53+00:00",
+      "short_snippet": "法國人工智慧公司 Mistral AI 日前以電子郵件告知受影響客戶，一名身分不明的入侵者在 2026 年 1 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6ce06e06521f7df031ac",
+    "article": {
+      "title": "記憶體不是不夠用嗎？PC、伺服器業者開始拋售庫存",
+      "url": "https://technews.tw/2026/12/28/pc-and-server-vendors-offload-memory-inventory/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T06:30:54+00:00",
+      "short_snippet": "AI 帶動記憶體需求大增，三星電子、SK 海力士及美光等記憶體大廠紛紛擴大資本支出，以因應市場需求。然而當上游 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9e7c1c23dba92b1d7e23",
+    "article": {
+      "title": "晶片管制法案若通過，紐時：美中技術差距將從半年擴大逾兩個月",
+      "url": "https://technews.tw/2026/12/28/chip-control-act-nyt-us-china-tech-gap-expand/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T06:30:06+00:00",
+      "short_snippet": "美國聯邦參眾兩院日前通過晶片出口管制法案，進一步限制中國取得美國先進 AI 晶片及相關運算資源。紐約時報分析， […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c76352757ffb1623e6b7",
+    "article": {
+      "title": "Google 公開初代至 Pixel 11 官方線稿桌布，見證元件排列愈趨密集",
+      "url": "https://technews.tw/2026/12/28/from-the-og-pixel-to-pixel-11-googles-official-wallpapers-show-whats-inside-your-phone/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T06:00:28+00:00",
+      "short_snippet": "Google 日本在 X 平台公開一組官方桌布，以線稿呈現初代 Pixel 到 Pixel 11 的內部元件配 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9a660c48443bd4548088",
+    "article": {
+      "title": "5,000 萬件積案要審 300 年！印度法院靠 AI 救效率，專家：資料透明是關鍵",
+      "url": "https://technews.tw/2026/12/28/india-ai-judicial-bottlenecks/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T05:50:36+00:00",
+      "short_snippet": "在印度，許多人為了尋求司法正義，往往得忍受漫長的等待。據報導，該國司法體系目前累積逾 5,000 萬件未結案件 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-23ce114b5759a24aad43",
+    "article": {
+      "title": "經濟部組矽光子國家隊，要藉完整供應鏈助攻 2029 年 12.8T 規格目標",
+      "url": "https://finance.technews.tw/2026/12/28/ministry-of-economic-affairs-forms-national-silicon-photonics-team/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T05:50:27+00:00",
+      "short_snippet": "經濟部產業技術司司長郭肇中主持矽光子技術記者會後表示，台灣將集結工研院及光電、半導體上下游業者，整合產業資源， […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a361bf49da2e5c11ccd9",
+    "article": {
+      "title": "七巨頭光環褪去，華爾街 2027 年看好「AI 超大規模雲端業者」",
+      "url": "https://finance.technews.tw/2026/12/28/wall-street-crowns-ai-giants-as-techs-2027-champs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T05:40:43+00:00",
+      "short_snippet": "隨著 2026 年即將結束，華爾街陸續公布 2027 年投資展望，科技股的主角也出現明顯轉變。過去備受矚目的「 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6fce7e20559a4513f410",
+    "article": {
+      "title": "AI 時代引爆光傳輸革命，經濟部揭示矽光子產業布局與前瞻藍圖",
+      "url": "https://technews.tw/2026/12/28/the-ai-%e2%80%8b%e2%80%8bera-sparks-a-revolution-in-optical-transmission/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T05:40:31+00:00",
+      "short_snippet": "隨著AI算力需求快速攀升，資料傳輸技術正加速從傳統銅線轉向光傳輸，矽光子（Silicon Photonics） […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b6f4560b548e302327a0",
+    "article": {
+      "title": "Megaspeed 在新加坡遭控兩罪，涉轉移逾 53 億元伺服器",
+      "url": "https://technews.tw/2026/12/28/megaspeed-charged-over-alleged-conspiracy-to-transfer-us161-8-million-worth-of-servers-containing-nvidia-chips/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T05:30:13+00:00",
+      "short_snippet": "新加坡的雲端運算公司 Megaspeed，因涉嫌共謀轉移價值 1 億 6,180 萬美元（約新台幣 53.5 […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dc4f9b461dc97c6b063a",
+    "article": {
+      "title": "憂 AI 產業財務惡化，超大雲端業者違約避險成本飆新高",
+      "url": "https://finance.technews.tw/2026/12/28/ai-debt-insurance-cost-surges-to-record-level/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T05:20:23+00:00",
+      "short_snippet": "由於市場擔憂人工智慧（AI）產業財務狀況恐將惡化，防範超大雲端業者（Hyperscaler）債務違約的信用違約 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d39074fbad3f8a5cea3d",
+    "article": {
+      "title": "銅價跌至一年新低 專家估長期供應缺口仍難補",
+      "url": "https://finance.technews.tw/2026/12/28/copper-prices-hit-one-year-low/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T03:50:52+00:00",
+      "short_snippet": "美元走強、中國需求疲弱，加上市場下修對 AI 資料中心建設速度的預期，壓抑銅市行情；然而，專家認為，長期而言銅 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-15d84df5c3b24e1a9fa9",
+    "article": {
+      "title": "AI 經濟效益不只 Token，「可用電力」亦是重點！Arm 揭 2027 年十大趨勢",
+      "url": "https://technews.tw/2026/12/28/arm-look-2027-ai-and-agent/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T03:46:16+00:00",
+      "short_snippet": "隨著 AI 從推理走向行動，Arm 分享 2027 年 AI 與技術趨勢十大預測，將聚焦代理式 AI、實體 A […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e19ab06086e35329fac4",
+    "article": {
+      "title": "亞馬遜機器人學會處理「沒看過」的商品，近 4 小時掃描逾千種",
+      "url": "https://technews.tw/2026/12/28/amazon-unveils-new-reasoning-robot/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T03:40:33+00:00",
+      "short_snippet": "亞馬遜的機器人人工智慧實驗室 Frontier AI & Robotics（簡稱 FAR）表示，其團隊 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-29351529e52ae1bf64bb",
+    "article": {
+      "title": "X 長文功能 Articles 全面免費開放，AI 內容恐氾濫全平台",
+      "url": "https://infosecu.technews.tw/2026/12/28/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-articles-thanks-to-this-platform-change/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T03:30:07+00:00",
+      "short_snippet": "社群平台 X 將原本限付費訂閱者使用的長文功能 Articles 開放所有用戶。外媒引述 AI 偵測業者 Pa […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fa38b3bcc174d2a27433",
+    "article": {
+      "title": "蘋果來勢洶洶 三星 Fold9 傳迎回 S Pen 觸控筆",
+      "url": "https://technews.tw/2026/12/28/code-in-samsung-notes-suggests-the-galaxy-z-fold-9-could-bring-the-s-pen-back-to-foldables/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-28T03:20:14+00:00",
+      "short_snippet": "蘋果（Apple）首款摺疊手機 iPhone Duo 支援 Apple Pencil 觸控筆，韓國科技大廠三星 […]",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
   }
 ]
