@@ -125185,5 +125185,716 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-4acf2fa910663dff84ed",
+    "article": {
+      "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+      "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:55:00+00:00",
+      "short_snippet": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey Institute for Advanced Studies urges Samsung Electronics and SK Hynix to co-develop products with customers from the early stages of AI chip design and explore a new \"memory foundry\" bus",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b6503d0cb17d84dab238",
+    "article": {
+      "title": "Taiwan outlines three 6G research priorities as networks evolve to serve AI agents",
+      "url": "https://www.digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:50:00+00:00",
+      "short_snippet": "Taiwan's National Science and Technology Council (NSTC) recently announced the launch of its advanced academic research and development program for sixth-generation (6G) communications technologies.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c57a688d8cf6ff7c2879",
+    "article": {
+      "title": "SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain",
+      "url": "https://www.digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:35:00+00:00",
+      "short_snippet": "As silicon photonics (SiPh) moves toward mass production, the semiconductor industry is approaching a key \"electric-to-optical\" milestone, said C.P. Hung, vice president of corporate R&D at ASE and co-chair of the SEMI Silicon Photonics Industry Alliance (SiPhIA).",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dc1c24c02d91eb2cba06",
+    "article": {
+      "title": "China Mobile Beijing's Moore Threads-powered AI data center reaches full load in its first month of operation",
+      "url": "https://www.digitimes.com/news/a20261229PD213/gpu-china-mobile-beijing-data-center-training.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:28:39+00:00",
+      "short_snippet": "Chinese GPU maker Moore Threads said on December 27 that an AI data center running on its chips reached full load in its first month of operation. China Mobile Beijing opened the first phase of the 1,000-card Jingxin facility in November 2026, with an initial 1,500 petaflops (1,500P) of AI computing power supplied by MTT S5000 GPUs, which handle both training and inference.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2d3374acb907ae9eb949",
+    "article": {
+      "title": "China dominates CES 2027 robotics lineup, but South Korea is betting on the factory floor",
+      "url": "https://www.digitimes.com/news/a20261229VL209/ces-2027-manufacturing-industrial-robot.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:27:26+00:00",
+      "short_snippet": "The vast potential of humanoid robotics has been boldly showcased through performance-oriented demonstrations at major technology exhibitions over the past decade. However, the broader robotics industry has yet to fully realize the structural transformation promised by physical AI, with humanoid robots still maturing into economically viable products capable of integration into everyday and indust",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-55feff05164ef728c16f",
+    "article": {
+      "title": "Xiaomi buys into CRRC unit supplying its EVs",
+      "url": "https://www.digitimes.com/news/a20261229VL207/xiaomi-investment-supplier-business-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:25:00+00:00",
+      "short_snippet": "Xiaomi is taking a stake in a company that helps power its cars. A group investment fund, Xiaomi Smart Manufacturing, will pay CNY300 million (about US$45 million) for 9.68% of Hunan CRRC Times Electric Drive Technology (CRRC Electric Drive), National Business Daily reported, citing an exchange announcement on December 28.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-779ad93807c554324400",
+    "article": {
+      "title": "Sumitomo Chemical to acquire Toray's South Korean battery separator subsidiary",
+      "url": "https://www.digitimes.com/news/a20261229VL210/sumitomo-chemical-battery-storage-system-business-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:24:49+00:00",
+      "short_snippet": "Sumitomo Chemical will acquire the Toray group's entire 100% stake in Toray Battery Separator Film Korea (TBSK), taking over a battery separator-film business facing sharply lower revenue, widening losses and negative equity. The transaction is expected to close on March 31, 2027, subject to regulatory approvals. The companies have not disclosed the sale price.",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-44234662767d59006f8c",
+    "article": {
+      "title": "South Korea's RTX 5090 smuggling raises US export-control risks",
+      "url": "https://www.digitimes.com/news/a20261229PD215/rtx-nvidia-flagship-market-graphics-card.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:21:42+00:00",
+      "short_snippet": "The US bans Nvidia's flagship RTX 5090 graphics card from being shipped to China under semiconductor export controls, but supplies from South Korea are reportedly entering China through smuggling channels. Industry officials warn the activity could damage South Korea's AI industry and supply chain while exposing the country to US sanctions as a transshipment hub for Chinese semiconductor smuggling",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4ab049e1086d3735778d",
+    "article": {
+      "title": "Soaring memory prices fuel chip theft in South Korea",
+      "url": "https://www.digitimes.com/news/a20261229VL212/equipment-loss-sk-hynix-2026-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:20:00+00:00",
+      "short_snippet": "Surging memory prices have made even used computer components attractive targets for thieves in South Korea, exposing manufacturers to potential production disruptions and the loss of sensitive corporate data.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e855c2e5ba6d0aa00fd5",
+    "article": {
+      "title": "MOEA targets 12.8Tbps SiPh module by 2029, 50% share by 2031",
+      "url": "https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:16:53+00:00",
+      "short_snippet": "The Department of Industrial Technology (DOIT) under Taiwan's Ministry of Economic Affairs (MOEA) held a press conference on December 28 to present the results of silicon photonics technology development and industry collaboration. Working with 20 Taiwan-based companies, the DOIT aims to raise Taiwan's share of the global silicon photonics market to 50% by 2031, from what it puts at about 30%.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-df20196616222dac683f",
+    "article": {
+      "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+      "url": "https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:58:52+00:00",
+      "short_snippet": "SK Hynix is reportedly targeting 2027 for a prototype that stacks dynamic random-access memory (DRAM) directly on artificial intelligence (AI) processors, stepping up competition with Samsung Electronics and Micron Technology over memory architectures beyond conventional high-bandwidth memory (HBM).",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5184ae14ce0f52e9a125",
+    "article": {
+      "title": "Samsung takes on Sony with new 200MP image sensor",
+      "url": "https://www.digitimes.com/news/a20261229VL211/samsung-sensor-sony-production-mobile.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:57:27+00:00",
+      "short_snippet": "Samsung Electronics has begun mass production of its largest mobile image sensor by optical format, stepping up competition with Sony for orders from Chinese smartphone makers seeking to differentiate their flagship devices through camera hardware.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-1c3061d54c6deb6a7891",
+    "article": {
+      "title": "China's 100,000-card AI clusters still have training problem to solve",
+      "url": "https://www.digitimes.com/news/a20261229PD212/china-chips-training-efficiency.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:47:17+00:00",
+      "short_snippet": "China's domestic AI computing clusters are scaling up from 10,000 accelerator cards towards 100,000. GPU maker Moore Threads has delivered 20,000 of its MTT S5000 GPUs for an AI cluster built by an unnamed customer, the Beijing Municipal Bureau of Economy and Information Technology said on December 10. All have been installed and activated and will mainly be used to train large models.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d131bc600a8811fad9f4",
+    "article": {
+      "title": "Goertek tightens its AR and VR grip with in-house microOLED, microLED displays",
+      "url": "https://www.digitimes.com/news/a20261229PD209/goertek-microled-ar-vr-hardware.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:36:48+00:00",
+      "short_snippet": "Goertek Inc., the Chinese smart hardware manufacturer, has expanded mass production to the microOLED and microLED displays used in augmented reality (AR) and virtual reality (VR) devices, taking its vertical integration a step further.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ac309d7c079843ed7dce",
+    "article": {
+      "title": "China's answer to HBM shortage—chip that stacks its own memory",
+      "url": "https://www.digitimes.com/news/a20261229VL204/tsinghua-unigroup-hbm-bandwidth-manufacturing-ai-chip.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:10:55+00:00",
+      "short_snippet": "Tsinghua Unigroup says its Tiansheng No.1 works without high-bandwidth memory (HBM). How well it works remains undisclosed. The company has powered on an AI chip designed to avoid two of the Chinese chip industry's tightest constraints: access to advanced manufacturing and HBM.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-868305bb4b3656539ca2",
+    "article": {
+      "title": "Taiwan networking suppliers target 2027 upgrade opportunities as PQC reshapes cybersecurity",
+      "url": "https://www.digitimes.com/news/a20261229PD208/cybersecurity-taiwan-equipment-data-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T01:55:23+00:00",
+      "short_snippet": "Rapid advances in artificial intelligence (AI) are transforming cyberattack methods and cybersecurity risks. Coupled with concerns that quantum computers could eventually break existing encryption technologies, post-quantum cryptography (PQC) has become a major priority in global cybersecurity deployment.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5ad0c7a86a65641c0af5",
+    "article": {
+      "title": "Lam Research's Indian silicon parts plant wins special economic zone status",
+      "url": "https://www.digitimes.com/news/a20261229VL200/lam-research-silicon-plant-equipment-karnataka.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T01:47:21+00:00",
+      "short_snippet": "Lam Research's plan to make silicon parts in India for chipmaking tools has cleared a key regulatory hurdle, extending the country's semiconductor push beyond chip fabrication and packaging to the components used inside production equipment.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-724d519130a30fdeaa4b",
+    "article": {
+      "title": "Taiwan targets NT$1 trillion silicon photonics industry by 2031 as AI drives growth",
+      "url": "https://www.digitimes.com/news/a20261228PD227/taiwan-silicon-photonics-growth-transmission.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:21:40+00:00",
+      "short_snippet": "Taiwan aims to build silicon photonics into its next NT$1 trillion (US$30.27 billion) industry by 2031, Minister of Economic Affairs Ming-hsin Kung said on December 28, as artificial intelligence (AI) drives what is forecast to be the economy's fastest growth in 48 years.",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c199762d41ea60e4c9d1",
+    "article": {
+      "title": "Samsung reportedly set to outsource microLED glass, boosting BOE's supply share",
+      "url": "https://www.digitimes.com/news/a20261228PD217/microled-boe-samsung-display-technology.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:19:48+00:00",
+      "short_snippet": "Once seen as the ultimate display technology, microLED is facing pressure as the consumer TV market lacks products capable of driving volume. Supply-chain sources said Samsung Electronics is concentrating operating resources on memory and foundries, while its TV strategy may shift back toward high-end LCD backlighting**. If** Samsung outsources its large-size microLED TV glass substrate business a",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-498c9ef9234ac43da1fb",
+    "article": {
+      "title": "AI ESS demand drives LFP opportunities for South Korean supply chain",
+      "url": "https://www.digitimes.com/news/a20261228PD223/supply-chain-demand-materials-production-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:19:23+00:00",
+      "short_snippet": "South Korea's battery industry is accelerating efforts to establish a domestic lithium iron phosphate (LFP) supply chain, with Posco Future M making its first large-scale shipment of South Korean-made LFP cathode materials on December 22, and LG Energy Solution (LGES) and SK On slated to launch domestic LFP battery production lines in 2027. With AI data centers pushing demand for energy storage sy",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ebc4f854bcbb276e6272",
+    "article": {
+      "title": "iPhone Duo moves past mass-production teething problems, but faces a test of long-term demand after early-adopter rush",
+      "url": "https://www.digitimes.com/news/a20261228PD219/iphone-duo-apple-foldable-demand-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:19:09+00:00",
+      "short_snippet": "Apple's first foldable phone, the iPhone Duo, has been on sale for about two months. Recent reports point to smaller orders and production line adjustments. Supply chain sources, however, say yields have improved, some earlier quality problems have gradually been fixed, and supply is becoming more stable. At launch, shipments were limited by supply. From here, how readily consumers embrace Apple's",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-930bfb5911effafbc006",
+    "article": {
+      "title": "Delta Electronics Thailand wins approval for US$400 million expansion",
+      "url": "https://www.digitimes.com/news/a20261228PD232/delta-electronics-expansion-production-2027-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:18:27+00:00",
+      "short_snippet": "Thailand's Board of Investment (BOI) announced on December 28 that it had approved Delta Electronics Thailand's expansion project worth more than THB13.6 billion (US$398.7 million). The new capacity, located in the Bangpoo Industrial Estate in Samut Prakan, is expected to begin production in October 2027, making printed circuit board assemblies (PCBAs) and power system equipment for data centers a",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-213a16dbcea4f23d32f6",
+    "article": {
+      "title": "Tencent seeks AI chip deal with Enflame through 2028",
+      "url": "https://www.digitimes.com/news/a20261228VL220/tencent-2028-2027-nvidia-chips.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:18:12+00:00",
+      "short_snippet": "Tencent Holdings is seeking to secure supplies of artificial intelligence (AI) accelerators from Chinese chipmaker Enflame Technology through 2028 as tightening US export controls threaten access to Nvidia products.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0c7623800b22e436fded",
+    "article": {
+      "title": "Analysis: China needs its own ASML, US chip curbs won't wait",
+      "url": "https://www.digitimes.com/news/a20261228VL213/donald-trump-asml-taiwan-equipment-beijing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:17:57+00:00",
+      "short_snippet": "Donald Trump says new export controls make an attack on Taiwan \"inevitable\". The likelier result is a faster Chinese drive for homegrown chip equipment, with rare earths as leverage while it catches up.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fb063760479681634775",
+    "article": {
+      "title": "Taiwanese IPC makers eye continued growth in 2027 on semiconductors, defense and physical AI",
+      "url": "https://www.digitimes.com/news/a20261228PD222/ipc-growth-2027-revenue-expansion.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:17:42+00:00",
+      "short_snippet": "Driven by physical AI and semiconductor capacity expansion, Taiwanese industrial PC (IPC) makers are broadly expected to see stronger performance in 2026, with total revenue forecast by DIGITIMES to exceed NT$400 billion (US$12.1 billion). Revenue growth in the second half is expected to top 40%, while semiconductor expansion, physical AI, defense and industrial intelligence applications could sup",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-00f8cfe3b8629cb5ec62",
+    "article": {
+      "title": "Arm sees agentic AI accelerating CPU demand, with pace of deployment key",
+      "url": "https://www.digitimes.com/news/a20261228PD221/arm-demand-cpu-2027-technology.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:17:30+00:00",
+      "short_snippet": "Arm recently released its predictions for the top 10 AI and technology trends for 2027 and beyond, naming agentic AI as a force that will speed up growth in CPU demand.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-83c13cc42469be4885cd",
+    "article": {
+      "title": "Nvidia's share of HBM demand set to fall below 50% in 2027",
+      "url": "https://www.digitimes.com/news/a20261228VL224/hbm-nvidia-2027-demand-samsung.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:16:56+00:00",
+      "short_snippet": "Nvidia's share of global high-bandwidth memory (HBM) demand is forecast to fall below 50% in 2027 as rival artificial intelligence (AI) chip developers expand purchases, creating an opportunity for Samsung Electronics to overtake SK Hynix in HBM shipments.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ff582e0484821dc211e8",
+    "article": {
+      "title": "CXMT wins a Pentagon reprieve, but US chip tool curbs threaten its DRAM expansion",
+      "url": "https://www.digitimes.com/news/a20261229VL203/cxmt-dram-chips-military-hesai.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:16:51+00:00",
+      "short_snippet": "The Pentagon is removing CXMT, China's largest maker of DRAM memory chips, from its list of companies accused of aiding the Chinese military, according to a Federal Register notice filed on Monday. Investors read it as a win for a fast-growing rival: Micron and the US-listed shares of SK Hynix fell between 2% and 4%.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-690f30675e1409841606",
+    "article": {
+      "title": "2026 review: China's AI supernodes can take on Nvidia — if Huawei can find enough memory",
+      "url": "https://www.digitimes.com/news/a20261222VL223/huawei-nvidia-chips-2026-chipmakers.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:16:43+00:00",
+      "short_snippet": "China's AI chipmakers cannot yet match Nvidia chip for chip, so in 2026 they competed by the cabinet. Their answer is the supernode: hundreds or thousands of processors wired together to work like one computer. Eric Xu, Huawei's rotating chairman, had set out the logic a year earlier. \"For reasons we all know, we don't have access to advanced process nodes,\" Xu said, so Huawei would pursue breakth",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-67e98e315a00b7206669",
+    "article": {
+      "title": "Analysis: Who controls AI when AI begins running the engineering world?",
+      "url": "https://www.digitimes.com/news/a20261228VL222/technology-design.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:09:47+00:00",
+      "short_snippet": "Recent breakthroughs in agentic AI have astonished the technology industry as much as they have unsettled the broader AI community, revealing the extent to which autonomous systems can execute increasingly complex tasks.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c9a05360874432fba4fe",
+    "article": {
+      "title": "Progress in the slow removal of high memory",
+      "url": "https://news.ycombinator.com/item?id=51096046",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T23:09:32+00:00",
+      "short_snippet": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 44 # Comments: 4",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-586e94a3671b150aa450",
+    "article": {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://news.ycombinator.com/item?id=51094636",
+      "source": "Hacker News",
+      "published_at": "2026-12-28T21:28:47+00:00",
+      "short_snippet": "Hello all! I’m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other instruments inside of it. Some of you might remember Demucs, a previous separation model published by Meta (although that was made by a different team). The field has advanced a lot since t https://huggingface.co/facebook/stem-fission",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c3a041446ff31f1e92b9",
+    "article": {
+      "title": "押寶川普軍購大夢恐落空 矽谷國防新創心慌",
+      "url": "https://finance.technews.tw/2026/12/29/silicon-valleys-defense-startups-worry-their-trump-bet-might-go-bust/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T04:10:33+00:00",
+      "short_snippet": "美國總統川普（Donald Trump）重返白宮後，矽谷創投看好軍費擴張商機，大舉押注國防科技新創。然而，五角 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-93b7fcaae20fc1195fe3",
+    "article": {
+      "title": "Google Gemini 新規 2027 年 1 月上路：來源標示趨嚴、違規恐波及全帳號",
+      "url": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T04:00:10+00:00",
+      "short_snippet": "Google 將更新 Gemini 與其他 AI 服務的規範，新版《生成式 AI 使用限制政策》（Genera […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d2de8d51f80792f499e1",
+    "article": {
+      "title": "韓晶片榮景料延續至 2027 年 記憶體獨大成隱憂",
+      "url": "https://technews.tw/2026/12/29/korea-chip-boom-2027-memory-dominance-concern/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:55:18+00:00",
+      "short_snippet": "人工智慧（AI）熱潮持續推升記憶體需求，韓國半導體業 2027 年可望再迎豐收，半導體出口額占全國出口比重預估 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a9358408f1ed67120ba5",
+    "article": {
+      "title": "蘋果曾測試 iOS 27 主畫面十項大改版，浮動工具列、關閉自動補位等功能曝光",
+      "url": "https://technews.tw/2026/12/29/ios-27-home-screen-floating-toolbar-no-auto-fill/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:50:43+00:00",
+      "short_snippet": "根據外電報導，爆料者 pdfu 於 2026 年 12 月 28 日發文，列出蘋果（Apple）曾在 iOS […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b285e112b817dea87d23",
+    "article": {
+      "title": "輝達 AI 晶片恐吃掉全球 9% EUV 產能！HBM 占大半需求，ASML 設備供應告急",
+      "url": "https://technews.tw/2026/12/29/nvidia-ai-chips-euv-capacity-by-q2-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:37:21+00:00",
+      "short_snippet": "AI 算力需求持續攀升，帶動 GPU 與高頻寬記憶體（HBM）同步擴產，半導體產業對極紫外光（EUV）微影設備 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d467153a09741e18da35",
+    "article": {
+      "title": "美晶片出口管制法案將生效，經長：AI 趨勢不變、訂單持續",
+      "url": "https://technews.tw/2026/12/29/us-chip-export-controls-take-effect-ai-trend-orders-continue/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:30:30+00:00",
+      "short_snippet": "美國參眾兩院日前通過晶片出口管制法案，並預計將於 2027 年 1 月 2 日生效。經濟部長龔明鑫今天表示，法 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-66fbc3d47672db8851d7",
+    "article": {
+      "title": "台積電被低估？五大半導體企業當前營運成績比一比",
+      "url": "https://technews.tw/2026/12/29/a-comparison-of-current-operational-performance-among-the-top-five-semiconductor-companies/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:15:03+00:00",
+      "short_snippet": "在 2026 年即將結束、各家企業也將公布全年營運狀況的當下，根據資料顯示，截至 2026 年 12 月 28 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5edab3a002e3f9a0b0e8",
+    "article": {
+      "title": "AI 網攻激增 美銀行業者祭出「無上限」防駭預算",
+      "url": "https://infosecu.technews.tw/2026/12/29/keeping-hackers-out-whatever-it-costs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:00:14+00:00",
+      "short_snippet": "人工智慧（AI）成為銀行業的雙面刃，全球銀行積極導入 AI 提升營運效率，駭客也利用 AI 加速找出系統漏洞。 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-43990c9f10751cf3d799",
+    "article": {
+      "title": "Sony 更新 PlayStation 全球隱私政策：納玩家數據訓練 AI 模型，退出機制與用途成謎",
+      "url": "https://ccc.technews.tw/2026/12/29/sony-privacy-policy-update-controversy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T02:40:19+00:00",
+      "short_snippet": "索尼互動娛樂（Sony Interactive Entertainment，SIE）近期更新 PlayStat […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f21f9cf3d7ed6f352cc7",
+    "article": {
+      "title": "迎接科幻與現實最貼近的 2027，兩大實體 AI 走到哪了？",
+      "url": "https://technews.tw/2026/12/29/2027-autonomous-driving-humanoid-robot/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T02:38:16+00:00",
+      "short_snippet": "人工智慧發展突破「奇點」，學習能力不斷翻倍，問題是這些「發展」對一般人來說似乎很遙遠，只是多了更多娛樂，真正能 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8746e53deb09fb3b7aed",
+    "article": {
+      "title": "Uber 創辦人 Kalanick 提出「AI 權利法案」，批大型 AI 實驗室推動監管俘虜",
+      "url": "https://technews.tw/2026/12/29/read-travis-kalanicks-proposed-ai-bill-of-rights-thats-designed-to-protect-us-against-the-major-ai-labs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T02:30:50+00:00",
+      "short_snippet": "Uber 共同創辦人特拉維斯‧卡拉尼克（Travis Kalanick）在 X 發表自擬的 AI 權利法案，主 […]",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d532626e7106a15815bf",
+    "article": {
+      "title": "2027 年出貨量將首度超越 GPU，台系三層供應鏈迎新商機",
+      "url": "https://finance.technews.tw/2026/12/29/taiwanese-supply-chain-to-benefit-shipment-volume-set-to-surpass-gpus-for-the-first-time-by-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T02:20:55+00:00",
+      "short_snippet": "根據瑞穗證券（Mizuho Securities）最新預測，隨著雲端服務與科技巨頭積極發展自研晶片，客製化AI […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ade758bb3289e99ce3dd",
+    "article": {
+      "title": "遭批「間諜軟體」，Claude 桌面版移除 Umber Finch 隱藏模組",
+      "url": "https://infosecu.technews.tw/2026/12/29/anthropic-updates-claude-desktop-to-remove-a-recent-fraud-prevention-test/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T02:04:36+00:00",
+      "short_snippet": "Anthropic 在 28 日釋出的新版 Claude 桌面版中，移除未曾向使用者揭露的裝置檢查模組 Umb […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-29e1a1736b21285f6549",
+    "article": {
+      "title": "博通扮演領頭羊，ASIC 晶片 2027 年出貨將首度超越 GPU",
+      "url": "https://finance.technews.tw/2026/12/29/led-by-broadcom-asic-chip-shipments-set-to-surpass-gpus-by-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T02:00:10+00:00",
+      "short_snippet": "根據瑞穗證券（Mizuho Securities）最新預測，隨著科技巨頭積極發展自研晶片，並尋求更具成本效益的 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3683f48d2c0e0fd4613b",
+    "article": {
+      "title": "白宮前 AI 沙皇立場大轉彎，點名 Anthropic「風險最高」罕籲華府出手制衡",
+      "url": "https://technews.tw/2026/12/29/former-white-house-ai-czar-names-anthropic-high-risk-monopolist/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T01:50:05+00:00",
+      "short_snippet": "白宮前 AI 與加密貨幣事務負責人大衛·薩克斯（David Sacks）近日在社群平台 X 上發文，公開點名批 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-569c1254a6470b13a4f6",
+    "article": {
+      "title": "拒簽 AI 晶片出口管制法案，川普私下警告國會：恐促中犯台、引爆第三次世界大戰",
+      "url": "https://technews.tw/2026/12/29/trump-refuses-chip-control-act/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T01:30:08+00:00",
+      "short_snippet": "美國總統川普週日（12 月 27 日）在社群平台 Truth Social 發文表示，他不會簽署《2026 年 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ca85724d28d210b2bb7a",
+    "article": {
+      "title": "2027 年 AI 需求進入驗證期，瑞銀看多半導體短線反彈",
+      "url": "https://finance.technews.tw/2026/12/29/ai-demand-enters-validation-phase-in-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T01:10:20+00:00",
+      "short_snippet": "外資瑞銀（UBS）最新美國半導體與設備產業報告指出，隨著庫存循環進入後段，加上 AI 投資焦點逐漸由供給擴張轉 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e06a8b815e7af2292e24",
+    "article": {
+      "title": "科技業者看好海上資料中心，利用海洋再生能源降低成本",
+      "url": "https://technews.tw/2026/12/29/tech-companies-offshore-data-centers-marine-renewable-energy-cut-costs/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T01:05:51+00:00",
+      "short_snippet": "由於資料中心在陸地上經常遭遇反對，太空資料中心目前也尚未投入運作，科技業者如今將目光轉向海洋。海上資料中心不僅 […]",
+      "tags": [
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cb1702d4541fd0fa0bc6",
+    "article": {
+      "title": "MiniMax 攜中國四家晶片設計軟體業者，強化 AI 驅動 EDA 工具",
+      "url": "https://technews.tw/2026/12/29/minimax-4-chinese-chip-software-ai-powered-eda-tools/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T00:58:06+00:00",
+      "short_snippet": "中國 AI 開發商上海稀宇（MiniMax）與四間國內主要晶片設計軟體業者合作，將旗下 AI 模型技術應用於提 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-171c149d8e5cdd3fa908",
+    "article": {
+      "title": "2027 年面板級封裝蓄勢待發，台積電領銜加速布局帶動設備業者迎商機",
+      "url": "https://finance.technews.tw/2026/12/29/panel-level-packaging-poised-for-takeoff-in-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T00:45:18+00:00",
+      "short_snippet": "隨著全球半導體大廠及科技企業積極投入，採用方形面板取代傳統圓形晶圓進行晶片封裝的面板級封裝（Panel Lev […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
   }
 ]
