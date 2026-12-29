@@ -125896,5 +125896,280 @@
         "產品與平台"
       ]
     }
+  },
+  {
+    "event_id": "evt-4d1247dd311546aec308",
+    "article": {
+      "title": "OpenAI, Anthropic ex-staff allege AI safety failures in sworn statements",
+      "url": "https://www.digitimes.com/news/a20261229PD225/openai-anthropic.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T07:50:00+00:00",
+      "short_snippet": "Attorneys general from four US states have filed civil lawsuits against AI companies, accusing them of disrupting public order and engaging in extremely dangerous activities. They are seeking to block the release of advanced models until their investigations are complete, and have obtained sworn statements from seven AI researchers detailing how companies handle safety concerns.",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3ffc4df01269556b9bb5",
+    "article": {
+      "title": "Moore Threads unveils S6000 GPU and 100,000-GPU cluster design, with new products yet to bring in revenue",
+      "url": "https://www.digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T07:12:46+00:00",
+      "short_snippet": "Moore Threads has outlined a path to AI training clusters of 100,000 GPUs built on a Chinese supply chain, as US export controls restrict Nvidia products in the country. The Beijing-based chip designer introduced a flagship GPU, two supernodes, desktop graphics cards and software at its MUS Developer Conference on December 29. Its own exchange filing carried a caution: the new products have genera",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-679b4a689de64cd9401e",
+    "article": {
+      "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
+      "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:55:00+00:00",
+      "short_snippet": "Shanghai wants its artificial intelligence industry to exceed CNY850 billion (about US$127 billion) by 2028 and is backing an effort to develop a foundation model with 10 trillion parameters, several times the size of leading Chinese systems today.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fe040ec56f6ff695b23d",
+    "article": {
+      "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+      "url": "https://www.digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:55:00+00:00",
+      "short_snippet": "Robbyant's Series A financing highlights China's growing investment in robotics and embodied artificial intelligence (AI), with implications for manufacturers, logistics operators, and service providers worldwide. The Ant Group-backed company plans to use the CNY6 billion (US$896.82 million) raised to develop foundation models and accelerate commercialization, while acknowledging that robotics tec",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-12864e0fbdb69ae4ba95",
+    "article": {
+      "title": "Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China",
+      "url": "https://www.digitimes.com/news/a20261229VL208/usa-chips-supply-chain-asia-mexico-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:36:10+00:00",
+      "short_snippet": "The latest US Census Bureau data, released on December 8 and covering trade through October, show how far the AI buildout has reshaped what America buys and where it buys it. The hardware comes from a network that stretches from Taiwan and South Korea through Southeast Asia to Mexico. No single country supplies more than a fifth of the advanced technology the US imports.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4892b9022bc0a57393fa",
+    "article": {
+      "title": "Nvidia to launch 2T-parameter Nemotron model in 2027",
+      "url": "https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:32:36+00:00",
+      "short_snippet": "Nvidia is developing a flagship open-weight Nemotron AI model expected to launch in 2027, with about 2 trillion total parameters and 100 billion active parameters, according to Nvidia pretraining researcher George Grigorev. The model is expected to directly challenge Chinese models and raise the industry bar further.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fc1e25d61e15272ebdf9",
+    "article": {
+      "title": "Samsung Electro-Mechanics reportedly passes Broadcom's glass substrate test",
+      "url": "https://www.digitimes.com/news/a20261229VL214/semco-broadcom-glass-substrate-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:25:32+00:00",
+      "short_snippet": "Samsung Electro-Mechanics' (Semco) glass-core package substrate has reportedly passed an initial reliability test by Broadcom, bringing the South Korean component maker a step closer to commercial adoption in artificial intelligence (AI) chips as Japanese rivals invest in new production capacity.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fa2298586161b35b9bde",
+    "article": {
+      "title": "Global server shipment forecast, 2027 and beyond",
+      "url": "https://www.digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T04:28:28+00:00",
+      "short_snippet": "This report presents DIGITIMES' forecast of global AI server shipments in 2027, covering both high-end and general-purpose AI servers. It reviews the demand and supply factors affecting shipments, then examines high-end AI server shipments by XPU form, XP",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-845d7193a4523965f346",
+    "article": {
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T07:17:37+00:00",
+      "short_snippet": "Did Anthropic succeed in their quest to become the most hated company in the tech community? Microsoft, Oracle, Tesla, Google got their fair share of hate and protests. But judging by the online outrage and backlash against Anthropic not just on HN but all over the Internet, it seems we have a new champion of wrong doing. Anthropic justified its existence by fighting against the evil things OpenAI",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b957f935b9506587cbb0",
+    "article": {
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://news.ycombinator.com/item?id=51099304",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T05:21:30+00:00",
+      "short_snippet": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 9 # Comments: 0",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c6f0ec2b4cdf72e858ca",
+    "article": {
+      "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
+      "url": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T08:10:36+00:00",
+      "short_snippet": "針對外媒爆料 SpaceX 採購輝達（Nvidia）AI 晶片享有破盤折扣與優先供貨特權，執行長馬斯克（Elo […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-270b80e57caf026e8c36",
+    "article": {
+      "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
+      "url": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T07:59:34+00:00",
+      "short_snippet": "OpenAI 為 Codex Cloud 加入 iPhone、iPad App 的即時預覽功能，你可以在自己 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f12795ee999c2dcca721",
+    "article": {
+      "title": "聯發科 ASIC IC 市場挑戰博通，台積電與愛德萬成最大受惠者",
+      "url": "https://technews.tw/2026/12/29/mediatek-challenges-broadcom-in-the-asic-ic-market/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T07:40:49+00:00",
+      "short_snippet": "根據 GAMCO Investors 旗下 Gabelli 全球科技領袖 ETF（GGTL）發布的 2026 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9b3e3a8ac39bd9942ffc",
+    "article": {
+      "title": "同樣價格記憶體容量減半，Nothing 新機僅配 4GB RAM",
+      "url": "https://technews.tw/2026/12/29/nothing-4gb-ram/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:44:27+00:00",
+      "short_snippet": "近年智慧手機品牌積極推動生成式 AI 應用，帶動手機對記憶體容量的需求。然而，隨著記憶體價格持續上漲，部分平價 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c75464114709898bd406",
+    "article": {
+      "title": "Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI",
+      "url": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:40:42+00:00",
+      "short_snippet": "Google DeepMind 對旗下 AI 代理（AI Agent）的評估出發點是「不可信任」。該公司負責任 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6283557ff5fd0fab1321",
+    "article": {
+      "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
+      "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:40:14+00:00",
+      "short_snippet": "美國總統川普（Donald Trump）表態將放手讓更嚴厲的先進 AI 晶片對中出口管制生效，引發 AI 概念 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cb6815a0b19c462f54de",
+    "article": {
+      "title": "粉絲靠 AI 製鬼滅之刃電影完結篇，索尼出手下架",
+      "url": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:30:51+00:00",
+      "short_snippet": "網路近日出現由「鬼滅之刃」粉絲利用人工智慧（AI）工具製作的同人電影，創作者宣稱僅花約 5 天便將尚未改編成電 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5d16d12d7265862ef04a",
+    "article": {
+      "title": "因應 HNDL 攻擊威脅！安瑞科技攜手安誠資訊對接金管會 PQC 遷移指引",
+      "url": "https://infosecu.technews.tw/2026/12/29/harvest-now/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:07:33+00:00",
+      "short_snippet": "面對量子運算進展對現行非對稱式加密體系構成的潛在威脅，安瑞科技（Array Networks）今日宣布與安誠資 […]",
+      "tags": [
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-335336a7d7bd7e00d860",
+    "article": {
+      "title": "傳明年先進製程漲價，台積電：與客戶合作提供價值",
+      "url": "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:00:24+00:00",
+      "short_snippet": "晶圓代工廠台積電再傳明年將調漲先進製程價格，台積電表示，不評論價格問題，會持續與客戶緊密合作，提供價值。 IC […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9cce0247dd643ce25bd9",
+    "article": {
+      "title": "記憶體漲到連二手貨都有人偷，韓企業頻傳零件竊案",
+      "url": "https://finance.technews.tw/2026/12/29/used-memory/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T05:42:55+00:00",
+      "short_snippet": "全球記憶體市場近期出現兩極化的景象，一方面，部分 PC、伺服器製造商及記憶體模組廠已開始拋售先前購入的記憶體庫 […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
   }
 ]
