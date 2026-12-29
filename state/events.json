@@ -126171,5 +126171,180 @@
         "資料中心"
       ]
     }
+  },
+  {
+    "event_id": "evt-70727af19ff1538260b5",
+    "article": {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "short_snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4905135ba5329afc2847",
+    "article": {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "short_snippet": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "tags": [
+        "AI",
+        "資料中心",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0895c6e96f7aedd1b73f",
+    "article": {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published_at": "2026-12-29T11:11:29+00:00",
+      "short_snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ba64d6873f45d5537f21",
+    "article": {
+      "title": "Moore Threads estimates US-China AI compute gap at 7x, unveils new GPUs",
+      "url": "https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T09:08:51+00:00",
+      "short_snippet": "Zhang Jianzhong, founder, chairman and CEO of Chinese GPU maker Moore Threads, said at the MUSA Developer Conference in Beijing on December 29, 2026, that the ratio of US-China AI computing power is about 7:1 and that chips are needed to close the gap. He also expects models to need more than 5 trillion parameters to be competitive in 2027, and possibly more than 10 trillion to rank among the worl",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-041368db18906ea32272",
+    "article": {
+      "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
+      "url": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T08:59:00+00:00",
+      "short_snippet": "US President Donald Trump recently indicated his willingness to sign the Export Control Modernization Act of 2026 but reversed his position on December 27, saying he would neither sign nor veto the legislation. As a result, the bill is expected to automatically become law in early January 2027.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a62e1184c9c22ad3c00c",
+    "article": {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://news.ycombinator.com/item?id=51102198",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T11:37:46+00:00",
+      "short_snippet": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 256 # Comments: 153",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0895c6e96f7aedd1b73f",
+    "article": {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://news.ycombinator.com/item?id=51101985",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T11:12:53+00:00",
+      "short_snippet": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 197 # Comments: 74",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-96dcd3653e1daf184d8f",
+    "article": {
+      "title": "MyData 爆資安事件 數發部：45 萬戶籍資料恐被不當下載",
+      "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T12:12:08+00:00",
+      "short_snippet": "數發部今天表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a69338241f11d14c8eee",
+    "article": {
+      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T10:50:28+00:00",
+      "short_snippet": "Instagram 負責人 Adam Mosseri 坦言，原以為 OpenAI 會在 2026 年底前上市， […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d08796f551cb0c1f5f8d",
+    "article": {
+      "title": "Megaspeed 遭起訴涉華碩伺服器，華碩聲明：依法執行審查",
+      "url": "https://finance.technews.tw/2026/12/29/megaspeed-sued-asus-servers-statement/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T09:40:25+00:00",
+      "short_snippet": "雲端運算公司 Megaspeed 因涉嫌共謀轉移伺服器，28 日遭新加坡檢方起訴，指控之一涉及向 Superp […]",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-81c4a878c98fc9d81161",
+    "article": {
+      "title": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
+      "url": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T09:09:34+00:00",
+      "short_snippet": "半導體封測廠南茂今（29 日）公告簽訂 240 億元聯合授信合約，由合庫銀行、臺灣銀行、彰化銀行、華南銀行及國 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5b74e6d6b67f60e29235",
+    "article": {
+      "title": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
+      "url": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T08:50:22+00:00",
+      "short_snippet": "積體電路封測大廠南茂科技宣布，計畫以新台幣（下同）2.278 億元參與半導體設備技術服務大廠捷創科技的私募普通 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-56e3c4f7b8387c1055c0",
+    "article": {
+      "title": "赴美設廠成本與回收壓力浮現，台積電曾走過艱辛韓廠如今也遇上",
+      "url": "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T08:45:22+00:00",
+      "short_snippet": "過去，台積電及其供應鏈廠商赴美布局時，曾面臨建廠成本高漲、人才短缺及在地供應鏈不成熟等諸多挑戰。如今，韓國半導 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
   }
 ]

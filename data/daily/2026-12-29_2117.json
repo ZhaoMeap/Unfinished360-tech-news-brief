@@ -1,0 +1,1200 @@
+{
+  "version": 2,
+  "collected_at": "2026-12-29T13:56:46.257791+00:00",
+  "scheduled_slot_id": "daily-2026-12-29-2117",
+  "report_file": "reports/daily/2026-12-29_2117_editor.md",
+  "articles": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "官方：Google",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "short_snippet": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "short_snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "short_snippet": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "tags": [
+        "AI",
+        "資料中心",
+        "監管"
+      ]
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published_at": "2026-12-29T11:11:29+00:00",
+      "short_snippet": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "published_at": "2026-12-28T17:16:06+00:00",
+      "short_snippet": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published_at": "2026-12-28T15:13:10+00:00",
+      "short_snippet": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "監管"
+      ]
+    },
+    {
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "The Verge",
+      "published_at": "2026-12-28T14:00:00+00:00",
+      "short_snippet": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "short_snippet": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "published_at": "2026-12-28T12:30:00+00:00",
+      "short_snippet": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Moore Threads estimates US-China AI compute gap at 7x, unveils new GPUs",
+      "url": "https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T09:08:51+00:00",
+      "short_snippet": "Zhang Jianzhong, founder, chairman and CEO of Chinese GPU maker Moore Threads, said at the MUSA Developer Conference in Beijing on December 29, 2026, that the ratio of US-China AI computing power is about 7:1 and that chips are needed to close the gap. He also expects models to need more than 5 trillion parameters to be competitive in 2027, and possibly more than 10 trillion to rank among the worl",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
+      "url": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T08:59:00+00:00",
+      "short_snippet": "US President Donald Trump recently indicated his willingness to sign the Export Control Modernization Act of 2026 but reversed his position on December 27, saying he would neither sign nor veto the legislation. As a result, the bill is expected to automatically become law in early January 2027.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    },
+    {
+      "title": "OpenAI, Anthropic ex-staff allege AI safety failures in sworn statements",
+      "url": "https://www.digitimes.com/news/a20261229PD225/openai-anthropic.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T07:50:00+00:00",
+      "short_snippet": "Attorneys general from four US states have filed civil lawsuits against AI companies, accusing them of disrupting public order and engaging in extremely dangerous activities. They are seeking to block the release of advanced models until their investigations are complete, and have obtained sworn statements from seven AI researchers detailing how companies handle safety concerns.",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    },
+    {
+      "title": "Moore Threads unveils S6000 GPU and 100,000-GPU cluster design, with new products yet to bring in revenue",
+      "url": "https://www.digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T07:12:46+00:00",
+      "short_snippet": "Moore Threads has outlined a path to AI training clusters of 100,000 GPUs built on a Chinese supply chain, as US export controls restrict Nvidia products in the country. The Beijing-based chip designer introduced a flagship GPU, two supernodes, desktop graphics cards and software at its MUS Developer Conference on December 29. Its own exchange filing carried a caution: the new products have genera",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
+      "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:55:00+00:00",
+      "short_snippet": "Shanghai wants its artificial intelligence industry to exceed CNY850 billion (about US$127 billion) by 2028 and is backing an effort to develop a foundation model with 10 trillion parameters, several times the size of leading Chinese systems today.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+      "url": "https://www.digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:55:00+00:00",
+      "short_snippet": "Robbyant's Series A financing highlights China's growing investment in robotics and embodied artificial intelligence (AI), with implications for manufacturers, logistics operators, and service providers worldwide. The Ant Group-backed company plans to use the CNY6 billion (US$896.82 million) raised to develop foundation models and accelerate commercialization, while acknowledging that robotics tec",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China",
+      "url": "https://www.digitimes.com/news/a20261229VL208/usa-chips-supply-chain-asia-mexico-taiwan.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:36:10+00:00",
+      "short_snippet": "The latest US Census Bureau data, released on December 8 and covering trade through October, show how far the AI buildout has reshaped what America buys and where it buys it. The hardware comes from a network that stretches from Taiwan and South Korea through Southeast Asia to Mexico. No single country supplies more than a fifth of the advanced technology the US imports.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Nvidia to launch 2T-parameter Nemotron model in 2027",
+      "url": "https://www.digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:32:36+00:00",
+      "short_snippet": "Nvidia is developing a flagship open-weight Nemotron AI model expected to launch in 2027, with about 2 trillion total parameters and 100 billion active parameters, according to Nvidia pretraining researcher George Grigorev. The model is expected to directly challenge Chinese models and raise the industry bar further.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Samsung Electro-Mechanics reportedly passes Broadcom's glass substrate test",
+      "url": "https://www.digitimes.com/news/a20261229VL214/semco-broadcom-glass-substrate-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T06:25:32+00:00",
+      "short_snippet": "Samsung Electro-Mechanics' (Semco) glass-core package substrate has reportedly passed an initial reliability test by Broadcom, bringing the South Korean component maker a step closer to commercial adoption in artificial intelligence (AI) chips as Japanese rivals invest in new production capacity.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Global server shipment forecast, 2027 and beyond",
+      "url": "https://www.digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T04:28:28+00:00",
+      "short_snippet": "This report presents DIGITIMES' forecast of global AI server shipments in 2027, covering both high-end and general-purpose AI servers. It reviews the demand and supply factors affecting shipments, then examines high-end AI server shipments by XPU form, XP",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+      "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:55:00+00:00",
+      "short_snippet": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey Institute for Advanced Studies urges Samsung Electronics and SK Hynix to co-develop products with customers from the early stages of AI chip design and explore a new \"memory foundry\" bus",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Taiwan outlines three 6G research priorities as networks evolve to serve AI agents",
+      "url": "https://www.digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:50:00+00:00",
+      "short_snippet": "Taiwan's National Science and Technology Council (NSTC) recently announced the launch of its advanced academic research and development program for sixth-generation (6G) communications technologies.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "SiPh nears electric-to-optical milestone, ASE eyes 2027 supply chain",
+      "url": "https://www.digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:35:00+00:00",
+      "short_snippet": "As silicon photonics (SiPh) moves toward mass production, the semiconductor industry is approaching a key \"electric-to-optical\" milestone, said C.P. Hung, vice president of corporate R&D at ASE and co-chair of the SEMI Silicon Photonics Industry Alliance (SiPhIA).",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "China Mobile Beijing's Moore Threads-powered AI data center reaches full load in its first month of operation",
+      "url": "https://www.digitimes.com/news/a20261229PD213/gpu-china-mobile-beijing-data-center-training.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:28:39+00:00",
+      "short_snippet": "Chinese GPU maker Moore Threads said on December 27 that an AI data center running on its chips reached full load in its first month of operation. China Mobile Beijing opened the first phase of the 1,000-card Jingxin facility in November 2026, with an initial 1,500 petaflops (1,500P) of AI computing power supplied by MTT S5000 GPUs, which handle both training and inference.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "China dominates CES 2027 robotics lineup, but South Korea is betting on the factory floor",
+      "url": "https://www.digitimes.com/news/a20261229VL209/ces-2027-manufacturing-industrial-robot.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:27:26+00:00",
+      "short_snippet": "The vast potential of humanoid robotics has been boldly showcased through performance-oriented demonstrations at major technology exhibitions over the past decade. However, the broader robotics industry has yet to fully realize the structural transformation promised by physical AI, with humanoid robots still maturing into economically viable products capable of integration into everyday and indust",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Xiaomi buys into CRRC unit supplying its EVs",
+      "url": "https://www.digitimes.com/news/a20261229VL207/xiaomi-investment-supplier-business-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:25:00+00:00",
+      "short_snippet": "Xiaomi is taking a stake in a company that helps power its cars. A group investment fund, Xiaomi Smart Manufacturing, will pay CNY300 million (about US$45 million) for 9.68% of Hunan CRRC Times Electric Drive Technology (CRRC Electric Drive), National Business Daily reported, citing an exchange announcement on December 28.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Sumitomo Chemical to acquire Toray's South Korean battery separator subsidiary",
+      "url": "https://www.digitimes.com/news/a20261229VL210/sumitomo-chemical-battery-storage-system-business-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:24:49+00:00",
+      "short_snippet": "Sumitomo Chemical will acquire the Toray group's entire 100% stake in Toray Battery Separator Film Korea (TBSK), taking over a battery separator-film business facing sharply lower revenue, widening losses and negative equity. The transaction is expected to close on March 31, 2027, subject to regulatory approvals. The companies have not disclosed the sale price.",
+      "tags": [
+        "監管"
+      ]
+    },
+    {
+      "title": "South Korea's RTX 5090 smuggling raises US export-control risks",
+      "url": "https://www.digitimes.com/news/a20261229PD215/rtx-nvidia-flagship-market-graphics-card.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:21:42+00:00",
+      "short_snippet": "The US bans Nvidia's flagship RTX 5090 graphics card from being shipped to China under semiconductor export controls, but supplies from South Korea are reportedly entering China through smuggling channels. Industry officials warn the activity could damage South Korea's AI industry and supply chain while exposing the country to US sanctions as a transshipment hub for Chinese semiconductor smuggling",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Soaring memory prices fuel chip theft in South Korea",
+      "url": "https://www.digitimes.com/news/a20261229VL212/equipment-loss-sk-hynix-2026-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:20:00+00:00",
+      "short_snippet": "Surging memory prices have made even used computer components attractive targets for thieves in South Korea, exposing manufacturers to potential production disruptions and the loss of sensitive corporate data.",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "MOEA targets 12.8Tbps SiPh module by 2029, 50% share by 2031",
+      "url": "https://www.digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T03:16:53+00:00",
+      "short_snippet": "The Department of Industrial Technology (DOIT) under Taiwan's Ministry of Economic Affairs (MOEA) held a press conference on December 28 to present the results of silicon photonics technology development and industry collaboration. Working with 20 Taiwan-based companies, the DOIT aims to raise Taiwan's share of the global silicon photonics market to 50% by 2031, from what it puts at about 30%.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "SK Hynix eyes 2027 prototype for DRAM stacked on AI chips",
+      "url": "https://www.digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:58:52+00:00",
+      "short_snippet": "SK Hynix is reportedly targeting 2027 for a prototype that stacks dynamic random-access memory (DRAM) directly on artificial intelligence (AI) processors, stepping up competition with Samsung Electronics and Micron Technology over memory architectures beyond conventional high-bandwidth memory (HBM).",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Samsung takes on Sony with new 200MP image sensor",
+      "url": "https://www.digitimes.com/news/a20261229VL211/samsung-sensor-sony-production-mobile.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:57:27+00:00",
+      "short_snippet": "Samsung Electronics has begun mass production of its largest mobile image sensor by optical format, stepping up competition with Sony for orders from Chinese smartphone makers seeking to differentiate their flagship devices through camera hardware.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "China's 100,000-card AI clusters still have training problem to solve",
+      "url": "https://www.digitimes.com/news/a20261229PD212/china-chips-training-efficiency.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:47:17+00:00",
+      "short_snippet": "China's domestic AI computing clusters are scaling up from 10,000 accelerator cards towards 100,000. GPU maker Moore Threads has delivered 20,000 of its MTT S5000 GPUs for an AI cluster built by an unnamed customer, the Beijing Municipal Bureau of Economy and Information Technology said on December 10. All have been installed and activated and will mainly be used to train large models.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Goertek tightens its AR and VR grip with in-house microOLED, microLED displays",
+      "url": "https://www.digitimes.com/news/a20261229PD209/goertek-microled-ar-vr-hardware.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:36:48+00:00",
+      "short_snippet": "Goertek Inc., the Chinese smart hardware manufacturer, has expanded mass production to the microOLED and microLED displays used in augmented reality (AR) and virtual reality (VR) devices, taking its vertical integration a step further.",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "China's answer to HBM shortage—chip that stacks its own memory",
+      "url": "https://www.digitimes.com/news/a20261229VL204/tsinghua-unigroup-hbm-bandwidth-manufacturing-ai-chip.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T02:10:55+00:00",
+      "short_snippet": "Tsinghua Unigroup says its Tiansheng No.1 works without high-bandwidth memory (HBM). How well it works remains undisclosed. The company has powered on an AI chip designed to avoid two of the Chinese chip industry's tightest constraints: access to advanced manufacturing and HBM.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "Taiwan networking suppliers target 2027 upgrade opportunities as PQC reshapes cybersecurity",
+      "url": "https://www.digitimes.com/news/a20261229PD208/cybersecurity-taiwan-equipment-data-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T01:55:23+00:00",
+      "short_snippet": "Rapid advances in artificial intelligence (AI) are transforming cyberattack methods and cybersecurity risks. Coupled with concerns that quantum computers could eventually break existing encryption technologies, post-quantum cryptography (PQC) has become a major priority in global cybersecurity deployment.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Lam Research's Indian silicon parts plant wins special economic zone status",
+      "url": "https://www.digitimes.com/news/a20261229VL200/lam-research-silicon-plant-equipment-karnataka.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T01:47:21+00:00",
+      "short_snippet": "Lam Research's plan to make silicon parts in India for chipmaking tools has cleared a key regulatory hurdle, extending the country's semiconductor push beyond chip fabrication and packaging to the components used inside production equipment.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    },
+    {
+      "title": "Taiwan targets NT$1 trillion silicon photonics industry by 2031 as AI drives growth",
+      "url": "https://www.digitimes.com/news/a20261228PD227/taiwan-silicon-photonics-growth-transmission.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:21:40+00:00",
+      "short_snippet": "Taiwan aims to build silicon photonics into its next NT$1 trillion (US$30.27 billion) industry by 2031, Minister of Economic Affairs Ming-hsin Kung said on December 28, as artificial intelligence (AI) drives what is forecast to be the economy's fastest growth in 48 years.",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Samsung reportedly set to outsource microLED glass, boosting BOE's supply share",
+      "url": "https://www.digitimes.com/news/a20261228PD217/microled-boe-samsung-display-technology.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:19:48+00:00",
+      "short_snippet": "Once seen as the ultimate display technology, microLED is facing pressure as the consumer TV market lacks products capable of driving volume. Supply-chain sources said Samsung Electronics is concentrating operating resources on memory and foundries, while its TV strategy may shift back toward high-end LCD backlighting**. If** Samsung outsources its large-size microLED TV glass substrate business a",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "AI ESS demand drives LFP opportunities for South Korean supply chain",
+      "url": "https://www.digitimes.com/news/a20261228PD223/supply-chain-demand-materials-production-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-29T00:19:23+00:00",
+      "short_snippet": "South Korea's battery industry is accelerating efforts to establish a domestic lithium iron phosphate (LFP) supply chain, with Posco Future M making its first large-scale shipment of South Korean-made LFP cathode materials on December 22, and LG Energy Solution (LGES) and SK On slated to launch domestic LFP battery production lines in 2027. With AI data centers pushing demand for energy storage sy",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://news.ycombinator.com/item?id=51102198",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T11:37:46+00:00",
+      "short_snippet": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 256 # Comments: 153",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://news.ycombinator.com/item?id=51101985",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T11:12:53+00:00",
+      "short_snippet": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 197 # Comments: 74",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "url": "https://news.ycombinator.com/item?id=51099304",
+      "source": "Hacker News",
+      "published_at": "2026-12-29T05:21:30+00:00",
+      "short_snippet": "Article URL: https://github.com/JacksonDam/32Silicon Comments URL: https://news.ycombinator.com/item?id=51099304 Points: 48 # Comments: 16",
+      "tags": [
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "MyData 爆資安事件 數發部：45 萬戶籍資料恐被不當下載",
+      "url": "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T12:12:08+00:00",
+      "short_snippet": "數發部今天表示，駭客利用人工智慧（AI）工具，繞過個人化資料自主運用（MyData）身分驗證程式，透過內政部戶 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Instagram 負責人承認 2026 年 AI 預測兩項落空，OpenAI 未上市、模型龍頭頻換手",
+      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T10:50:28+00:00",
+      "short_snippet": "Instagram 負責人 Adam Mosseri 坦言，原以為 OpenAI 會在 2026 年底前上市， […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Megaspeed 遭起訴涉華碩伺服器，華碩聲明：依法執行審查",
+      "url": "https://finance.technews.tw/2026/12/29/megaspeed-sued-asus-servers-statement/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T09:40:25+00:00",
+      "short_snippet": "雲端運算公司 Megaspeed 因涉嫌共謀轉移伺服器，28 日遭新加坡檢方起訴，指控之一涉及向 Superp […]",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "南茂砸 16.8 億建自動倉儲大樓，另簽 240 億聯貸；宇瞻亦加碼籌資 50 億",
+      "url": "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T09:09:34+00:00",
+      "short_snippet": "半導體封測廠南茂今（29 日）公告簽訂 240 億元聯合授信合約，由合庫銀行、臺灣銀行、彰化銀行、華南銀行及國 […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "強化半導體測試設備維修量能！南茂砸 2.28 億元取得捷創 7.74% 股權",
+      "url": "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T08:50:22+00:00",
+      "short_snippet": "積體電路封測大廠南茂科技宣布，計畫以新台幣（下同）2.278 億元參與半導體設備技術服務大廠捷創科技的私募普通 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "赴美設廠成本與回收壓力浮現，台積電曾走過艱辛韓廠如今也遇上",
+      "url": "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T08:45:22+00:00",
+      "short_snippet": "過去，台積電及其供應鏈廠商赴美布局時，曾面臨建廠成本高漲、人才短缺及在地供應鏈不成熟等諸多挑戰。如今，韓國半導 […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "外媒爆 SpaceX 狂掃 2,500 億美元晶片享破盤價？馬斯克親上火線闢謠：輝達訂價超嚴格",
+      "url": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T08:10:36+00:00",
+      "short_snippet": "針對外媒爆料 SpaceX 採購輝達（Nvidia）AI 晶片享有破盤折扣與優先供貨特權，執行長馬斯克（Elo […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "ChatGPT 解鎖 iOS 開發新體驗，直接在 iPhone 預覽 App 原型",
+      "url": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T07:59:34+00:00",
+      "short_snippet": "OpenAI 為 Codex Cloud 加入 iPhone、iPad App 的即時預覽功能，你可以在自己 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "聯發科 ASIC IC 市場挑戰博通，台積電與愛德萬成最大受惠者",
+      "url": "https://technews.tw/2026/12/29/mediatek-challenges-broadcom-in-the-asic-ic-market/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T07:40:49+00:00",
+      "short_snippet": "根據 GAMCO Investors 旗下 Gabelli 全球科技領袖 ETF（GGTL）發布的 2026 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "同樣價格記憶體容量減半，Nothing 新機僅配 4GB RAM",
+      "url": "https://technews.tw/2026/12/29/nothing-4gb-ram/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:44:27+00:00",
+      "short_snippet": "近年智慧手機品牌積極推動生成式 AI 應用，帶動手機對記憶體容量的需求。然而，隨著記憶體價格持續上漲，部分平價 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "Google DeepMind 揭密「駕訓班教練」安全機制，先假設代理不可信、以 AI 監控 AI",
+      "url": "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:40:42+00:00",
+      "short_snippet": "Google DeepMind 對旗下 AI 代理（AI Agent）的評估出發點是「不可信任」。該公司負責任 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "美 AI 晶片出口管制趨嚴、Bloom Energy 反將受惠？",
+      "url": "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:40:14+00:00",
+      "short_snippet": "美國總統川普（Donald Trump）表態將放手讓更嚴厲的先進 AI 晶片對中出口管制生效，引發 AI 概念 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "粉絲靠 AI 製鬼滅之刃電影完結篇，索尼出手下架",
+      "url": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:30:51+00:00",
+      "short_snippet": "網路近日出現由「鬼滅之刃」粉絲利用人工智慧（AI）工具製作的同人電影，創作者宣稱僅花約 5 天便將尚未改編成電 […]",
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "title": "因應 HNDL 攻擊威脅！安瑞科技攜手安誠資訊對接金管會 PQC 遷移指引",
+      "url": "https://infosecu.technews.tw/2026/12/29/harvest-now/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:07:33+00:00",
+      "short_snippet": "面對量子運算進展對現行非對稱式加密體系構成的潛在威脅，安瑞科技（Array Networks）今日宣布與安誠資 […]",
+      "tags": [
+        "資料中心",
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "傳明年先進製程漲價，台積電：與客戶合作提供價值",
+      "url": "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T06:00:24+00:00",
+      "short_snippet": "晶圓代工廠台積電再傳明年將調漲先進製程價格，台積電表示，不評論價格問題，會持續與客戶緊密合作，提供價值。 IC […]",
+      "tags": [
+        "半導體"
+      ]
+    },
+    {
+      "title": "記憶體漲到連二手貨都有人偷，韓企業頻傳零件竊案",
+      "url": "https://finance.technews.tw/2026/12/29/used-memory/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T05:42:55+00:00",
+      "short_snippet": "全球記憶體市場近期出現兩極化的景象，一方面，部分 PC、伺服器製造商及記憶體模組廠已開始拋售先前購入的記憶體庫 […]",
+      "tags": [
+        "資料中心"
+      ]
+    },
+    {
+      "title": "押寶川普軍購大夢恐落空 矽谷國防新創心慌",
+      "url": "https://finance.technews.tw/2026/12/29/silicon-valleys-defense-startups-worry-their-trump-bet-might-go-bust/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T04:10:33+00:00",
+      "short_snippet": "美國總統川普（Donald Trump）重返白宮後，矽谷創投看好軍費擴張商機，大舉押注國防科技新創。然而，五角 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    },
+    {
+      "title": "Google Gemini 新規 2027 年 1 月上路：來源標示趨嚴、違規恐波及全帳號",
+      "url": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T04:00:10+00:00",
+      "short_snippet": "Google 將更新 Gemini 與其他 AI 服務的規範，新版《生成式 AI 使用限制政策》（Genera […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    },
+    {
+      "title": "韓晶片榮景料延續至 2027 年 記憶體獨大成隱憂",
+      "url": "https://technews.tw/2026/12/29/korea-chip-boom-2027-memory-dominance-concern/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:55:18+00:00",
+      "short_snippet": "人工智慧（AI）熱潮持續推升記憶體需求，韓國半導體業 2027 年可望再迎豐收，半導體出口額占全國出口比重預估 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    },
+    {
+      "title": "蘋果曾測試 iOS 27 主畫面十項大改版，浮動工具列、關閉自動補位等功能曝光",
+      "url": "https://technews.tw/2026/12/29/ios-27-home-screen-floating-toolbar-no-auto-fill/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-29T03:50:43+00:00",
+      "short_snippet": "根據外電報導，爆料者 pdfu 於 2026 年 12 月 28 日發文，列出蘋果（Apple）曾在 iOS […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  ],
+  "evidence": {
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2962f1a0774c099d51eb"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-70727af19ff1538260b5"
+    },
+    "https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-4905135ba5329afc2847"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-0895c6e96f7aedd1b73f"
+    },
+    "https://theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-a6ecb11464f725cbce1a"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5e362da6e00d73186a40"
+    },
+    "https://theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-18f8ec2ed353e355dd75"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-cf4704b7d54bc23cb7e2"
+    },
+    "https://theverge.com/tech/1062023/pangram-ai-writing-2026": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-7eab846ea1f3b97603aa"
+    },
+    "https://digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-ba64d6873f45d5537f21"
+    },
+    "https://digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-041368db18906ea32272"
+    },
+    "https://digitimes.com/news/a20261229PD225/openai-anthropic.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-4d1247dd311546aec308"
+    },
+    "https://digitimes.com/news/a20261229VL218/moore-threads-design-gpu-revenue-training.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-3ffc4df01269556b9bb5"
+    },
+    "https://digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-679b4a689de64cd9401e"
+    },
+    "https://digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-fe040ec56f6ff695b23d"
+    },
+    "https://digitimes.com/news/a20261229VL208/usa-chips-supply-chain-asia-mexico-taiwan.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-12864e0fbdb69ae4ba95"
+    },
+    "https://digitimes.com/news/a20261229PD224/2027-launch-flagship-efficiency.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-4892b9022bc0a57393fa"
+    },
+    "https://digitimes.com/news/a20261229VL214/semco-broadcom-glass-substrate-production.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-fc1e25d61e15272ebdf9"
+    },
+    "https://digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-fa2298586161b35b9bde"
+    },
+    "https://digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-4acf2fa910663dff84ed"
+    },
+    "https://digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-b6503d0cb17d84dab238"
+    },
+    "https://digitimes.com/news/a20261229PD214/siph-silicon-ase-photonics-supply-chain.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c57a688d8cf6ff7c2879"
+    },
+    "https://digitimes.com/news/a20261229PD213/gpu-china-mobile-beijing-data-center-training.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-dc1c24c02d91eb2cba06"
+    },
+    "https://digitimes.com/news/a20261229VL209/ces-2027-manufacturing-industrial-robot.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-2d3374acb907ae9eb949"
+    },
+    "https://digitimes.com/news/a20261229VL207/xiaomi-investment-supplier-business-revenue.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-55feff05164ef728c16f"
+    },
+    "https://digitimes.com/news/a20261229VL210/sumitomo-chemical-battery-storage-system-business-revenue.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-779ad93807c554324400"
+    },
+    "https://digitimes.com/news/a20261229PD215/rtx-nvidia-flagship-market-graphics-card.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-44234662767d59006f8c"
+    },
+    "https://digitimes.com/news/a20261229VL212/equipment-loss-sk-hynix-2026-production.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-4ab049e1086d3735778d"
+    },
+    "https://digitimes.com/news/a20261228PD228/taiwan-silicon-photonics-testing-development.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-e855c2e5ba6d0aa00fd5"
+    },
+    "https://digitimes.com/news/a20261229VL206/sk-hynix-dram-2027-chips-hbm.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-df20196616222dac683f"
+    },
+    "https://digitimes.com/news/a20261229VL211/samsung-sensor-sony-production-mobile.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5184ae14ce0f52e9a125"
+    },
+    "https://digitimes.com/news/a20261229PD212/china-chips-training-efficiency.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-1c3061d54c6deb6a7891"
+    },
+    "https://digitimes.com/news/a20261229PD209/goertek-microled-ar-vr-hardware.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-d131bc600a8811fad9f4"
+    },
+    "https://digitimes.com/news/a20261229VL204/tsinghua-unigroup-hbm-bandwidth-manufacturing-ai-chip.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-ac309d7c079843ed7dce"
+    },
+    "https://digitimes.com/news/a20261229PD208/cybersecurity-taiwan-equipment-data-2027.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-868305bb4b3656539ca2"
+    },
+    "https://digitimes.com/news/a20261229VL200/lam-research-silicon-plant-equipment-karnataka.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5ad0c7a86a65641c0af5"
+    },
+    "https://digitimes.com/news/a20261228PD227/taiwan-silicon-photonics-growth-transmission.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-724d519130a30fdeaa4b"
+    },
+    "https://digitimes.com/news/a20261228PD217/microled-boe-samsung-display-technology.html": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c199762d41ea60e4c9d1"
+    },
+    "https://digitimes.com/news/a20261228PD223/supply-chain-demand-materials-production-2027.html": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-498c9ef9234ac43da1fb"
+    },
+    "https://news.ycombinator.com/item?id=51102198": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-a62e1184c9c22ad3c00c"
+    },
+    "https://news.ycombinator.com/item?id=51101985": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-0895c6e96f7aedd1b73f"
+    },
+    "https://news.ycombinator.com/item?id=51099304": {
+      "level": "C",
+      "label": "Rumor",
+      "reason": "社群是討論樣本，不是新聞事實",
+      "quality_hint": "public summary",
+      "event_id": "evt-b957f935b9506587cbb0"
+    },
+    "https://infosecu.technews.tw/2026/12/29/mydata-data-breach-security-incident-ministry-of-information-and-communications-450000-household-registration-data-may-be-improperly-downloaded": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-96dcd3653e1daf184d8f"
+    },
+    "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "內容是預告／傳聞或預期，尚不是已發生且可核對的產品事件",
+      "quality_hint": "public summary",
+      "event_id": "evt-a69338241f11d14c8eee"
+    },
+    "https://finance.technews.tw/2026/12/29/megaspeed-sued-asus-servers-statement": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d08796f551cb0c1f5f8d"
+    },
+    "https://finance.technews.tw/2026/12/29/chipmos-apacer-invest-and-money": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-81c4a878c98fc9d81161"
+    },
+    "https://finance.technews.tw/2026/12/29/chipmos-jtron-stock": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-5b74e6d6b67f60e29235"
+    },
+    "https://finance.technews.tw/2026/12/29/costs-and-payback-pressures-emerge-for-us-manufacturing-expansion": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-56e3c4f7b8387c1055c0"
+    },
+    "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c6f0ec2b4cdf72e858ca"
+    },
+    "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-270b80e57caf026e8c36"
+    },
+    "https://technews.tw/2026/12/29/mediatek-challenges-broadcom-in-the-asic-ic-market": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-f12795ee999c2dcca721"
+    },
+    "https://technews.tw/2026/12/29/nothing-4gb-ram": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-9b3e3a8ac39bd9942ffc"
+    },
+    "https://infosecu.technews.tw/2026/12/29/google-deepmind-driving-instructor-safety-mechanism": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c75464114709898bd406"
+    },
+    "https://technews.tw/2026/12/29/tighter-ai-chip-controls-could-benefit-bloom-energy": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-6283557ff5fd0fab1321"
+    },
+    "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-cb6815a0b19c462f54de"
+    },
+    "https://infosecu.technews.tw/2026/12/29/harvest-now": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-5d16d12d7265862ef04a"
+    },
+    "https://technews.tw/2026/12/29/tsmc-advanced-process-price-hike-rumors-response": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-335336a7d7bd7e00d860"
+    },
+    "https://finance.technews.tw/2026/12/29/used-memory": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-9cce0247dd643ce25bd9"
+    },
+    "https://finance.technews.tw/2026/12/29/silicon-valleys-defense-startups-worry-their-trump-bet-might-go-bust": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-c3a041446ff31f1e92b9"
+    },
+    "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-93b7fcaae20fc1195fe3"
+    },
+    "https://technews.tw/2026/12/29/korea-chip-boom-2027-memory-dominance-concern": {
+      "level": "C",
+      "label": "Reported",
+      "reason": "公開線索仍缺少可辨識主體、動作或事件細節",
+      "quality_hint": "public summary",
+      "event_id": "evt-d2de8d51f80792f499e1"
+    },
+    "https://technews.tw/2026/12/29/ios-27-home-screen-floating-toolbar-no-auto-fill": {
+      "level": "B",
+      "label": "Reported",
+      "reason": "公開摘要有可辨識事件細節，尚未核對一手文件",
+      "quality_hint": "public summary",
+      "event_id": "evt-a9358408f1ed67120ba5"
+    }
+  },
+  "source_diagnostics": [
+    {
+      "source": "Reuters",
+      "status": "目前無法取得（HTTP 401；不繞過存取限制）",
+      "count": 0
+    },
+    {
+      "source": "官方：Google",
+      "status": "已取得 1 則近 48 小時科技項目",
+      "count": 1
+    },
+    {
+      "source": "官方：Microsoft",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Apple Newsroom",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：FTC",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "The Verge",
+      "status": "已取得 8 則近 48 小時科技項目",
+      "count": 8
+    },
+    {
+      "source": "DIGITIMES",
+      "status": "已取得 30 則近 48 小時科技項目",
+      "count": 30
+    },
+    {
+      "source": "Hacker News",
+      "status": "已取得 3 則近 48 小時科技項目",
+      "count": 3
+    },
+    {
+      "source": "Reddit",
+      "status": "目前無法取得（HTTP 404）",
+      "count": 0
+    },
+    {
+      "source": "官方：NVIDIA Developer",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Ollama releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：ROCm releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：OpenBMC releases",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "官方：Hugging Face",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "研究：arXiv AI",
+      "status": "目前無法取得（ValueError）",
+      "count": 0
+    },
+    {
+      "source": "ServeTheHome",
+      "status": "目前無法取得（近 48 小時沒有符合主題且有日期的項目）",
+      "count": 0
+    },
+    {
+      "source": "TechNews 台灣",
+      "status": "已取得 20 則近 48 小時科技項目",
+      "count": 20
+    },
+    {
+      "source": "X",
+      "status": "目前無法取得（介面保留，尚未接入 API）",
+      "count": 0
+    }
+  ]
+}
