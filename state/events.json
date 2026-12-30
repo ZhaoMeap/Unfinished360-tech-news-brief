@@ -128032,5 +128032,354 @@
         "資料中心"
       ]
     }
+  },
+  {
+    "event_id": "evt-db46be93d487f0064e1d",
+    "article": {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "published_at": "2026-12-30T14:28:47+00:00",
+      "short_snippet": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cb3a1eb56f501c379992",
+    "article": {
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source": "The Verge",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "short_snippet": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-990b5c8c6014cb463e46",
+    "article": {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "published_at": "2026-12-30T13:00:00+00:00",
+      "short_snippet": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d3cf9ec9b0150a492b76",
+    "article": {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "published_at": "2026-12-30T12:00:00+00:00",
+      "short_snippet": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2f6b552ac441a5c084d4",
+    "article": {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "published_at": "2026-12-30T11:00:48+00:00",
+      "short_snippet": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+      "tags": [
+        "AI",
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-79f660cc8f958761a0d3",
+    "article": {
+      "title": "Column: Why Taiwan's new PFAS rules could put chipmaking trade secrets at risk",
+      "url": "https://www.digitimes.com/news/a20261229PD207/taiwan-materials-data.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T16:05:00+00:00",
+      "short_snippet": "Taiwan plans to place 169 per- and polyfluoroalkyl substances (PFAS) under new reporting rules from January 1, 2027, a move that will test how far the semiconductor supply chain can open its chemical data to regulators without exposing suppliers' formulations.",
+      "tags": [
+        "半導體",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6618d3976711f6c63026",
+    "article": {
+      "title": "Notebooks built Taiwan battery maker Celxpert, but its comeback rides on drones and AI servers",
+      "url": "https://www.digitimes.com/news/a20261230PD222/celxpert-2026-shipments-taiwan-revenue.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T15:28:00+00:00",
+      "short_snippet": "A sharp fall in notebook shipments in the second half of 2026, with little momentum in sight, is driving component suppliers to look elsewhere for growth. Among them is Celxpert, a Taiwanese battery module maker with 28 years in the business, which is moving into drones and battery backup units (BBUs) for AI servers. President Lin Tsai-fu expects notebook-led 3C products to shrink from 47% of reve",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-70864f117d49f29d4cac",
+    "article": {
+      "title": "Global robot sales to hit 1.4 billion by 2050, driving over 100-fold growth in key component demand",
+      "url": "https://www.digitimes.com/news/a20261230PD217/demand-robot-growth-component-sales.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T14:27:00+00:00",
+      "short_snippet": "The accelerating integration of artificial intelligence (AI) into physical robots is opening new growth opportunities across the hardware supply chain.",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e48f6b5786e5984e23b7",
+    "article": {
+      "title": "SK Hynix moves ahead with second Yongin fab",
+      "url": "https://www.digitimes.com/news/a20261230VL219/sk-hynix-fab-infrastructure-production-investment.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T09:17:45+00:00",
+      "short_snippet": "SK Hynix has awarded a KRW321.3 billion (approx. US$241 million) infrastructure contract for its second semiconductor fab in Yongin, South Korea, ahead of a planned groundbreaking in July 2027. The memory chipmaker is preparing to expand capacity to meet growing demand for artificial intelligence (AI) memory.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-111f47c1f17d4c806fc1",
+    "article": {
+      "title": "TSMC to lead high-end compute chip packaging in 2027; ASE and Amkor expand capacity",
+      "url": "https://www.digitimes.com/news/a20261230RS400/tsmc-high-end-packaging-capacity-2027.html?chid=2",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T09:10:53+00:00",
+      "short_snippet": "This report examines supply and demand factors for the CoWoS/CoWoS-like packaging market in 2027, covering packaging for high-end cloud AI accelerators and server CPUs. It analyzes TSMC's CoWoS customer demand and capacity, CoWoS-like packaging demand and",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3d92e2f21652dd548b52",
+    "article": {
+      "title": "Taiwan taps 137 supply chain firms to help 70 startups land global orders at CES 2027",
+      "url": "https://www.digitimes.com/news/a20261230PD225/ces-tta-taiwan-supply-chain-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T08:15:00+00:00",
+      "short_snippet": "Taiwan Tech Arena (TTA), established by the National Science and Technology Council (NSTC), will lead 70 Taiwanese startups and 137 domestic supply chain companies to CES 2027, marking the government's 10th delegation to the US consumer electronics show. The initiative aims to help Taiwanese startups generate more than NT$4 billion (approximately US$121.1 million) in cumulative international order",
+      "tags": [
+        "監管",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9fd57f625553beb6817f",
+    "article": {
+      "title": "Google could match Nvidia's AI chip output in 2027",
+      "url": "https://www.digitimes.com/news/a20261230VL216/google-nvidia-2027-ai-chip-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T08:06:08+00:00",
+      "short_snippet": "Google expects its artificial intelligence (AI) chip production at contract manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), to roughly match Nvidia's in 2027 as it expands sales of its custom processors to external customers, Reuters reported, citing two people familiar with Google's plans.",
+      "tags": [
+        "AI",
+        "半導體",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-572d1987ca7ff36b913b",
+    "article": {
+      "title": "Smartphone market in deep freeze, but refurbished phones set to keep growing in 2027",
+      "url": "https://www.digitimes.com/news/a20261230PD223/refurbished-shipments-2027-market-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T07:37:00+00:00",
+      "short_snippet": "Sales of used and refurbished phones keep growing. Counterpoint Research estimates that global refurbished smartphone shipments grew 13% in 2026 from 2025, the highest in recent years. The refurbished market is expected to keep expanding in 2027, while shipments of phones using refurbished memory are set to more than double.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c9631aa6d4e8d09801c0",
+    "article": {
+      "title": "Jochu bets on AI server racks to drive 2027 growth",
+      "url": "https://www.digitimes.com/news/a20261229PD231/2027-growth-component-revenue-production.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T07:33:00+00:00",
+      "short_snippet": "Taiwanese component manufacturer Jochu Technology expects its server rack business to drive revenue and earnings growth in 2027 as it expands production capacity in Vietnam and converts a home furnishings production line in Taiwan to server rack manufacturing.",
+      "tags": [
+        "AI",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e7240fbb65b001990465",
+    "article": {
+      "title": "Synic targets profit recovery as South Korean brand prepares to adopt new RFIC in 2Q27",
+      "url": "https://www.digitimes.com/news/a20261229PD223/wireless-audio-ic-design-brand-recovery.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T07:23:00+00:00",
+      "short_snippet": "Taiwanese wireless audio IC design firm Syncomm Technology (Synic) held an investor conference on December 28 and set a return to profitability as its 2027 operating target. The company's new radio-frequency integrated circuit (RFIC) series entered mass production in the second half of 2026, with a leading South Korean brand expected to introduce the chips into mass-produced soundbars as early as ",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-45cb5193181e7d615ea0",
+    "article": {
+      "title": "Taiwan turns to on-site power, storage and energy savings as AI lifts demand",
+      "url": "https://www.digitimes.com/news/a20261230PD229/electricity-industrial-demand-taiwan-2026.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T07:06:10+00:00",
+      "short_snippet": "Taiwan's Energy Administration will promote energy conservation, self-generated distributed power and energy storage to keep energy supply from falling behind industrial demand, as the artificial intelligence (AI) boom stokes demand for the semiconductors and servers Taiwan makes.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6bac84bb97d5cbeed8be",
+    "article": {
+      "title": "使用率過低，Google 將移除 Pixel 手機「相機教練」功能",
+      "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T10:24:03+00:00",
+      "short_snippet": "Google 通知特定 Pixel 手機用戶表示，目前適用於 Pixel 10、Pixel 11 系列手機上的 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b6e8f59928ea22207158",
+    "article": {
+      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T10:00:04+00:00",
+      "short_snippet": "中國一家公司去年遭英國金融時報揭露在中國販售輝達受管制晶片。金融時報今天報導，這家公司正運用相關資金與運算資源 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-852788a798485c9e4393",
+    "article": {
+      "title": "蘋果改用自研數據機、Android 出貨承壓，高通手機晶片營收 2027 年恐降至 110 億美元",
+      "url": "https://finance.technews.tw/2026/12/30/qualcomm-mobile-chip-revenue-risk-apple-memory-hikes/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T09:10:51+00:00",
+      "short_snippet": "根據研究機構 SemiAnalysis 的最新預測報導，高通（Qualcomm）2026 年用於 Androi […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-472ea2f5724747da3082",
+    "article": {
+      "title": "新應材攜日商東麗成立合資公司，砸 1.97 億元鎖定半導體材料",
+      "url": "https://technews.tw/2026/12/30/toray-aemc-company/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T08:58:33+00:00",
+      "short_snippet": "新應材攜手日本東麗成立合資公司「新應材東麗股份有限公司」（TORAY AEMC），規畫出資新台幣（下同）1.9 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-df59daea5d5dde2352c2",
+    "article": {
+      "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
+      "url": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T08:50:10+00:00",
+      "short_snippet": "Android Authority 拆解 Google 應用程式後發現，Gemini 模型選單可能加入離線聊天 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b2bfea1e8f1f4eb040aa",
+    "article": {
+      "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
+      "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T08:45:34+00:00",
+      "short_snippet": "韓國科學技術情報通信部於 2026 年 12 月 30 日宣布，2027 年將把 33,000 顆圖形處理器（ […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c2ead36f5a1363a66350",
+    "article": {
+      "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
+      "url": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T08:34:51+00:00",
+      "short_snippet": "Microsoft AI（MAI）執行長蘇萊曼（Mustafa Suleyman）在 X 平台發表長文，提出 […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e947475c823220bb3baa",
+    "article": {
+      "title": "義大利因需求疑慮，放棄申請歐盟 AI 資料中心補助",
+      "url": "https://technews.tw/2026/12/30/italy-ai-data-center/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T08:12:08+00:00",
+      "short_snippet": "知情人士透露，義大利決定放棄申請歐盟資金，以興建大型人工智慧（AI）資料中心的計畫，主因是擔憂市場需求是否足以 […]",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-494fb62a6149f4a5e14d",
+    "article": {
+      "title": "美中科技戰升級，中國反制法案擴張使半導體供應鏈面臨新挑戰",
+      "url": "https://technews.tw/2026/12/30/semiconductor-supply-chain-faces-new-challenges/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T07:50:46+00:00",
+      "short_snippet": "美中科技與經貿角力持續升溫，美國參議院近期通過納入《MATCH 法案》的 S.6088 法案，進一步強化對中國 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
   }
 ]
