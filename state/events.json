@@ -127106,5 +127106,931 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-2adce5fec414fb07b04b",
+    "article": {
+      "title": "India's chip packaging push faces risk of limited capacity for new customers in 2027",
+      "url": "https://www.digitimes.com/news/a20261230VL213/india-packaging-capacity-production-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T06:52:25+00:00",
+      "short_snippet": "Some of India's emerging semiconductor packaging facilities risk committing much of their initial production capacity to strategic partners, potentially limiting their ability to attract new international customers as tight supply elsewhere creates opportunities for alternative manufacturing locations, according to Greyhound Research.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ace0824122abdc74f783",
+    "article": {
+      "title": "Hanmi Semiconductor readies hybrid bonder for next-gen HBM",
+      "url": "https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T06:31:17+00:00",
+      "short_snippet": "Hanmi Semiconductor has completed development of its second-generation hybrid bonder and is preparing to supply the equipment to a global memory chipmaker for testing, South Korean media outlet FETV reported, as the company seeks to defend its lead in equipment used to produce high-bandwidth memory (HBM).",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6009f2d21a1c9794140c",
+    "article": {
+      "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
+      "url": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T05:49:46+00:00",
+      "short_snippet": "Broadcom has agreed to lend Oracle up to US$15.7 billion to purchase OpenAI's custom artificial intelligence (AI) chips, marking the first financing deal for the ChatGPT developer's own processors, The Information reported, citing people familiar with the matter.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a921faa45a68561675c1",
+    "article": {
+      "title": "Commentary: CXMT's Pentagon reprieve is no US-China chip thaw",
+      "url": "https://www.digitimes.com/news/a20261230VL203/cxmt-dram-hesai-2027.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T04:39:57+00:00",
+      "short_snippet": "A court ruling took China's biggest DRAM maker off the 1260H list. Tougher chip-tool controls, a 2027 federal ban and weak HBM yields still stand in its way. ChangXin Memory Technologies (CXMT) has spent two years trying to shed the label of Chinese military company. When the Pentagon finally removed it, the reason had little to do with CXMT.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f4938d95163e6fbcbe54",
+    "article": {
+      "title": "Techman Robot steps up cybersecurity as chip, defense customers seek certifications",
+      "url": "https://www.digitimes.com/news/a20261230PD231/cybersecurity-techman-certification-management-security.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T04:22:40+00:00",
+      "short_snippet": "Techman Robot is strengthening its cybersecurity on three fronts as semiconductor and defense customers begin requesting recognized security certifications, the company said.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-93b46dc2562c48adb937",
+    "article": {
+      "title": "Tokyo Electron, Tokyo Seimitsu ramp up wafer prober capacity as AI drives testing demand",
+      "url": "https://www.digitimes.com/news/a20261230PD226/wafer-testing-capacity-demand-tokyo-electron.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T04:12:11+00:00",
+      "short_snippet": "Artificial intelligence (AI) is driving semiconductor chips toward greater sophistication and increasing testing requirements, prompting Japanese semiconductor equipment manufacturers to accelerate wafer prober capacity expansion.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fbd4805e93cc2951c4b7",
+    "article": {
+      "title": "IDMs move to fill InP gap ahead of silicon photonics showdown; Taiwanese companies race to stake their claims",
+      "url": "https://www.digitimes.com/news/a20261230PD227/tsmc-inp-photonics-silicon-vpec.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T04:05:25+00:00",
+      "short_snippet": "TSMC's Compact Universal Photonic Engine (COUPE) and CoWoS have become the leading high-end advanced packaging technologies. Traditional European and US integrated device manufacturers (IDMs), however, have been quietly preparing for the \"silicon photonics showdown\" expected in 2027. Companies that command compound semiconductor technology platforms stand a better chance of winning.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2b67175c7cfb51f56d60",
+    "article": {
+      "title": "China's AI data center energy storage firms face long payback periods at home, ecosystem barriers abroad",
+      "url": "https://www.digitimes.com/news/a20261230PD224/data-center-aidc-electricity-price.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T03:42:50+00:00",
+      "short_snippet": "China's AI data center (AIDC) energy storage industry is facing mounting challenges at home and abroad.",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9b02ee2ab8460bac63b7",
+    "article": {
+      "title": "Hyundai takes Level 4 autonomous driving push to Silicon Valley with Nvidia, in-house AI",
+      "url": "https://www.digitimes.com/news/a20261230PD219/hyundai-autonomous-driving-nvidia-development-silicon-valley.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T03:35:46+00:00",
+      "short_snippet": "Hyundai Motor Group is accelerating its push into advanced autonomous driving, with plans to consolidate research and development (R&D) resources across Hyundai Motor, Kia, and its automotive software subsidiary 42dot to establish a dedicated Level 4 autonomous driving development organization in Silicon Valley.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-16fde6e3f9c8f98d4a44",
+    "article": {
+      "title": "LPKF plans glass substrate hub in South Korea as AI demand grows",
+      "url": "https://www.digitimes.com/news/a20261230VL208/equipment-glass-substrate-laser-production-packaging.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T03:30:00+00:00",
+      "short_snippet": "German laser equipment maker LPKF plans to open its first overseas glass substrate application center in South Korea in 2027 as Asian chip packaging companies prepare to commercialize next-generation substrates for artificial intelligence (AI) processors, South Korea's ET News reported.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-8a58e6f684e6094b33fb",
+    "article": {
+      "title": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+      "url": "https://www.digitimes.com/news/a20261230VL207/samsung-nand-sk-hynix-2027-expansion.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T03:26:09+00:00",
+      "short_snippet": "Samsung Electronics and SK Hynix plan to focus their NAND flash investment in 2027 on upgrading existing production lines rather than substantially expanding wafer capacity, seeking higher profits from storage products for artificial intelligence (AI) data centers as China's Yangtze Memory Technologies (YMTC) ramps up production.",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-80bde095d349d173be34",
+    "article": {
+      "title": "Foxtron targets breakeven by 2028 through overseas ventures, platform licensing",
+      "url": "https://www.digitimes.com/news/a20261230PD215/foxtron-licensing-2028-revenue-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T03:03:53+00:00",
+      "short_snippet": "Foxtron Vehicle Technologies reported substantial revenue growth in 2026, although its gross margin declined due to changes in its product mix and other factors. Speaking at an investor conference, chairman Andy Lee said the company aims to break even and turn profitable between 2027 and 2028.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7b2d6da4efce66a4659d",
+    "article": {
+      "title": "Taiwan heads for 7.16% growth in 2027, with four AI risks to watch",
+      "url": "https://www.digitimes.com/news/a20261229PD233/academia-sinica-taiwan-2027-investment-forecast.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:50:00+00:00",
+      "short_snippet": "In its 2027 economic growth forecast for Taiwan, Academia Sinica's Institute of Economics (IEAS) on December 29 identified four major uncertainties facing the AI industry. These are investment returns and financing risks, infrastructure bottlenecks, regulatory policies, and cybersecurity threats, which will influence the scale and pace of AI investment in 2027.",
+      "tags": [
+        "AI",
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-534ad6dce89d81644151",
+    "article": {
+      "title": "SpaceX seeks FCC approval for 605-satellite moon network, extending Starlink's reach to lunar missions",
+      "url": "https://www.digitimes.com/news/a20261230VL206/spacex-starlink-fcc-communications-launch.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:41:32+00:00",
+      "short_snippet": "SpaceX's plan for a dedicated moon communications network would make Starlink the main route for data traveling between the lunar surface and Earth and add another commercial system to a field where NASA has already contracted a relay provider.",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-99328f88a43a2a74554a",
+    "article": {
+      "title": "Apple clears Samsung Display's M17 OLED materials for 20th-anniversary iPhone",
+      "url": "https://www.digitimes.com/news/a20261230VL205/apple-sdc-iphone-materials-lg-display.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:31:12+00:00",
+      "short_snippet": "Apple has approved M17, Samsung Display's next-generation OLED material set, for its 20th-anniversary iPhone, The Elec reported on Dec. 29. The approval covers materials only. Finished panels still have to win approval, and two other display upgrades once considered for the phone are now expected to be postponed.",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2057be218b94e780aabc",
+    "article": {
+      "title": "China pulls the subsidy safety net from shrinking smartphone market",
+      "url": "https://www.digitimes.com/news/a20261230VL204/market-2027-price-beijing.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:20:00+00:00",
+      "short_snippet": "China will stop funding smartphone subsidies at the national level in 2027, ending two years of support for a market that is already shrinking fast. The new trade-in programme, published on December 29, also drops tablets, PCs and most large home appliances. The money moves to electric vehicles, home safety, products for older people and cleaning robots.",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a485a81bab09f6346df5",
+    "article": {
+      "title": "Samsung reportedly reshapes software talent evaluation around AI",
+      "url": "https://www.digitimes.com/news/a20261229PD219/software-samsung-talent-development-certification.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:19:51+00:00",
+      "short_snippet": "The rapid proliferation of generative artificial intelligence (GenAI) in software development has led companies to reconsider how they evaluate their software engineers, with Samsung Electronics reportedly scrapping an internal software competency certification exam used for 13 years, along with annual allowances of up to KRW6 million (about US$4,500). The company plans to shift its talent evaluat",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2f895ef904300eb02063",
+    "article": {
+      "title": "China may use critical minerals to pressure US as controlled rare earth exports to Japan fall 45%",
+      "url": "https://www.digitimes.com/news/a20261229PD227/exports-2026-asia-equipment-nikkei.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:05:00+00:00",
+      "short_snippet": "China's dominance in rare earths is intensifying tensions with the US while weighing on Japanese industry. US President Donald Trump said on December 27, 2026, that he would neither sign nor veto the Export Controls Modernization Act of 2026 passed by Congress, allowing it to become law automatically, according to Nikkei Asia , BigGo Finance , and Asia Times .",
+      "tags": [
+        "監管"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9a51d58e7c51d84ba289",
+    "article": {
+      "title": "BOE Mexico TV plant fire rattles North American supply chain",
+      "url": "https://www.digitimes.com/news/a20261230PD218/mexico-boe-fire-tv-plant.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-30T02:03:09+00:00",
+      "short_snippet": "Mexico is a key assembly base for Chinese TV makers serving the North American market, and a recent fire at BOE Technology Group's local finished-TV plant is adding uncertainty to the regional supply chain. BOE said the fire broke out on December 28 Mexico time at the second-phase finished-TV factory operated by its wholly owned subsidiary, BOE Video Technology Mexico, in the Rosarito ATISA Indust",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0706c566f5cbd20fbbe2",
+    "article": {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neura",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c7e56687eb4353a1c3fc",
+    "article": {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7b9d2c5127e324aaa30b",
+    "article": {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-758fc200a8e09d2cca5a",
+    "article": {
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-464fbcdf69cdcd38f480",
+    "article": {
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "url": "https://arxiv.org/abs/2612.45560",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we i",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-ee194be26e9fffa398b6",
+    "article": {
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "url": "https://arxiv.org/abs/2612.45601",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory diffe",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5fdb2fbae1564a0de316",
+    "article": {
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "url": "https://arxiv.org/abs/2612.45611",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45611v1 Announce Type: new Abstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results. Although proof-based and recomputation-based verification approaches exist, prohibitive proof-generation costs ",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cdecf537ab9a47eb200b",
+    "article": {
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "url": "https://arxiv.org/abs/2612.45692",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45692v1 Announce Type: new Abstract: Tool-using language agents can automate business processes without hard-coding a separate control flow for every user request, but they must still satisfy standing requirements over the data they modify. Existing guardrails typically enforce safety specifications over simplified views of application state, which may omit relationships needed to enfor",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-94e4bc70cf374f57c7c5",
+    "article": {
+      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "url": "https://arxiv.org/abs/2612.45710",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45710v1 Announce Type: new Abstract: The rapid advancement of artificial intelligence (AI) has improved productivity, scientific discovery, and economic opportunities. However, increasing demands for financial, human, computational, and environmental resources, alongside employment displacement, inequality, and intellectual dependency, raise a fundamental question: does AI genuinely ser",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-56caedd6c120a520625b",
+    "article": {
+      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+      "url": "https://arxiv.org/abs/2612.45723",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45723v1 Announce Type: new Abstract: Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm. Existing evaluations leave gaps",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-354db27cd787315b891d",
+    "article": {
+      "title": "Neo-Vitalist Intuitions About AI Consciousness",
+      "url": "https://arxiv.org/abs/2612.45740",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45740v1 Announce Type: new Abstract: Some authors argue that current AI is not conscious, or may never be, because consciousness requires biological substrates. But showing that the brain's substrate matters does not by itself challenge computational functionalism. Nor does identifying common misconceptions about computation, or limitations in mainstream consciousness research, give us ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-be1dadad5fd61d9fecbf",
+    "article": {
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.45789",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45789v1 Announce Type: new Abstract: Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Q",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-57740c8ac399753ec1a3",
+    "article": {
+      "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+      "url": "https://arxiv.org/abs/2612.45800",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45800v1 Announce Type: new Abstract: World models enable tool-using agents to anticipate action outcomes and plan before execution. However, identical interfaces and similar observations can conceal different execution rules, making a plan safe in one deployment and unsafe in another. Overlooking this ambiguity can lead to irreversible errors that later replanning cannot undo. To addres",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3c40f5f95de4168d979e",
+    "article": {
+      "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
+      "url": "https://arxiv.org/abs/2612.45853",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45853v1 Announce Type: new Abstract: In this Viewpoint, I propose Timeline Engineering for Digital Wastewater Treatment Plants (WWTPs). Conventional WWTP operating histories are dominated by routine compliance logs that rarely capture failures or operational responses, limiting their value for training frontier artificial intelligence (AI) models. To address this gap, Timeline Engineeri",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2c6f62c83eb05ddd02d2",
+    "article": {
+      "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+      "url": "https://arxiv.org/abs/2612.45869",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45869v1 Announce Type: new Abstract: Multi-agent systems employ diverse collaboration paradigms to divide work, exchange information, and coordinate decisions. Understanding when each paradigm performs well is essential for designing effective multi-agent systems. However, existing benchmarks can introduce paradigm bias by prescribing roles and workflows or covering only a narrow range ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-3e81610e460586928ad5",
+    "article": {
+      "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+      "url": "https://arxiv.org/abs/2612.45872",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45872v1 Announce Type: new Abstract: Data agents have shown promise in automating model development, yet maintaining model effectiveness under evolving data distributions requires continuous monitoring and adaptive model updates. Extending data agents to online adaptation is challenging due to delayed and sparse feedback that obscures the contribution of individual updates, and limited ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-6a79f035bc58919c5879",
+    "article": {
+      "title": "ClaimPilot: An Agentic System for Auditable Healthcare Claims Anomaly Investigation",
+      "url": "https://arxiv.org/abs/2612.45895",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45895v1 Announce Type: new Abstract: Healthcare claims fraud detection seeks to identify suspicious billing and prevent fraudulent payments. Graph-based methods capture relationships among healthcare entities, but anomaly scores alone do not provide interactive explanations, integrate billing statistics, time series, and policy text, or reveal recurring fraud patterns. We present ClaimP",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c11f0ce99f8e7bc5b759",
+    "article": {
+      "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+      "url": "https://arxiv.org/abs/2612.45905",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45905v1 Announce Type: new Abstract: Scientific ideation sets the direction of a research project and is the starting point of automated research systems. Existing methods either wrap the model in workflows that imitate the visible process of human ideation or train it to map a research gap directly to an idea. Both tell the model to think but not how to think, so the reasoning behind a",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-33e972b803d61813d541",
+    "article": {
+      "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+      "url": "https://arxiv.org/abs/2612.45906",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45906v1 Announce Type: new Abstract: Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures. Authorizing these actions requires tracking prior approvals, protected data accesses, and cumulative resource use. However, the relevant history depends on each policy's logical authorization sc",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5933658875dc227eb47f",
+    "article": {
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "url": "https://arxiv.org/abs/2612.45911",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45911v1 Announce Type: new Abstract: We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memo",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fb3960cdc084541686e4",
+    "article": {
+      "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+      "url": "https://arxiv.org/abs/2612.45923",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45923v1 Announce Type: new Abstract: Weight-space programming (WSP) adapts a trained model by editing its weights with short programs instead of training it with gradients. Large language models (LLMs) can now write such programs, but how capable they are as weight editors, and where their edits fail, is still poorly understood. Most edits target a single task, so it is unclear whether ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-20bfd7c182c3234b7b09",
+    "article": {
+      "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+      "url": "https://arxiv.org/abs/2612.45942",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45942v1 Announce Type: new Abstract: An LLM-based safety guardrail can recognize risk in its intermediate layers yet make the wrong final decision. We call this late-layer decision instability and distinguish two forms. Later layers may overturn a correct judgment and sustain that reversal through the final layer, or they may amplify an existing error. We observe sustained reversal in a",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d1c41108011f87d6904e",
+    "article": {
+      "title": "Agentic Control of Post-Drift Evolutionary Adaptation for Streaming Data-Driven Optimization",
+      "url": "https://arxiv.org/abs/2612.45967",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45967v1 Announce Type: new Abstract: Streaming data-driven evolutionary algorithms (SDDEAs) have emerged as a promising paradigm for dynamic optimization problems relying solely on streaming data, where objective landscapes change under concept drift. Although recent drift-aware SDDEAs can detect drift from streams, their post-drift adaptation still relies on handcrafted knowledge-reuse",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-105ae5229c6b9c4d86b2",
+    "article": {
+      "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+      "url": "https://arxiv.org/abs/2612.45996",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.45996v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly generate complete applications from natural-language requirements, and multi-dimensional benchmarks rank these agents by aggregating scores over success, quality, experience, stability, aesthetics, and backend completeness. However, the actual measurement of each dimension is rarely verified: dimensions ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-830cc2afac04a2ccb336",
+    "article": {
+      "title": "PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering",
+      "url": "https://arxiv.org/abs/2612.46021",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.46021v1 Announce Type: new Abstract: Existing spoken question answering (SQA) benchmarks are largely closed-book, with answers available from speech alone. Yet real-world questions often require external and potentially time-varying knowledge. To answer such questions, a Large Audio-Language Model (LALM) must identify spoken clues, decide whether to search, formulate a query and reason ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9e8d98298562b9d45404",
+    "article": {
+      "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+      "url": "https://arxiv.org/abs/2612.46053",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.46053v1 Announce Type: new Abstract: Recursive self-improvement in a language-model agent needs an explicit rule for what the agent may rewrite and which test may accept the rewrite. We introduce Cadence, a two-tempo architecture for this bounded form of recursive self-improvement. A frozen language model acts through a persistent harness, the software surrounding the model. Within a ga",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-5471d6c0ee8ac831fe5d",
+    "article": {
+      "title": "LLMs' Intermediate Thinking Tokens Are Weak Predictors of Human Cognitive Effort in Scientific Misconception Judgments",
+      "url": "https://arxiv.org/abs/2612.46075",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.46075v1 Announce Type: new Abstract: Scientific misconceptions are intuitive but inaccurate beliefs that can persist even after formal science instruction. For humans, evaluating statements involving these misconceptions can involve conflict between intuition and scientific knowledge, often reflected in longer response times. We investigate whether intermediate thinking-token counts, as",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e10e5c2ec9a900e4ab54",
+    "article": {
+      "title": "Neural-to-Symbolic Web Content Extraction at Billion Scale",
+      "url": "https://arxiv.org/abs/2612.46084",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.46084v1 Announce Type: new Abstract: Efficient web content extraction remains a fundamental challenge in web data mining. While large language models (LLMs) achieve remarkable extraction quality through their reasoning capabilities, applying them to billions of web pages via per-page inference is computationally prohibitive. We propose Neural-to-Symbolic Reasoning (NSR), a paradigm that",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fb5463e1d3b90837a08b",
+    "article": {
+      "title": "Concentration Beyond Low-Price Opportunities: Evidence and Mitigation of LLM Agent-Induced EV Charging Co-Starting",
+      "url": "https://arxiv.org/abs/2612.46279",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.46279v1 Announce Type: new Abstract: Electric-vehicle (EV) charging co-starting concentrates charging load within a short time interval. We examine whether large language model (LLM)-based scheduling agents amplify this concentration beyond co-starting driven by shared low prices. A replay of 312 tasks from four households shows that LLM agents increase co-starting. We find that one-sho",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-dac4e015291857cb919a",
+    "article": {
+      "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+      "url": "https://arxiv.org/abs/2612.46307",
+      "source": "研究：arXiv AI",
+      "published_at": "2026-12-30T05:00:00+00:00",
+      "short_snippet": "arXiv:2612.46307v1 Announce Type: new Abstract: EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines encode functional connectivity as scalar edge weights and blur interaction structure during message passing, while mo",
+      "tags": [
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9fc494cc353ffc11f9ba",
+    "article": {
+      "title": "Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node",
+      "url": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node/",
+      "source": "ServeTheHome",
+      "published_at": "2026-12-30T04:56:35+00:00",
+      "short_snippet": "We found the Microsoft Azure HDv2 hardware on display and wanted to give you a quick look at the new AMD EPYC 9006 node The post Microsoft Azure HDv2 Hardware AMD EPYC 9006 Venice Node appeared first on ServeTheHome .",
+      "tags": [
+        "Big Tech",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-494fb62a6149f4a5e14d",
+    "article": {
+      "title": "美中科技戰升級，中國反制法案擴張使半導體供應鏈面臨新挑戰",
+      "url": "https://finance.technews.tw/2026/12/30/semiconductor-supply-chain-faces-new-challenges/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T07:50:46+00:00",
+      "short_snippet": "美中科技與經貿角力持續升溫，美國參議院近期通過納入《MATCH 法案》的 S.6088 法案，進一步強化對中國 […]",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a931bfd367450b403014",
+    "article": {
+      "title": "AI 伺服器擴產引爆資金壓力，台系供應鏈力推雲端大廠自購 GPU",
+      "url": "https://finance.technews.tw/2026/12/30/expansion-of-ai-server-production-triggers-financial-pressure/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T07:30:57+00:00",
+      "short_snippet": "全球 AI 伺服器製造商正積極爭取由超大型雲端服務業者（Hyperscalers）自行採購更多 GPU，背後主 […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c691bf8acaa7cfa618d9",
+    "article": {
+      "title": "韓國 2027 年經濟成長率估 3.9%，扣除半導體僅剩 1.6%",
+      "url": "https://technews.tw/2026/12/30/south-korea-forecasts-3-9-growth-in-2027-but-rate-falls-to-just-1-6-without-semiconductors/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T07:20:02+00:00",
+      "short_snippet": "韓國經濟人協會（FKI）12 月 30 日發行的雜誌預測，韓國 2027 年經濟成長率為 3.9%，但若扣除半 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a7027916ea6fc91fa150",
+    "article": {
+      "title": "先進晶片出貨受阻恐衝擊 AI 投資，泰國擬與美方磋商",
+      "url": "https://technews.tw/2026/12/30/thailand-plans-talks-with-us-on-advanced-chip-shipments/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T07:00:59+00:00",
+      "short_snippet": "受美國出口管制影響，先進晶片出貨到泰國停滯，泰國政府計劃透過貿易談判與美方磋商，盼降低對資料中心及人工智慧（A […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-62a77131e731c2959d50",
+    "article": {
+      "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
+      "url": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T06:50:42+00:00",
+      "short_snippet": "Anthropic 的裝置檢測爭議從電腦延伸到手機。該公司證實，除了 Claude Desktop 桌面程式外 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4e7f1adad20b8cc4e1d7",
+    "article": {
+      "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
+      "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T06:30:53+00:00",
+      "short_snippet": "資訊報（The Information）今天報導，甲骨文（Oracle）已安排向博通（Broadcom）借款將 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-730de5e1b9752284de48",
+    "article": {
+      "title": "華為營收創新高！今年突破 1 兆人民幣，2027 年聚焦 AI 算力基建",
+      "url": "https://technews.tw/2026/12/30/huawei-touts-sales-ai-chips/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T06:18:03+00:00",
+      "short_snippet": "華為 2026 年營收創下新高，達到 1 兆人民幣，並承諾加大投資，以克服 AI 時代面臨的供應瓶頸。 華為輪 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-7e2c9e339bd83747a4b1",
+    "article": {
+      "title": "AI 進入奇點加速，2027 半導體產業還跟得上嗎？",
+      "url": "https://technews.tw/2026/12/30/ai-singularity-acceleration-2027-semiconductor-industry/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T06:09:24+00:00",
+      "short_snippet": "AI 發展速度愈來愈快，從生成文字、圖片，到撰寫程式、協助設計晶片，甚至開始參與自身的技術研發。然而，當 AI […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-b4b5879f8286b8364058",
+    "article": {
+      "title": "加州年齡驗證法 2027 年上路，蘋果搶先實施新帳號年齡確認",
+      "url": "https://technews.tw/2026/12/30/apple-rolls-out-age-confirmation-for-new-apple-accounts-in-california/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T06:05:47+00:00",
+      "short_snippet": "蘋果（Apple）已開始對在加州新建立的 Apple 帳號實施年齡確認機制。根據蘋果於 2026 年 12 月 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-11b9d49fd5d77184abf7",
+    "article": {
+      "title": "AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家",
+      "url": "https://technews.tw/2026/12/30/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T06:00:46+00:00",
+      "short_snippet": "隨著人工智慧（AI）投資熱潮逐漸從晶片、資料中心等基礎建設擴大至實際應用領域，投資人已開始著眼於最能從導入 A […]",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-729297e41fb96c345323",
+    "article": {
+      "title": "調研：AI 基建瓶頸從晶片延伸至光互連！雷射光源、矽中介層成下一波關鍵",
+      "url": "https://technews.tw/2026/12/30/trendforce-and-counterpoint-see-silicon-photonics/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T04:27:09+00:00",
+      "short_snippet": "市場研究機構 TrendForce 針對光通訊市場趨勢指出，隨著國際大廠如輝達、Google、Meta 戰略性 […]",
+      "tags": [
+        "半導體",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-668becebd25391814037",
+    "article": {
+      "title": "日立與京都大學共建 AI 平台，加速無鉛鈣鈦礦太陽能電池走向量產",
+      "url": "https://technews.tw/2026/12/30/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T04:10:03+00:00",
+      "short_snippet": "日立與京都大學啟動共同研究，整合材料合成、量測、計算與性能測試資料，開發無鉛鈣鈦礦太陽能電池與太陽光分解水的光 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-33c0901e094bfd3d5741",
+    "article": {
+      "title": "Nothing 執行長評 iPhone Duo 為市面上最佳摺疊機，稱對手靠供應鏈外洩搶推寬版設計",
+      "url": "https://ccc.technews.tw/2026/12/30/nothing-ceo-praises-iphone-duo-best-foldable/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T04:00:59+00:00",
+      "short_snippet": "Nothing 執行長裴宇（Carl Pei）在最新的 iPhone Duo 評測影片中，把寬版摺疊手機的設計 […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-921df104fa075fe6d2b8",
+    "article": {
+      "title": "1X 家用人型機器人 Neo 開始出貨，首批僅限親友並取消真人遠端操控",
+      "url": "https://technews.tw/2026/12/30/1x-says-its-shipping-robots-to-friends-and-family-and-remote-operators-wont-control-them/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T03:40:01+00:00",
+      "short_snippet": "OpenAI 投資的機器人新創 1X 年底前開始交貨家用人型機器人 Neo，首批對象限團隊親友，並將真人遠端操 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-f7a9914afb36c6c59c0d",
+    "article": {
+      "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮",
+      "url": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T03:30:26+00:00",
+      "short_snippet": "一款名為 Artex 的 AI 駭客工具，正在全球引發一波網路攻擊潮，從銀行、科技公司到醫療機構無一倖免，讓各 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2c0c08eb7b8174041183",
+    "article": {
+      "title": "企業 AI 閘道成駭客新跳板！開源 LiteLLM 爆多起攻擊，目標從盜算力轉向入侵內網",
+      "url": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T03:25:26+00:00",
+      "short_snippet": "企業用來集中管理多個 AI 模型的 AI 閘道（AI Gateway）成為駭客新目標。資安業者賽門鐵克（Sym […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e5f34c38d1e0abb485b9",
+    "article": {
+      "title": "身價 3,820 億美元卻只領 8 萬年薪，貝佐斯：多拿會覺得很彆扭",
+      "url": "https://finance.technews.tw/2026/12/30/bezos-380b-net-worth-80k-salary-refuses-bonus/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T03:15:47+00:00",
+      "short_snippet": "截至 2026 年 12 月 29 日，亞馬遜（Amazon）創辦人傑夫·貝佐斯（Jeff Bezos）的淨資 […]",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-9218f60a2ffbb4a11f33",
+    "article": {
+      "title": "記憶體晶片現貨價跌近三成，消費者為何仍買不到便宜貨？",
+      "url": "https://technews.tw/2026/12/30/memory-consumer-electronics/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T03:14:29+00:00",
+      "short_snippet": "記憶體晶片價格開始鬆動，但消費者的荷包似乎還沒有感受到。隨著 PC、智慧手機等消費性電子產品終端需求轉弱，加上 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-be64c58bd1432c1ce8c8",
+    "article": {
+      "title": "SK 海力士徵才點名英特爾，3D 堆疊 DRAM「sHBM」應用可能擴及伺服器 CPU",
+      "url": "https://finance.technews.tw/2026/12/30/sk-hynix-prepares-stacked-shbm-memory-and-explores-intel-processor-tie-up/",
+      "source": "TechNews 台灣",
+      "published_at": "2026-12-30T03:10:58+00:00",
+      "short_snippet": "SK 海力士的美國加州職缺公告將英特爾與台積電列為主要客戶，工作內容涵蓋 3D 堆疊 DRAM 的邏輯晶片驗證 […]",
+      "tags": [
+        "半導體",
+        "資料中心"
+      ]
+    }
   }
 ]
