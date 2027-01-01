@@ -129752,5 +129752,248 @@
         "半導體"
       ]
     }
+  },
+  {
+    "event_id": "evt-9b146a053a92b1918cbc",
+    "article": {
+      "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+      "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-31T17:21:00+00:00",
+      "short_snippet": "As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-optimization (STCO). Future high-bandwidth memory (HBM) designs will need to account for AI service requirements such as response times and co",
+      "tags": [
+        "AI",
+        "半導體",
+        "資料中心",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c3c31cf06f716fc0528c",
+    "article": {
+      "title": "Interview: Taiwan’s chip research chief says international cooperation should prioritize results over rankings",
+      "url": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-31T17:18:00+00:00",
+      "short_snippet": "The National Institutes of Applied Research (NIAR) is the largest research-oriented legal entity under the National Science and Technology Council (NSTC), in charge of coordinating academic research efforts across Taiwan, with some comparing its status to that of the Interuniversity Microelectronics Centre in Belgium.",
+      "tags": [
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-91b8e8fa9f561a9c78bc",
+    "article": {
+      "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+      "url": "https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-31T16:41:00+00:00",
+      "short_snippet": "Taiwan's AI supply chain posted record revenue of US$96.4 billion in November 2026, up 58% from a year earlier, as its growth became less dependent on Nvidia's platform schedule.",
+      "tags": [
+        "AI",
+        "半導體",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-63453487724175f7c9c3",
+    "article": {
+      "title": "Interview: AI boom may hold up in 2027, but the real test comes in 2028",
+      "url": "https://www.digitimes.com/news/a20261228PD233/nvidia-2027-taiwan-ceo-jensen-huang.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-31T16:17:00+00:00",
+      "short_snippet": "Nvidia CEO Jensen Huang's extramarital affair has caused an uproar touching on advanced chip export controls, corporate governance and national security. Washington is moving to tighten export controls, and Nvidia has responded with its own measures.",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-285d58227ce1bc384ede",
+    "article": {
+      "title": "Why China's front-end equipment suppliers fell behind in 3Q26 as global demand surged",
+      "url": "https://www.digitimes.com/news/a20261231VL210/equipment-growth-revenue-demand-sales.html",
+      "source": "DIGITIMES",
+      "published_at": "2026-12-31T16:10:00+00:00",
+      "short_snippet": "Revenue growth at China's six leading front-end chip equipment suppliers slowed to 12.7% year-over-year in 3Q26 from 31.8% in the previous quarter, even as worldwide equipment sales climbed to a record.",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-2d875da04a81d9783bc6",
+    "article": {
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://news.ycombinator.com/item?id=51141363",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:24:45+00:00",
+      "short_snippet": "Article URL: https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling Comments URL: https://news.ycombinator.com/item?id=51141363 Points: 9 # Comments: 0",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4fab2e34f94eec75a4b2",
+    "article": {
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://news.ycombinator.com/item?id=51141341",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:22:38+00:00",
+      "short_snippet": "Article URL: https://opengamemaster.com/ Comments URL: https://news.ycombinator.com/item?id=51141341 Points: 17 # Comments: 10",
+      "tags": [
+        "AI",
+        "資料中心"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-4637251d8774ef8fde17",
+    "article": {
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://news.ycombinator.com/item?id=51141318",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T01:20:18+00:00",
+      "short_snippet": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 75 # Comments: 15",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a102d8f416bb3ae9261e",
+    "article": {
+      "title": "The $25B Eigenvector [pdf]",
+      "url": "https://news.ycombinator.com/item?id=51140829",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T00:33:49+00:00",
+      "short_snippet": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 51 # Comments: 14",
+      "tags": [
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-352237b72561a0d128a7",
+    "article": {
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T22:33:02+00:00",
+      "short_snippet": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these update",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d43b02455f4e46152265",
+    "article": {
+      "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+      "url": "https://news.ycombinator.com/item?id=51139488",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T22:13:04+00:00",
+      "short_snippet": "Article URL: https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/ Comments URL: https://news.ycombinator.com/item?id=51139488 Points: 73 # Comments: 11",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0aa06e54fcf5596312d1",
+    "article": {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://news.ycombinator.com/item?id=51139415",
+      "source": "Hacker News",
+      "published_at": "2026-12-31T22:05:10+00:00",
+      "short_snippet": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 140 # Comments: 102",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cc697f4a50fa25c22d29",
+    "article": {
+      "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+      "url": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-01T03:00:30+00:00",
+      "short_snippet": "2026 年 12 月，一場罕見且具高度協同性的網路攻擊風暴席捲美國多州政府系統。自 12 月初以來，包含馬里 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-531fd537fb994c0be664",
+    "article": {
+      "title": "無邊框 iPhone 是障眼法？蘋果傳以光學折射隱藏黑邊",
+      "url": "https://technews.tw/2027/01/01/iphone-20-pro-cover-glass/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-01T02:47:48+00:00",
+      "short_snippet": "2027 年將迎來 iPhone 問世 20 週年，外界盛傳蘋果將推出近乎無邊框設計的 iPhone 20 P […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-39ff840dc73cc94fa110",
+    "article": {
+      "title": "美股 2026 年漲幅不如歐股，AI 熱潮與地緣風險成市場焦點",
+      "url": "https://finance.technews.tw/2027/01/01/us-stocks-underperform-europe-2026-ai-geopolitical-risks/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-01T02:15:40+00:00",
+      "short_snippet": "美歐股市 2026 年最後交易日表現分歧。受到人工智慧（AI）投資疑慮、貨幣緊縮政策及中東地緣政治風險升高等拖 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-80c60360468f1b5b5189",
+    "article": {
+      "title": "英特爾背景程式忙什麼？一天寫入 SSD 達 11.5GB",
+      "url": "https://technews.tw/2027/01/01/intel-cip/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-01T02:00:54+00:00",
+      "short_snippet": "繼 AMD、Nvidia 旗下軟體陸續傳出固態硬碟（SSD）異常寫入問題後，英特爾（Intel）旗下資料蒐集軟 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-cab0d8ff7d89967a5043",
+    "article": {
+      "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-01T02:00:20+00:00",
+      "short_snippet": "過去幾年，NVIDIA 憑藉強大的 GPU 運算效能與 CUDA 軟體生態系，成為 AI 浪潮的最大贏家。然而 […]",
+      "tags": [
+        "AI",
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e1e40e6afeba54f47b88",
+    "article": {
+      "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+      "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-01T01:30:39+00:00",
+      "short_snippet": "隨著聖誕節廣告被大量指為「AI 垃圾內容」（AI slop），相關議題再度受到關注。根據 Bloomberg、 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
