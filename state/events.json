@@ -130901,5 +130901,111 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-047bd5f33a3edddd1b2c",
+    "article": {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://news.ycombinator.com/item?id=51154827",
+      "source": "Hacker News",
+      "published_at": "2027-01-02T01:14:47+00:00",
+      "short_snippet": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 196 # Comments: 89",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-61f54a82873d4fdaa193",
+    "article": {
+      "title": "從 MIT 輟學生到 Meta 首位 AI 長，汪滔不到十年的崛起之路",
+      "url": "https://technews.tw/2027/01/02/how-alexandr-wang-rose-from-scale-ai-founder-to-meta-chief-ai-officer/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T07:30:20+00:00",
+      "short_snippet": "汪滔（Alexandr Wang，首圖中）19 歲自麻省理工學院輟學，共同創辦資料標註新創 Scale AI， […]",
+      "tags": [
+        "AI",
+        "Big Tech"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-e6b893ba47aa5eb772c0",
+    "article": {
+      "title": "攻擊者濫用開源多代理滲透測試框架，16 小時入侵 37 個政府及企業系統",
+      "url": "https://infosecu.technews.tw/2027/01/02/ai-hacking-agents-break-into-dozens-of-government-and-business-systems-in-just-16-hours/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T07:00:52+00:00",
+      "short_snippet": "10 月 12 日，惡意攻擊者將合法開源安全測試框架 PentestCode 用做 AI 駭客代理，在短短 1 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-26981dbe2a0d41bc16f4",
+    "article": {
+      "title": "AI 引爆企業搶錢潮！台灣 2026 發債、聯貸、中小企業放款三創新高",
+      "url": "https://finance.technews.tw/2027/01/02/corporations-scrambling-for-cash/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T06:12:45+00:00",
+      "short_snippet": "2026 年金融市場震盪加劇、央行下半年跟進升息，但台灣從大型科技廠、金控到中小企業的籌資需求卻全面爆發，受到 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-84448826e70ad31f519b",
+    "article": {
+      "title": "川普拒簽晶片管制法案、稱恐引爆三戰？施振榮：台灣影響有限，「全世界都要保護台灣」",
+      "url": "https://technews.tw/2027/01/02/stan-shih-views-on-taiwan-semiconductor-industry-position/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T06:00:21+00:00",
+      "short_snippet": "施振榮 2026 年 12 月 28 日出席「智慧實踐引擎（WSE）2027 年度策略合作」活動。在提問環節接 […]",
+      "tags": [
+        "半導體"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-fc5808736840a114f714",
+    "article": {
+      "title": "全球探針卡大廠 Technoprobe 出手！砸 7.8 億入股景美科技私募鎖股三年",
+      "url": "https://finance.technews.tw/2027/01/02/technoprobe/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T02:56:03+00:00",
+      "short_snippet": "景美科技最新宣布與全球探針卡巨頭特諾本（Technoprobe S.p.A.）簽署投資協議，Technopro […]",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-493d0ffb0989b1e2a7a6",
+    "article": {
+      "title": "從國際文學獎到同人小說全淪陷，2026 年 Pangram 爭議如何照出出版業的深層焦慮？",
+      "url": "https://finance.technews.tw/2027/01/02/ai-writing-witch-hunt/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T02:30:00+00:00",
+      "short_snippet": "AI 生成文字在 2026 年引發大量代筆指控，2023 年成立的 AI 偵測新創公司 Pangram 隨即成 […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c4e934f0e475131d7e8b",
+    "article": {
+      "title": "你的一天其實有 32 小時！多出來的 8 小時，正在累壞大腦",
+      "url": "https://technews.tw/2027/01/02/modern-brains-cram-32-hours-of-tasks-into-a-24-hour-day/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T02:00:56+00:00",
+      "short_snippet": "一邊看 Netflix，一邊滑朋友傳來的 IG 短影音；和 AI 聊天時，背景還放著音樂或聽著 Podcast […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
