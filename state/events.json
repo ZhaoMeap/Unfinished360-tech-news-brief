@@ -130822,5 +130822,84 @@
         "AI"
       ]
     }
+  },
+  {
+    "event_id": "evt-a6bf70dcb215c9b9027e",
+    "article": {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "published_at": "2027-01-01T21:08:31+00:00",
+      "short_snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-a3491db3c450461540bf",
+    "article": {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://news.ycombinator.com/item?id=51152038",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T20:54:03+00:00",
+      "short_snippet": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 134 # Comments: 28",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-d40a31df4ea51159133f",
+    "article": {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://news.ycombinator.com/item?id=51151577",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T20:14:16+00:00",
+      "short_snippet": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 144 # Comments: 46",
+      "tags": [
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-0e36a018a7a9aecaa657",
+    "article": {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "published_at": "2027-01-01T14:12:19+00:00",
+      "short_snippet": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of ",
+      "tags": [
+        "AI"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-c27c5259f98d74ff41a7",
+    "article": {
+      "title": "科技高層替子女設螢幕界線，但不排斥孩子學 AI",
+      "url": "https://technews.tw/2027/01/02/tech-leaders-and-ceos-parenting-advice-on-screen-time-chores-and-ai/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T01:30:17+00:00",
+      "short_snippet": "打造 AI 與社群平台的科技高層，回到家同樣得為孩子的螢幕時間傷腦筋。《Business Insider》彙整 […]",
+      "tags": [
+        "AI",
+        "產品與平台"
+      ]
+    }
+  },
+  {
+    "event_id": "evt-12752a66d2d8381b027d",
+    "article": {
+      "title": "AI 代理元年變資安噩夢！全球掀破千億美元併購潮，引爆 12 兆元防駭商機",
+      "url": "https://infosecu.technews.tw/2027/01/02/ai-hackers-cybersecurity-ma-boom-taiwan-stocks-rise/",
+      "source": "TechNews 台灣",
+      "published_at": "2027-01-02T01:00:13+00:00",
+      "short_snippet": "「AI 代理元年」，竟成為噩夢的一年。駭客藉由 AI 代理發動銳不可當的攻擊，全球企業哀鴻遍野，也迫使全球資安 […]",
+      "tags": [
+        "AI"
+      ]
+    }
   }
 ]
